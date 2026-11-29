@@ -3,12 +3,12 @@
   "label": "6 – 11 Aralık 2026",
   "start": "2026-12-06",
   "end": "2026-12-11",
-  "updatedAt": "2026-11-28T13:52:16.607Z",
+  "updatedAt": "2026-11-29T14:51:06.736Z",
   "preliminary": true,
   "calendarSource": {
     "label": "biquote ekonomik takvim (on izleme)",
     "url": "https://biquote.io/api/calendar",
-    "fetchedAt": "2026-11-28T13:52:16.607Z"
+    "fetchedAt": "2026-11-29T14:51:06.736Z"
   },
   "ai": {
     "headline": "Takvim ön izlemesi",
@@ -21,7 +21,7 @@
     "watchlist": [],
     "risks": [],
     "generatedBy": "bekliyor",
-    "generatedAt": "2026-11-28T13:52:16.607Z"
+    "generatedAt": "2026-11-29T14:51:06.736Z"
   },
   "days": [
     {
@@ -1059,7 +1059,7 @@
           "volatility": 56,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "344,6 mn $ · BTC %8,8 · ETH %8,2"
+            "value": "354,6 mn $ · BTC %9 · ETH %7,8"
           },
           "source": {
             "label": "OKX opsiyon verisi",
