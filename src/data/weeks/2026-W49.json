@@ -3,12 +3,12 @@
   "label": "29 Kasım – 4 Aralık 2026",
   "start": "2026-11-29",
   "end": "2026-12-04",
-  "updatedAt": "2026-11-29T14:54:06.188Z",
+  "updatedAt": "2026-11-30T16:34:17.225Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-11-29T14:51:05.301Z"
+    "fetchedAt": "2026-11-30T16:33:34.598Z"
   },
   "ai": {
     "headline": "92 bin beklentili tarım dışı istihdam haftanın ağırlık merkezi",
@@ -58,6 +58,7 @@
       "key": "pazar",
       "label": "PAZAR",
       "date": "2026-11-29",
+      "focus": "OPEC-JMMC (13:15) ve OPEC toplantısı (14:15) piyasalar kapalıyken yapılıyor; karar fiyatlara ancak pazar akşamı açılışta yansıyacak. WTI ve BRENT'te açılış boşluğu (gap) ile buna bağlı USDCAD hareketini izle.",
       "events": [
         {
           "id": "2026-11-29-ALL-opec-jmmc-meetings",
@@ -157,8 +158,7 @@
             "watch": "Kararın süresi (tek ay ya da çok aylık takvim) ve karara katılmayan ya da çekince koyan üye olup olmadığı, açılıştaki hareketin kalıcılığını belirler."
           }
         }
-      ],
-      "focus": "OPEC-JMMC (13:15) ve OPEC toplantısı (14:15) piyasalar kapalıyken yapılıyor; karar fiyatlara ancak pazar akşamı açılışta yansıyacak. WTI ve BRENT'te açılış boşluğu (gap) ile buna bağlı USDCAD hareketini izle."
+      ]
     },
     {
       "key": "pazartesi",
@@ -205,6 +205,41 @@
             "above": "Güçlü tüketim BoJ'un normalleşmeye devam edebileceği beklentisini artırır; Japon faizleri ve yen güçlenir, USDJPY ve EURJPY aşağı, güçlü yen ihracatçıları baskıladığı için NIKKEI225 aşağı yönlenir.",
             "below": "Zayıf tüketim BoJ'un acele etmeyeceği beklentisini güçlendirir; yen satılır, USDJPY ve EURJPY yukarı, zayıf yen ihracatçı kârlarını desteklediği için NIKKEI225 yukarı gider.",
             "watch": "Verinin etkisi kısa sürer; Ueda'nın konuşmada tüketimden söz edip etmemesi bu okumayı ya kalıcı kılar ya da siler."
+          },
+          "results": [
+            {
+              "name": "Retail Sales m/m",
+              "actual": "1.8"
+            },
+            {
+              "name": "Retail Sales y/y",
+              "actual": "3.6"
+            },
+            {
+              "name": "Large Retailer's Sales y/y",
+              "actual": "2.4"
+            },
+            {
+              "name": "Industrial Production y/y",
+              "actual": "-1.1",
+              "forecast": "1.8",
+              "previous": "1.7",
+              "surprise": -2.9
+            },
+            {
+              "name": "Industrial Production m/m",
+              "actual": "-1.6",
+              "forecast": "0.2",
+              "previous": "2",
+              "surprise": -1.8
+            }
+          ],
+          "actual": "1.8",
+          "resultBrief": {
+            "headline": "Japonya'da sanayi üretimi aylık %-1,6 ile %0,2'lik beklentinin belirgin altında kaldı. Perakende satışlar ise yıllık %3,6 büyüdü.",
+            "detail": "Sanayi üretimi aylık %-1,6 geldi (beklenti %0,2, önceki %2,0); yıllıkta %-1,1 ile %1,8 beklentinin yaklaşık 3 puan altında kalarak daralmaya döndü. Perakende satışlar aylık %1,8, yıllık %3,6, büyük perakendeciler yıllık %2,4 geldi; bu kalemler için beklenti verilmediğinden sürpriz ölçülemiyor, ancak tüketim ile üretim arasında net bir ayrışma var.",
+            "meaning": "Üretimdeki sert gerileme, BoJ'un sıkılaştırma adımları için reel ekonomi gerekçesini zayıflatıyor ve yen aleyhine okunur (USD/JPY ve EUR/JPY için yukarı yönlü mantık). Güçlü perakende rakamları bu etkiyi kısmen dengeliyor, bu yüzden tablo tek yönlü değil.",
+            "next": "Üretimdeki düşüşün geçici mi kalıcı mı olduğunu METI'nin önümüzdeki iki ay için verdiği üretim tahmin anketi gösterecek. Hafta içindeki Tokyo bölgesi veya ücret verileri, tüketim gücünün BoJ beklentisine ne kadar yansıyacağını netleştirecek."
           }
         },
         {
@@ -300,6 +335,43 @@
             "above": "Güçlü telafi Alman iç talebinin dirençli olduğunu gösterir; DE10Y yükselir, ECB'nin gevşeme ihtiyacı azaldığı algısıyla EURUSD ve EURJPY yukarı, tüketici odaklı hisseler üzerinden DAX40 destek bulur.",
             "below": "Zayıf telafi önceki düşüşün kalıcı olduğunu gösterir; DE10Y geriler, ECB'den destek beklentisi arttığı için EURUSD ve EURJPY aşağı yönlenir, DAX40'ta tüketim hisseleri baskılanır.",
             "watch": "Önceki ayın -2,0% okumasındaki revizyon, manşet rakamdan daha belirleyici olabilir."
+          },
+          "results": [
+            {
+              "name": "Export Price Index m/m",
+              "actual": "0.7",
+              "forecast": "0.2",
+              "previous": "0.6",
+              "surprise": 0.5
+            },
+            {
+              "name": "Import Price Index m/m",
+              "actual": "1.8",
+              "forecast": "1.5",
+              "previous": "2.1",
+              "surprise": 0.3
+            },
+            {
+              "name": "Import Price Index y/y",
+              "actual": "12.2",
+              "forecast": "12.3",
+              "previous": "10.4",
+              "surprise": -0.1
+            },
+            {
+              "name": "Export Price Index y/y",
+              "actual": "5.8",
+              "forecast": "5.7",
+              "previous": "5.3",
+              "surprise": 0.1
+            }
+          ],
+          "actual": "0.7",
+          "resultBrief": {
+            "headline": "Almanya'da manşet perakende satış rakamı elimizde yok. Gelen veriler arasında ithalat fiyatları aylık %1,8 ile %1,5'lik beklentiyi aştı.",
+            "detail": "İthalat fiyatları aylık %1,8 geldi (beklenti %1,5, önceki %2,1); yıllıkta %12,2 ile beklentinin 0,1 puan altında kaldı ama önceki %10,4'ten hızlandı. İhracat fiyatları aylık %0,7 (beklenti %0,2), yıllık %5,8 (beklenti %5,7) geldi; sapmalar küçük ama yön yukarı.",
+            "meaning": "Yıllık %12'yi aşan ithalat enflasyonu üretici ve tüketici fiyatlarına gecikmeli geçiş riskini canlı tutuyor; bu ECB'nin şahin tarafını ve Bund faizlerinde yukarı yönlü mantığı destekler. Yine de beklentiye göre sapmalar sınırlı, bu veri tek başına ECB fiyatlamasını değiştirecek büyüklükte değil.",
+            "next": "Perakende satışların manşet rakamı ayrıca teyit edilmeli. Asıl test, bu hafta gelecek Euro Bölgesi öncü HICP verisi olacak."
           }
         },
         {
@@ -382,6 +454,22 @@
             "above": "Beklenenden güçlü büyüme SNB'nin ek gevşemeye ihtiyacını azaltır; frank güçlenir, USDCHF aşağı gider, güvenli liman talebi frank üzerinden karşılandığı için XAUUSD'ye etkisi sınırlı kalır.",
             "below": "Beklenenden zayıf büyüme SNB'nin gevşeme ya da kur müdahalesi ihtimalini artırır; frank zayıflar, USDCHF yukarı gider ve güvenli liman talebi kısmen XAUUSD'ye kayabilir.",
             "watch": "Önceki 1,9% okumasının revizyonu ve büyümenin iç talep mi yoksa dış ticaret kaynaklı mı olduğu, yavaşlamanın kalıcılığını belirler."
+          },
+          "results": [
+            {
+              "name": "KOF Economic Barometer",
+              "actual": "106.1",
+              "forecast": "104",
+              "previous": "107.6",
+              "surprise": 2.1
+            }
+          ],
+          "actual": "106.1",
+          "resultBrief": {
+            "headline": "İsviçre'de GSYH rakamı elimizde yok. KOF öncü göstergesi 106,1 ile 104'lük beklentiyi aştı.",
+            "detail": "KOF Ekonomik Barometresi 106,1 geldi; beklenti 104'tü, önceki değer 107,6 idi. Endeks beklentiyi yaklaşık 2 puan aştı ancak önceki aya göre geriledi, yani ivme hafif zayıflıyor.",
+            "meaning": "100'ün belirgin üzerindeki seviye, önümüzdeki aylar için ortalamanın üstünde büyümeye işaret ediyor ve SNB'nin gevşeme ihtiyacını azaltıyor; bu frank lehine okunur (USD/CHF için aşağı yönlü mantık). Aylık düşüş ise bu sinyali sınırlıyor.",
+            "next": "Çeyreklik GSYH rakamının kendisi ayrıca kontrol edilmeli. Bu hafta gelecek İsviçre TÜFE verisi, SNB beklentisi için KOF'tan daha belirleyici olacak."
           }
         },
         {
@@ -428,6 +516,50 @@
             "above": "Fiyatların beklenenden az düşmesi önceki aydaki baskının sürdüğünü gösterir; DE10Y yükselir, ECB'nin temkinli kalacağı beklentisiyle EURUSD ve EURJPY yukarı gider.",
             "below": "Beklenenden derin düşüş önceki sıçramanın geçici olduğunu teyit eder; DE10Y geriler, EURUSD ve EURJPY aşağı yönlenir, düşen faiz DAX40'ı destekler.",
             "watch": "Almanya verisiyle aynı yönde sapma olup olmadığı önemli; iki ülke birlikte sürpriz yaparsa salı günkü Avro Bölgesi beklentisi hızla yeniden fiyatlanır."
+          },
+          "results": [
+            {
+              "name": "Retail Sales YoY",
+              "actual": "8",
+              "forecast": "4.6",
+              "previous": "6.1",
+              "surprise": 3.4
+            },
+            {
+              "name": "PPI YoY",
+              "actual": "24.8",
+              "forecast": "21.5",
+              "previous": "20.4",
+              "surprise": 3.3
+            },
+            {
+              "name": "CPI m/m",
+              "actual": "-0.3",
+              "forecast": "1",
+              "previous": "1",
+              "surprise": -1.3
+            },
+            {
+              "name": "HICP m/m",
+              "actual": "-0.3",
+              "forecast": "0.8",
+              "previous": "1.2",
+              "surprise": -1.1
+            },
+            {
+              "name": "HICP y/y",
+              "actual": "5.6",
+              "forecast": "6.1",
+              "previous": "5.6",
+              "surprise": -0.5
+            }
+          ],
+          "actual": "8",
+          "resultBrief": {
+            "headline": "İtalya'da öncü TÜFE aylık %-0,3 ile %1,0'lık beklentinin çok altında kaldı. Yıllık HICP %5,6 ile beklentiyi 0,5 puan ıskaladı.",
+            "detail": "TÜFE aylık %-0,3 (beklenti %1,0), HICP aylık %-0,3 (beklenti %0,8, önceki %1,2) ve HICP yıllık %5,6 geldi (beklenti %6,1, önceki %5,6); manşet yıllık TÜFE rakamı ve alt kalemler elimizde yok. Buna karşın ÜFE yıllık %24,8 ile %21,5 beklentiyi, perakende satışlar yıllık %8 ile %4,6 beklentiyi aştı; tüketici fiyatları ile üretici fiyatları ve talep arasında sert bir ayrışma var.",
+            "meaning": "Tüketici enflasyonundaki büyük negatif sürpriz, ECB üzerindeki sıkılaştırma baskısını hafifletir; bu EUR ve Bund faizleri için aşağı yönlü mantık demek, yani takip edilen yukarı yönlü beklentinin tersi. Ancak %24,8'lik ÜFE ve güçlü perakende, boru hattındaki fiyat baskısının sürdüğünü gösteriyor; aylık düşüş geçici bir kalemden kaynaklanıyorsa etkisi kısa ömürlü olur.",
+            "next": "Bu hafta gelecek Euro Bölgesi öncü HICP, İtalya'daki yumuşamanın bölge geneline yayılıp yayılmadığını gösterecek. İtalya'nın kesin TÜFE verisindeki kalem dağılımı, düşüşün enerji kaynaklı mı yoksa genel mi olduğunu netleştirecek."
           }
         },
         {
@@ -464,6 +596,50 @@
             "above": "Pozitif ya da beklenenden iyi büyüme BoC'nin gevşeme gerekçesini zayıflatır; Kanada faizleri ve CAD güçlenir, USDCAD aşağı gider.",
             "below": "Beklenenden derin daralma BoC'den indirim beklentisini artırır; CAD zayıflar, USDCAD yukarı gider, büyüme kaygısı enerji talebi üzerinden WTI'ı sınırlı baskılar.",
             "watch": "Bir sonraki ay için verilen öncü (flash) tahmin, manşet rakamdan daha çok fiyatlanabilir."
+          },
+          "results": [
+            {
+              "name": "GDP Implicit Price Index q/q",
+              "actual": "-0.1",
+              "forecast": "1.5",
+              "previous": "2.5",
+              "surprise": -1.6
+            },
+            {
+              "name": "GDP Annualized q/q",
+              "actual": "2.2",
+              "forecast": "0.8",
+              "previous": "3.3",
+              "surprise": 1.4
+            },
+            {
+              "name": "GDP q/q",
+              "actual": "0.5",
+              "forecast": "0",
+              "previous": "0.8",
+              "surprise": 0.5
+            },
+            {
+              "name": "GDP m/m",
+              "actual": "-0.3",
+              "forecast": "0",
+              "previous": "0",
+              "surprise": -0.3
+            },
+            {
+              "name": "GDP y/y",
+              "actual": "1.3",
+              "forecast": "1.5",
+              "previous": "1.5",
+              "surprise": -0.2
+            }
+          ],
+          "actual": "-0.1",
+          "resultBrief": {
+            "headline": "Kanada ekonomisi çeyreklik yıllıklandırılmış %2,2 büyüyerek %0,8'lik beklentiyi aştı. Ancak aylık GSYH %-0,3 ile daraldı.",
+            "detail": "Çeyreklik büyüme %0,5 geldi (beklenti %0, önceki %0,8); yıllıklandırılmış %2,2, beklentinin 1,4 puan üstünde. Çeyreğin son ayında GSYH aylık %-0,3 daraldı (beklenti %0), yıllık büyüme %1,3 ile beklentinin altında kaldı; GSYH örtük fiyat endeksi ise %-0,1 ile %1,5 beklentinin çok altında geldi.",
+            "meaning": "Güçlü çeyreklik rakam, çeyrek sonundaki aylık daralma nedeniyle zayıf bir devir etkisiyle birlikte geliyor; fiyat endeksindeki negatif okuma da enflasyon baskısının azaldığını gösteriyor. Bu ikisi BoC'nin gevşeme seçeneğini canlı tutar; CAD için manşetten gelen destek kısmen nötrlenir ve net yön belirsiz kalır.",
+            "next": "Ekim ayı için öncü GSYH tahmini elimizde yok; bu tahmin, aylık daralmanın sürüp sürmediğini gösterecek kritik veri. Cuma günkü Kanada istihdam raporu ve BoC'nin Aralık kararı bu okumayı teyit edecek ya da geçersiz kılacak."
           }
         },
         {
@@ -1292,10 +1468,10 @@
           "region": "Kripto",
           "category": "kripto",
           "impact": 2,
-          "volatility": 63,
+          "volatility": 64,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "578,4 mn $ · BTC %13,6 · ETH %16,5"
+            "value": "645,2 mn $ · BTC %15,4 · ETH %16,9"
           },
           "source": {
             "label": "OKX opsiyon verisi",
