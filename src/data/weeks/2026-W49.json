@@ -3,12 +3,12 @@
   "label": "29 Kasım – 4 Aralık 2026",
   "start": "2026-11-29",
   "end": "2026-12-04",
-  "updatedAt": "2026-11-30T16:34:17.225Z",
+  "updatedAt": "2026-12-01T23:27:48.321Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-11-30T16:33:34.598Z"
+    "fetchedAt": "2026-12-01T23:27:18.583Z"
   },
   "ai": {
     "headline": "92 bin beklentili tarım dışı istihdam haftanın ağırlık merkezi",
@@ -157,6 +157,63 @@
             "below": "Beklenenden gevşek arz kararı WTI ve BRENT'i baskılar; düşen enerji maliyeti enflasyon beklentisini aşağı çekerek US10Y'yi rahatlatır, USDCAD ise zayıflayan CAD ile yükselir.",
             "watch": "Kararın süresi (tek ay ya da çok aylık takvim) ve karara katılmayan ya da çekince koyan üye olup olmadığı, açılıştaki hareketin kalıcılığını belirler."
           }
+        },
+        {
+          "id": "2026-11-29-EUR-spanish-parliamentary-election",
+          "time": "14:15",
+          "date": "2026-11-29",
+          "utc": "2026-11-29T11:15:00.000Z",
+          "title": "İspanya parlamento seçimi",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "jeopolitik",
+          "impact": 3,
+          "volatility": 61,
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "XAUUSD",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAGUSD",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "WTI",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "VIX",
+              "direction": "volatil",
+              "strength": 2
+            }
+          ]
         }
       ]
     },
@@ -234,7 +291,6 @@
               "surprise": -1.8
             }
           ],
-          "actual": "1.8",
           "resultBrief": {
             "headline": "Japonya'da sanayi üretimi aylık %-1,6 ile %0,2'lik beklentinin belirgin altında kaldı. Perakende satışlar ise yıllık %3,6 büyüdü.",
             "detail": "Sanayi üretimi aylık %-1,6 geldi (beklenti %0,2, önceki %2,0); yıllıkta %-1,1 ile %1,8 beklentinin yaklaşık 3 puan altında kalarak daralmaya döndü. Perakende satışlar aylık %1,8, yıllık %3,6, büyük perakendeciler yıllık %2,4 geldi; bu kalemler için beklenti verilmediğinden sürpriz ölçülemiyor, ancak tüketim ile üretim arasında net bir ayrışma var.",
@@ -366,7 +422,6 @@
               "surprise": 0.1
             }
           ],
-          "actual": "0.7",
           "resultBrief": {
             "headline": "Almanya'da manşet perakende satış rakamı elimizde yok. Gelen veriler arasında ithalat fiyatları aylık %1,8 ile %1,5'lik beklentiyi aştı.",
             "detail": "İthalat fiyatları aylık %1,8 geldi (beklenti %1,5, önceki %2,1); yıllıkta %12,2 ile beklentinin 0,1 puan altında kaldı ama önceki %10,4'ten hızlandı. İhracat fiyatları aylık %0,7 (beklenti %0,2), yıllık %5,8 (beklenti %5,7) geldi; sapmalar küçük ama yön yukarı.",
@@ -464,7 +519,6 @@
               "surprise": 2.1
             }
           ],
-          "actual": "106.1",
           "resultBrief": {
             "headline": "İsviçre'de GSYH rakamı elimizde yok. KOF öncü göstergesi 106,1 ile 104'lük beklentiyi aştı.",
             "detail": "KOF Ekonomik Barometresi 106,1 geldi; beklenti 104'tü, önceki değer 107,6 idi. Endeks beklentiyi yaklaşık 2 puan aştı ancak önceki aya göre geriledi, yani ivme hafif zayıflıyor.",
@@ -554,7 +608,6 @@
               "surprise": -0.5
             }
           ],
-          "actual": "8",
           "resultBrief": {
             "headline": "İtalya'da öncü TÜFE aylık %-0,3 ile %1,0'lık beklentinin çok altında kaldı. Yıllık HICP %5,6 ile beklentiyi 0,5 puan ıskaladı.",
             "detail": "TÜFE aylık %-0,3 (beklenti %1,0), HICP aylık %-0,3 (beklenti %0,8, önceki %1,2) ve HICP yıllık %5,6 geldi (beklenti %6,1, önceki %5,6); manşet yıllık TÜFE rakamı ve alt kalemler elimizde yok. Buna karşın ÜFE yıllık %24,8 ile %21,5 beklentiyi, perakende satışlar yıllık %8 ile %4,6 beklentiyi aştı; tüketici fiyatları ile üretici fiyatları ve talep arasında sert bir ayrışma var.",
@@ -634,7 +687,6 @@
               "surprise": -0.2
             }
           ],
-          "actual": "-0.1",
           "resultBrief": {
             "headline": "Kanada ekonomisi çeyreklik yıllıklandırılmış %2,2 büyüyerek %0,8'lik beklentiyi aştı. Ancak aylık GSYH %-0,3 ile daraldı.",
             "detail": "Çeyreklik büyüme %0,5 geldi (beklenti %0, önceki %0,8); yıllıklandırılmış %2,2, beklentinin 1,4 puan üstünde. Çeyreğin son ayında GSYH aylık %-0,3 daraldı (beklenti %0), yıllık büyüme %1,3 ile beklentinin altında kaldı; GSYH örtük fiyat endeksi ise %-0,1 ile %1,5 beklentinin çok altında geldi.",
@@ -743,6 +795,22 @@
             "above": "İşsizliğin yükselmesi işgücü piyasasının gevşediğini ve ücret baskısının azaldığını gösterir; BoJ'un faiz artışı beklentisi zayıflar, yen satılır, USDJPY ve EURJPY yukarı gider.",
             "below": "İşsizliğin düşmesi işgücü piyasasının sıkılaştığını gösterir; ücret kaynaklı enflasyon beklentisi BoJ'un normalleşme tezini güçlendirir, yen alınır, USDJPY ve EURJPY aşağı, NIKKEI225 güçlü yenle geriler.",
             "watch": "Aynı anda açıklanan iş başvurusu başına açık pozisyon oranı, işgücü sıkılığının daha hassas göstergesidir."
+          },
+          "results": [
+            {
+              "name": "Jobs to Applicants Ratio",
+              "actual": "1.19",
+              "forecast": "1.19",
+              "previous": "1.19",
+              "surprise": 0
+            }
+          ],
+          "actual": "1.19",
+          "resultBrief": {
+            "headline": "Japonya'da iş başına başvuru oranı beklentiyle aynı şekilde 1,19'da sabit kaldı.",
+            "detail": "Elimizdeki tek ölçü iş/başvuran oranı: 1,19 geldi, beklenti ve önceki de 1,19, yani sapma sıfır. Manşet işsizlik oranı veride yer almıyor, bu yüzden onun hakkında bir şey söylenemez.",
+            "meaning": "Sürpriz yok; işgücü piyasasındaki sıkılık değişmedi ve BoJ'un faiz patikası bu veriyle ne öne ne geri çekilir. USD/JPY ve EUR/JPY için bu okumadan yön çıkmaz.",
+            "next": "Manşet işsizlik oranının teyidi ve Tokyo TÜFE ile ücret verileri BoJ beklentisi için daha belirleyici. Bu veri yen tarafında bağımsız bir katalizör değil."
           }
         },
         {
@@ -756,7 +824,7 @@
           "category": "buyume",
           "impact": 2,
           "volatility": 44,
-          "forecast": "1.3%",
+          "forecast": "1.8%",
           "previous": "1.6%",
           "source": {
             "label": "Forex Factory takvimi"
@@ -872,6 +940,48 @@
             "above": "Çekirdek enflasyonun 2,6%'yı aşması ECB'nin temkinli kalacağı beklentisini güçlendirir; DE10Y yükselir, EURUSD ve EURJPY yukarı gider, DXY euro ağırlığı nedeniyle geriler, yükselen faiz DAX40'ı sınırlar.",
             "below": "Çekirdek enflasyonun beklentinin altında kalması dezenflasyonun yaygınlaştığını gösterir; ECB gevşeme beklentisi artar, DE10Y düşer, EURUSD ve EURJPY geriler, DXY destek bulur, düşen faiz DAX40'ı destekler.",
             "watch": "Aynı anda açıklanan manşet TÜFE ve hizmet enflasyonu kalemi, çekirdekteki yükselişin yapışkan mı yoksa geçici mi olduğunu gösterir."
+          },
+          "results": [
+            {
+              "name": "Core CPI m/m",
+              "actual": "-0.7",
+              "forecast": "0.2",
+              "previous": "0.3",
+              "surprise": -0.9
+            },
+            {
+              "name": "Core CPI y/y",
+              "actual": "2.4",
+              "forecast": "2.4",
+              "previous": "2.6",
+              "surprise": 0
+            },
+            {
+              "name": "Core CPI",
+              "actual": "102.92",
+              "previous": "103.66"
+            },
+            {
+              "name": "CPI m/m",
+              "actual": "4",
+              "forecast": "2.3",
+              "previous": "0.5",
+              "surprise": 1.7
+            },
+            {
+              "name": "CPI excl. Energy and Unprocessed Food m/m",
+              "actual": "-0.6",
+              "forecast": "0.2",
+              "previous": "0.3",
+              "surprise": -0.8
+            }
+          ],
+          "actual": "-0.7",
+          "resultBrief": {
+            "headline": "Euro Bölgesi'nde çekirdek enflasyon beklentiye paralel %2,4'e geriledi, aylık bazda ise %-0,7 ile sert negatif geldi.",
+            "detail": "Yıllık çekirdek TÜFE %2,4 ile tam beklentide geldi (önceki %2,6); aylıkta ise %-0,7, beklenti %0,2'ydi ve endeks 103,66'dan 102,92'ye düştü, enerji ve işlenmemiş gıda hariç ölçü de %-0,6 ile benzer bir tablo çizdi. Manşet TÜFE aylık 4,0 (beklenti 2,3, önceki 0,5) olarak görünüyor ama bu değerler aylık bir oran için tutarsız, büyük olasılıkla etiket ya da veri hatası; manşet yıllık rakam elimizde yok.",
+            "meaning": "Piyasanın baz aldığı yıllık çekirdek beklentiyi tutturduğu için ECB fiyatlamasına etkisi sınırlı; aylık düşüş büyük ölçüde mevsimsel kalıba benziyor ve aynı anda yıllığın beklentide gelmesi, aylık beklentinin farklı bir bazla oluşturulduğunu düşündürüyor. %2,6'dan %2,4'e dezenflasyon gerçek ama zaten fiyatlanmıştı, bu yüzden EUR/USD ve Bund faizleri için yeni bir şahin ya da güvercin sinyal yok.",
+            "next": "Manşet yıllık TÜFE'nin teyidi ve manşet aylık verinin doğru değeri kontrol edilmeli. Hizmet enflasyonu alt kırılımı ve ECB toplantısı öncesi yetkili açıklamaları yön için daha kritik."
           }
         },
         {
@@ -885,7 +995,7 @@
           "category": "buyume",
           "impact": 2,
           "volatility": 55,
-          "forecast": "55.2",
+          "forecast": "55.0",
           "previous": "55.5",
           "source": {
             "label": "Forex Factory takvimi"
@@ -938,6 +1048,50 @@
             "above": "Beklentiyi aşan okuma büyümenin güçlü kaldığını gösterir; Fed indirim beklentisi geri çekilir, US10Y ve DXY yükselir, EURUSD aşağı, USDJPY yukarı, XAUUSD ve XAGUSD aşağı gider, BTCUSD yükselen faizle baskılanır.",
             "below": "Beklentinin altındaki okuma imalattaki ivmenin kaybolduğunu gösterir; Fed indirim beklentisi artar, US10Y ve DXY geriler, EURUSD ve XAUUSD yukarı gider, BTCUSD düşen faizden destek alır.",
             "watch": "İstihdam alt endeksi cuma günkü tarım dışı istihdamın, ödenen fiyatlar alt endeksi ise enflasyon baskısının öncü göstergesidir."
+          },
+          "results": [
+            {
+              "name": "ISM Manufacturing PMI",
+              "actual": "55.4",
+              "forecast": "55.1",
+              "previous": "55.5",
+              "surprise": 0.3
+            },
+            {
+              "name": "Construction Spending m/m",
+              "actual": "1.7",
+              "forecast": "-1.3",
+              "previous": "-1.9",
+              "surprise": 3
+            },
+            {
+              "name": "ISM Manufacturing Prices Paid",
+              "actual": "70.2",
+              "forecast": "73.2",
+              "previous": "75.2",
+              "surprise": -3
+            },
+            {
+              "name": "ISM Manufacturing New Orders",
+              "actual": "56.9",
+              "forecast": "55.5",
+              "previous": "55.5",
+              "surprise": 1.4
+            },
+            {
+              "name": "JOLTS Job Openings",
+              "actual": "7.739",
+              "forecast": "7.039",
+              "previous": "7.523",
+              "surprise": 0.7
+            }
+          ],
+          "actual": "55.4",
+          "resultBrief": {
+            "headline": "ABD'de ISM imalat 55,4 ile beklentiyi hafif aştı, JOLTS açık pozisyonları 7,74 milyonla belirgin pozitif sürpriz yaptı.",
+            "detail": "ISM manşet 55,4'te (beklenti 55,1) küçük bir sapma gösterdi, yeni siparişler ise 56,9 ile 1,4 puan üstte geldi; buna karşılık ödenen fiyatlar 70,2 ile beklentinin (73,2) 3 puan altında kaldı. JOLTS 7,739 milyon ile beklentiyi yaklaşık 700 bin aştı, inşaat harcamaları da %-1,3 beklentiye karşılık %+1,7 ile güçlü geldi.",
+            "meaning": "Aktivite ve işgücü talebi tarafı güçlü; özellikle JOLTS sürprizi, Fed'in gevşeme beklentilerini geri iten ve USD lehine çalışan bir sinyal (DXY, USD/JPY yukarı; EUR/USD ve altın aşağı yönlü mantık). Fiyat bileşenindeki gerileme ise enflasyon baskısının hafiflediğini gösterip şahin okumanın gücünü kısmen sınırlıyor, yani tablo büyüme açısından güçlü, fiyatlar açısından yumuşak.",
+            "next": "Cuma günkü tarım dışı istihdam, JOLTS'taki talep gücünün gerçek istihdama dönüşüp dönüşmediğini teyit edecek; öncesinde ADP ve ISM hizmetler fiyat bileşeni izlenecek. JOLTS revizyona açık bir seri, önümüzdeki ay önceki değerin aşağı revize edilmesi bu okumayı zayıflatabilir."
           }
         }
       ]
@@ -995,7 +1149,7 @@
           "category": "enflasyon",
           "impact": 3,
           "volatility": 64,
-          "forecast": "-0.3%",
+          "forecast": "-0.2%",
           "previous": "0.2%",
           "source": {
             "label": "Forex Factory takvimi"
@@ -1031,7 +1185,7 @@
           "category": "istihdam",
           "impact": 2,
           "volatility": 48,
-          "forecast": "-4.8K",
+          "forecast": "14.2K",
           "previous": "43.1K",
           "source": {
             "label": "Forex Factory takvimi"
@@ -1289,6 +1443,7 @@
           "category": "enerji",
           "impact": 2,
           "volatility": 36,
+          "forecast": "1.0M",
           "previous": "1.1M",
           "source": {
             "label": "Forex Factory takvimi"
@@ -1468,10 +1623,10 @@
           "region": "Kripto",
           "category": "kripto",
           "impact": 2,
-          "volatility": 64,
+          "volatility": 63,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "645,2 mn $ · BTC %15,4 · ETH %16,9"
+            "value": "657,1 mn $ · BTC %14,9 · ETH %15,4"
           },
           "source": {
             "label": "OKX opsiyon verisi",
@@ -1513,7 +1668,7 @@
           "category": "buyume",
           "impact": 2,
           "volatility": 44,
-          "forecast": "0.4%",
+          "forecast": "0.3%",
           "previous": "-0.7%",
           "source": {
             "label": "Forex Factory takvimi"
