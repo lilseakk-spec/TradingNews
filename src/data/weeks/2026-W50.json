@@ -3,12 +3,12 @@
   "label": "6 – 11 Aralık 2026",
   "start": "2026-12-06",
   "end": "2026-12-11",
-  "updatedAt": "2026-12-01T23:27:19.834Z",
+  "updatedAt": "2026-12-03T04:35:43.482Z",
   "preliminary": true,
   "calendarSource": {
     "label": "biquote ekonomik takvim (on izleme)",
     "url": "https://biquote.io/api/calendar",
-    "fetchedAt": "2026-12-01T23:27:19.834Z"
+    "fetchedAt": "2026-12-03T04:35:43.482Z"
   },
   "ai": {
     "headline": "Takvim ön izlemesi",
@@ -21,7 +21,7 @@
     "watchlist": [],
     "risks": [],
     "generatedBy": "bekliyor",
-    "generatedAt": "2026-12-01T23:27:19.834Z"
+    "generatedAt": "2026-12-03T04:35:43.482Z"
   },
   "days": [
     {
@@ -250,6 +250,7 @@
           "category": "buyume",
           "impact": 2,
           "volatility": 52,
+          "forecast": "1.2%",
           "previous": "1.1%",
           "source": {
             "label": "Forex Factory takvimi"
@@ -333,6 +334,9 @@
               "direction": "yukari",
               "strength": 2
             }
+          ],
+          "also": [
+            "Inflation Rate YoY Final"
           ]
         },
         {
@@ -627,6 +631,8 @@
           "category": "enerji",
           "impact": 3,
           "volatility": 46,
+          "forecast": "3.034M",
+          "previous": "3.288M",
           "source": {
             "label": "Forex Factory takvimi"
           },
@@ -1013,6 +1019,7 @@
           "category": "buyume",
           "impact": 3,
           "volatility": 64,
+          "forecast": "0.2%",
           "previous": "0.2%",
           "source": {
             "label": "Forex Factory takvimi"
@@ -1090,7 +1097,7 @@
           "volatility": 61,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "567,3 mn $ · BTC %12,8 · ETH %13,4"
+            "value": "575,3 mn $ · BTC %13,1 · ETH %13"
           },
           "source": {
             "label": "OKX opsiyon verisi",

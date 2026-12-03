@@ -3,12 +3,12 @@
   "label": "29 Kasım – 4 Aralık 2026",
   "start": "2026-11-29",
   "end": "2026-12-04",
-  "updatedAt": "2026-12-01T23:27:48.321Z",
+  "updatedAt": "2026-12-03T04:36:26.592Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-01T23:27:18.583Z"
+    "fetchedAt": "2026-12-03T04:35:42.406Z"
   },
   "ai": {
     "headline": "92 bin beklentili tarım dışı istihdam haftanın ağırlık merkezi",
@@ -805,7 +805,6 @@
               "surprise": 0
             }
           ],
-          "actual": "1.19",
           "resultBrief": {
             "headline": "Japonya'da iş başına başvuru oranı beklentiyle aynı şekilde 1,19'da sabit kaldı.",
             "detail": "Elimizdeki tek ölçü iş/başvuran oranı: 1,19 geldi, beklenti ve önceki de 1,19, yani sapma sıfır. Manşet işsizlik oranı veride yer almıyor, bu yüzden onun hakkında bir şey söylenemez.",
@@ -976,7 +975,6 @@
               "surprise": -0.8
             }
           ],
-          "actual": "-0.7",
           "resultBrief": {
             "headline": "Euro Bölgesi'nde çekirdek enflasyon beklentiye paralel %2,4'e geriledi, aylık bazda ise %-0,7 ile sert negatif geldi.",
             "detail": "Yıllık çekirdek TÜFE %2,4 ile tam beklentide geldi (önceki %2,6); aylıkta ise %-0,7, beklenti %0,2'ydi ve endeks 103,66'dan 102,92'ye düştü, enerji ve işlenmemiş gıda hariç ölçü de %-0,6 ile benzer bir tablo çizdi. Manşet TÜFE aylık 4,0 (beklenti 2,3, önceki 0,5) olarak görünüyor ama bu değerler aylık bir oran için tutarsız, büyük olasılıkla etiket ya da veri hatası; manşet yıllık rakam elimizde yok.",
@@ -1086,7 +1084,6 @@
               "surprise": 0.7
             }
           ],
-          "actual": "55.4",
           "resultBrief": {
             "headline": "ABD'de ISM imalat 55,4 ile beklentiyi hafif aştı, JOLTS açık pozisyonları 7,74 milyonla belirgin pozitif sürpriz yaptı.",
             "detail": "ISM manşet 55,4'te (beklenti 55,1) küçük bir sapma gösterdi, yeni siparişler ise 56,9 ile 1,4 puan üstte geldi; buna karşılık ödenen fiyatlar 70,2 ile beklentinin (73,2) 3 puan altında kaldı. JOLTS 7,739 milyon ile beklentiyi yaklaşık 700 bin aştı, inşaat harcamaları da %-1,3 beklentiye karşılık %+1,7 ile güçlü geldi.",
@@ -1136,6 +1133,36 @@
             "above": "Beklenenden güçlü büyüme RBA'nın sıkı duruşunu koruyacağı beklentisini destekler; Avustralya faizleri yükselir, AUDUSD yukarı gider, NZDUSD korelasyonla destek bulur.",
             "below": "Beklenenden zayıf büyüme RBA'dan indirim beklentisini öne çeker; AUD faiz avantajı azalır, AUDUSD ve NZDUSD aşağı gider.",
             "watch": "Hane halkı tüketimi kalemi ve önceki çeyreğin revizyonu, manşet rakamdan daha çok RBA beklentisini etkiler."
+          },
+          "results": [
+            {
+              "name": "GDP y/y",
+              "actual": "1.9",
+              "forecast": "1.5",
+              "previous": "2.1",
+              "surprise": 0.4
+            },
+            {
+              "name": "GDP Chain Price Index q/q",
+              "actual": "-0.6",
+              "forecast": "-0.2",
+              "previous": "4.5",
+              "surprise": -0.4
+            },
+            {
+              "name": "GDP q/q",
+              "actual": "0.3",
+              "forecast": "0.3",
+              "previous": "0.4",
+              "surprise": 0
+            }
+          ],
+          "actual": "1.9",
+          "resultBrief": {
+            "headline": "Avustralya ekonomisi 3. çeyrekte beklentiye paralel %0,3 büyüdü, ancak deflatör -%0,6 ile beklenenden sert düştü.",
+            "detail": "Çeyreklik büyüme %0,3 ile tam beklentide geldi ve önceki %0,4'ün altında kaldı; yıllık büyüme %1,9 ile beklenen %1,5'i aştı ama önceki %2,1'den geriledi. Çeyreklik verinin tutarlı olması, yıllık sapmanın büyük ihtimalle önceki çeyreklerdeki yukarı revizyonlardan geldiğini düşündürüyor; zincirleme fiyat endeksi ise -%0,6 ile beklenen -%0,2'den belirgin biçimde zayıf.",
+            "meaning": "Reel büyüme cephesinde sürpriz yok; asıl sinyal fiyat tarafında, deflatördeki düşüş nominal büyümenin ve fiyat baskısının zayıfladığını gösteriyor. Bu durum RBA'nın şahin tutumunu destekleyen bir unsur değil; AUD/USD için mantıksal yön nötr ile hafif aşağı arasında, NZD/USD'ye ise yalnızca AUD üzerinden dolaylı ve zayıf bir etki beklenir.",
+            "next": "Aralık RBA toplantısında deflatördeki zayıflığa ve büyüme momentumuna yapılacak atıflar izlenecek. Kasım işgücü verisi ve aylık TÜFE göstergesi, fiyat tarafındaki bu yumuşamayı teyit edecek ya da geçersiz kılacak veriler."
           }
         },
         {
@@ -1218,6 +1245,22 @@
             "above": "Beklentinin üstünde, yani daha fazla işsiz artışı gösteren okuma, önceki aydaki bozulmanın sürdüğünü gösterir; büyüme kaygısı DE10Y'yi düşürür, EURUSD ve EURJPY sınırlı aşağı gider.",
             "below": "Beklentinin altında, yani işsiz sayısında daha büyük düşüş gösteren okuma, işgücü piyasasının toparlandığını gösterir; DE10Y yükselir, EURUSD ve EURJPY sınırlı yukarı gider.",
             "watch": "Verinin tek başına etkisi düşüktür; 11:40'taki Lagarde konuşması bu okumayı kısa sürede gölgede bırakır."
+          },
+          "results": [
+            {
+              "name": "Unemployment Change",
+              "actual": "-4.234",
+              "forecast": "24.269",
+              "previous": "43.128",
+              "surprise": -28.503
+            }
+          ],
+          "actual": "-4.234",
+          "resultBrief": {
+            "headline": "İspanya'da kayıtlı işsiz sayısı 24.269 kişilik artış beklenirken 4.234 kişi azaldı.",
+            "detail": "Kayıtlı işsizlikte 4.234 kişilik düşüş, beklenen 24.269 kişilik artışın ve önceki ayki 43.128 kişilik artışın belirgin biçimde altında kaldı. Kasım ayında sezonsal olarak artış beklendiği düşünüldüğünde, bu düşüş güçlü bir sapma anlamına geliyor.",
+            "meaning": "İspanya işgücü piyasası mevsimsel zayıflığa rağmen dayanıklılığını koruyor. Ancak veri ülke bazlı olduğu için ECB beklentisini ve EUR/USD'yi tek başına taşıyacak ağırlıkta değil; nitekim günün geri kalanındaki İtalya ve Euro Bölgesi verileri ters yönde geldi.",
+            "next": "Bu güç, Euro Bölgesi genelinde işsizliğin yükselmesiyle dengelendi. İspanya'ya özgü bir durum olup olmadığını görmek için sezonsallıktan arındırılmış sosyal güvenlik kayıt verisi ve Aralık ECB toplantısındaki işgücü değerlendirmesi takip edilecek."
           }
         },
         {
@@ -1318,6 +1361,22 @@
             "above": "İşsizliğin yükselmesi büyüme kaygısını artırır; ECB gevşeme beklentisi güçlenir, DE10Y geriler, EURUSD ve EURJPY sınırlı aşağı gider.",
             "below": "İşsizliğin düşmesi işgücü piyasasının sıkı kaldığını gösterir; ücret kaynaklı enflasyon riski ECB'yi temkinli tutar, DE10Y yükselir, EURUSD ve EURJPY sınırlı yukarı gider.",
             "watch": "Verinin etkisi Lagarde konuşmasının hemen ardından geldiği için düşük kalır; asıl sinyal Avro Bölgesi geneli işsizlik oranıdır."
+          },
+          "results": [
+            {
+              "name": "Unemployment Rate",
+              "actual": "6.5",
+              "forecast": "6.4",
+              "previous": "6.3",
+              "surprise": 0.1
+            }
+          ],
+          "actual": "6.5",
+          "resultBrief": {
+            "headline": "İtalya'da işsizlik oranı beklenen %6,4'ün üzerinde %6,5'e yükseldi.",
+            "detail": "Oran beklentiyi 0,1 puan aştı ve önceki %6,3'ten 0,2 puan arttı; bu da art arda yükselişe işaret ediyor. Sapmanın kendisi küçük, ancak yönü İspanya'daki güçlü veriyle çelişiyor.",
+            "meaning": "Küçük bir olumsuz sürpriz olsa da İtalya'da işgücü piyasasının yumuşadığını gösteriyor. Tek başına ECB fiyatlamasını değiştirecek büyüklükte değil; EUR/USD ve Bund faizi için mantıksal yön hafif aşağı.",
+            "next": "Euro Bölgesi geneli de %6,6 ile yukarı geldiğinden yumuşama tek bir ülkeyle sınırlı kalmadı. İtalya'nın aylık verisi sık revize edildiği için bir sonraki açıklamada önceki ayın düzeltmesi izlenecek."
           }
         },
         {
@@ -1364,6 +1423,22 @@
             "above": "İşsizliğin yükselmesi işgücü piyasasında gevşemeyi ve ücret baskısının azalacağını gösterir; ECB gevşeme beklentisi artar, DE10Y düşer, EURUSD ve EURJPY aşağı gider.",
             "below": "İşsizliğin düşmesi sıkı işgücü piyasasının çekirdek enflasyonu besleyebileceğini gösterir; DE10Y yükselir, EURUSD ve EURJPY yukarı gider, yükselen faiz DAX40'ı sınırlar.",
             "watch": "Önceki ayın revizyonu ve genç işsizliğindeki değişim, manşet oranın sabit kalması durumunda tek sinyal kaynağıdır."
+          },
+          "results": [
+            {
+              "name": "Unemployment Rate",
+              "actual": "6.6",
+              "forecast": "6.5",
+              "previous": "6.5",
+              "surprise": 0.1
+            }
+          ],
+          "actual": "6.6",
+          "resultBrief": {
+            "headline": "Euro Bölgesi'nde işsizlik oranı beklenen %6,5 yerine %6,6'ya çıktı.",
+            "detail": "Oran beklentiyi ve önceki ayı 0,1 puan aştı; sapma sınırlı. Ülke kırılımında ayrışma belirgin: İspanya'da işsizlik beklenmedik şekilde düşerken İtalya'da yükseldi.",
+            "meaning": "0,1 puanlık sapma, ECB'nin politika görünümünü tek başına değiştirmez; yine de işgücü piyasasının sıkılığına dair argümanı hafifçe zayıflatıyor. EUR/USD, EUR/JPY ve Bund faizi için mantıksal yön hafif aşağı, etkinin büyüklüğü ise sınırlı.",
+            "next": "Euro Bölgesi 3. çeyrek istihdam ve GSYH ayrıntıları ile Aralık ECB toplantısındaki projeksiyonlarda işsizlik varsayımı izlenecek. Bu verinin önceki ayı revize edilirse yükselişin bir trend mi yoksa gürültü mü olduğu netleşecek."
           }
         },
         {
@@ -1430,6 +1505,22 @@
             "above": "Beklentiyi aşan okuma istihdamdaki yavaşlamanın abartıldığı algısını yaratır; US10Y ve DXY yükselir, EURUSD aşağı, USDJPY yukarı, XAUUSD ve XAGUSD aşağı gider, BTCUSD yükselen faizle baskılanır.",
             "below": "Beklentinin altındaki okuma yavaşlama tezini güçlendirir; Fed indirim beklentisi artar, US10Y ve DXY geriler, EURUSD ve XAUUSD yukarı gider, BTCUSD düşen faizle destek bulur.",
             "watch": "ADP ile resmi tarım dışı istihdam arasındaki korelasyon zayıftır; iş değiştirmeyenlerin ücret artışı kalemi, enflasyon açısından manşetten daha anlamlıdır."
+          },
+          "results": [
+            {
+              "name": "ADP Nonfarm Employment Change",
+              "actual": "76",
+              "forecast": "88",
+              "previous": "86",
+              "surprise": -12
+            }
+          ],
+          "actual": "76",
+          "resultBrief": {
+            "headline": "ADP özel sektör istihdamı 88 bin beklentiye karşılık 76 bin arttı.",
+            "detail": "Gelen rakam beklentinin 12 bin, önceki 86 binin ise 10 bin altında kaldı. Sapma orta büyüklükte, ancak istihdam artışındaki yavaşlama eğilimiyle uyumlu.",
+            "meaning": "İstihdam momentumunun zayıflaması, Fed'in gevşeme tarafına doğru beklentileri hafifçe besler. DXY ve USD/JPY için mantıksal yön aşağı, EUR/USD ve altın için yukarı; ne var ki ADP'nin resmi tarım dışı istihdamla (NFP) ilişkisi zayıf olduğundan etki sınırlı kalabilir.",
+            "next": "Asıl test cuma günü açıklanacak Kasım NFP, işsizlik oranı ve ücret verisi. NFP de zayıf gelirse yavaşlama okuması güçlenir ve Aralık FOMC beklentileri buna göre şekillenir."
           }
         },
         {
@@ -1476,6 +1567,50 @@
             "above": "Piyasa tahmininin üstünde stok artışı talebin zayıf ya da arzın bol olduğunu gösterir; WTI ve BRENT aşağı gider, CAD zayıflarken USDCAD yukarı yönlenir.",
             "below": "Tahminin altında artış ya da stok düşüşü arzın sıkılaştığını gösterir; WTI ve BRENT yukarı gider, petrol geliri beklentisiyle CAD güçlenir ve USDCAD aşağı yönlenir.",
             "watch": "Cushing stokları ve rafineri kapasite kullanım oranı, manşet stok değişiminden daha net bir talep sinyali verir."
+          },
+          "results": [
+            {
+              "name": "EIA Crude Oil Stocks Change",
+              "actual": "3.288",
+              "forecast": "-0.116",
+              "previous": "1.109",
+              "surprise": 3.404
+            },
+            {
+              "name": "EIA Distillates Stocks Change",
+              "actual": "1.193",
+              "forecast": "2.595",
+              "previous": "0.715",
+              "surprise": -1.402
+            },
+            {
+              "name": "EIA Crude Oil Imports Change",
+              "actual": "-0.999",
+              "forecast": "0.365",
+              "previous": "1.893",
+              "surprise": -1.364
+            },
+            {
+              "name": "EIA Gasoline Stocks Change",
+              "actual": "1.138",
+              "forecast": "0.685",
+              "previous": "1.733",
+              "surprise": 0.453
+            },
+            {
+              "name": "EIA Distillate Fuel Production Change",
+              "actual": "0.308",
+              "forecast": "0.037",
+              "previous": "-0.012",
+              "surprise": 0.271
+            }
+          ],
+          "actual": "3.288",
+          "resultBrief": {
+            "headline": "EIA ham petrol stokları, hafif düşüş beklenirken 3,29 milyon varil arttı.",
+            "detail": "Ham petrolde 3,29 milyon varillik artış, beklenen 0,12 milyon varillik düşüşün belirgin biçimde üzerinde; ithalatın yaklaşık 1 milyon varil/gün azalmasına rağmen stoklar yükseldi. Benzin stokları 1,14 milyon varil ile beklenen 0,69 milyon varilin üzerinde arttı; distilat stokları ise 1,19 milyon varil ile beklenen 2,60 milyon varilin altında kaldı, distilat üretimi de 0,31 milyon varil/gün yükseldi.",
+            "meaning": "İthalat düşerken ham petrol stoklarının artması, rafineri talebinin zayıf olduğuna ya da yurt içi arzın güçlü seyrettiğine işaret ediyor; benzin stoklarındaki artış da talep tarafını desteklemiyor. WTI ve Brent için mantıksal yön aşağı; tek olumlu kalem, üretim artmasına rağmen beklentinin altında kalan distilat birikimi. USD/CAD'ye etki ise petrol üzerinden dolaylı kalır.",
+            "next": "Rafineri kullanım oranı ve ima edilen benzin talebinin bir sonraki EIA raporunda toparlanıp toparlanmadığı izlenecek. Ham petrol birikiminin tek haftalık bir ithalat ya da ihracat dalgalanması mı, yoksa kalıcı bir eğilim mi olduğunu gelecek haftanın verisi gösterecek."
           }
         }
       ]
@@ -1623,10 +1758,10 @@
           "region": "Kripto",
           "category": "kripto",
           "impact": 2,
-          "volatility": 63,
+          "volatility": 64,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "657,1 mn $ · BTC %14,9 · ETH %15,4"
+            "value": "710,8 mn $ · BTC %16,1 · ETH %16,3"
           },
           "source": {
             "label": "OKX opsiyon verisi",
