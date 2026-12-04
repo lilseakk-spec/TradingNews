@@ -3,12 +3,12 @@
   "label": "29 Kasım – 4 Aralık 2026",
   "start": "2026-11-29",
   "end": "2026-12-04",
-  "updatedAt": "2026-12-04T05:43:34.353Z",
+  "updatedAt": "2026-12-04T13:59:38.355Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-04T05:43:10.714Z"
+    "fetchedAt": "2026-12-04T13:59:15.842Z"
   },
   "ai": {
     "headline": "92 bin beklentili tarım dışı istihdam haftanın ağırlık merkezi",
@@ -1684,7 +1684,6 @@
               "surprise": 0.2
             }
           ],
-          "actual": "51.4",
           "resultBrief": {
             "headline": "Euro Bölgesi nihai hizmet PMI'ı 51.4, bileşik PMI 51.9 ile öncü okumanın 0.2 puan üzerinde kesinleşti; Lagarde'ın konuşma içeriği elimizde yok.",
             "detail": "Hizmet PMI 51.4 (beklenti ve önceki 51.2), bileşik PMI 51.9 (beklenti ve önceki 51.7) geldi; iki ölçü de aynı yönde ve aynı büyüklükte yukarı revize edildi. Lagarde'ın politika, enflasyon ya da faiz yoluna dair ne söylediği verilmediği için konuşmanın tonu değerlendirilemiyor.",
@@ -1794,7 +1793,6 @@
               "surprise": 7.5
             }
           ],
-          "actual": "55.8",
           "resultBrief": {
             "headline": "ABD ISM hizmet PMI'ı 55.8 ile beklentiyi 0.6 puan aştı; iş aktivitesi alt endeksi 59.4'e sıçradı.",
             "detail": "Manşet 55.8 (beklenti 55.2, önceki 54.5) geldi; iş aktivitesi 59.4 ile 51.9 beklentisinin 7.5 puan üzerinde, asıl sürpriz bu kalemde. Fabrika siparişlerinde ayrışma var: manşet %1.0 ile beklentiyi (%0.2) aştı, ancak ulaşım hariç %1.3 beklentinin (%1.9) altında kaldı; ulaşım hariç rakamın manşetin üzerinde olması ulaşım kaleminin negatif katkı verdiğine işaret ediyor. Çekirdek sermaye malı sevkiyatları %0.6 ile beklentiye uydu.",
@@ -1810,49 +1808,6 @@
       "date": "2026-12-04",
       "focus": "11:00'deki BTC/ETH opsiyon vadesi spot fiyatı yoğun pozisyonlu strike seviyelerine çekebilir; vade sonrası serbest kalan pozisyonlar 16:30'daki tarım dışı istihdama girer. Aynı anda Kanada istihdamı da açıklandığı için USDCAD iki ülke verisiyle aynı dakikada fiyatlanacak.",
       "events": [
-        {
-          "id": "okx-opsiyon-vadesi-2026-12-04",
-          "time": "11:00",
-          "date": "2026-12-04",
-          "utc": "2026-12-04T08:00:00.000Z",
-          "title": "BTC ve ETH haftalık opsiyon vadesi",
-          "region": "Kripto",
-          "category": "kripto",
-          "impact": 2,
-          "volatility": 65,
-          "metric": {
-            "label": "vadesi dolan açık pozisyon",
-            "value": "810,9 mn $ · BTC %16,3 · ETH %17,4"
-          },
-          "source": {
-            "label": "OKX opsiyon verisi",
-            "url": "https://www.okx.com"
-          },
-          "affected": [
-            {
-              "symbol": "BTCUSD",
-              "direction": "volatil",
-              "strength": 3
-            },
-            {
-              "symbol": "ETHUSD",
-              "direction": "volatil",
-              "strength": 3
-            },
-            {
-              "symbol": "TOTAL",
-              "direction": "volatil",
-              "strength": 2
-            }
-          ],
-          "brief": {
-            "what": "Bitcoin (BTC) ve Ethereum (ETH) haftalık opsiyon kontratlarının sona ermesidir; vade öncesinde yüksek açık pozisyonlu kullanım fiyatları (strike) spot fiyatı kendine çekebilir.",
-            "why": "Vade 11:00'de, yani tarım dışı istihdamdan beş buçuk saat önce gerçekleşiyor; vade sonrası piyasa yapıcıların korunma pozisyonları serbest kaldığı için BTCUSD ve ETHUSD veriye daha az sabitlenmiş girer.",
-            "above": "Spot, yoğun açık pozisyonlu strike seviyelerinin üstünde kalırsa alım opsiyonu satıcılarının korunma amaçlı spot alımı yukarı hareketi destekler; vade sonrası BTCUSD ve ETHUSD'de yukarı yönlü serbest alan oluşur ve TOTAL'e yansır.",
-            "below": "Spot, yoğun açık pozisyonlu strike seviyelerinin altında kalırsa satım opsiyonu korunmaları spot satışını hızlandırır; vade sonrası BTCUSD ve ETHUSD'de aşağı yönlü baskı tarım dışı istihdam öncesi derinleşebilir, TOTAL geriler.",
-            "watch": "Vadeden sonraki saatlerde opsiyon oynaklık beklentisinin ve fonlama oranlarının nasıl değiştiği, tarım dışı istihdam tepkisinin büyüklüğü hakkında ipucu verir."
-          }
-        },
         {
           "id": "2026-12-04-EUR-retail-sales-m-m",
           "time": "13:00",
@@ -1900,6 +1855,29 @@
             "above": "Güçlü telafi Avro Bölgesi iç talebinin dirençli olduğunu gösterir; ECB'nin gevşemeye ihtiyacı azalır, DE10Y yükselir, EURUSD ve EURJPY yukarı gider.",
             "below": "Zayıf telafi tüketimin yavaşladığını gösterir; ECB gevşeme beklentisi artar, DE10Y geriler, EURUSD ve EURJPY aşağı gider, DAX40 tüketim hisselerinde baskı görür.",
             "watch": "16:30'daki ABD istihdam verisi yaklaştıkça etkisi hızla söner; önceki -0,7% okumasının revizyonu tek kalıcı sinyaldir."
+          },
+          "results": [
+            {
+              "name": "Retail Sales y/y",
+              "actual": "0.1",
+              "forecast": "1",
+              "previous": "0.4",
+              "surprise": -0.9
+            },
+            {
+              "name": "Retail Sales m/m",
+              "actual": "0.4",
+              "forecast": "0",
+              "previous": "-0.7",
+              "surprise": 0.4
+            }
+          ],
+          "actual": "0.1",
+          "resultBrief": {
+            "headline": "Euro Bölgesi perakende satışları ekimde aylık %0,4 artarak %0 beklentisini aştı, ancak yıllık artış %0,1 ile %1 beklentisinin çok altında kaldı.",
+            "detail": "Aylık %0,4'lük artış, önceki ayın -%0,7'lik düşüşünü yalnızca kısmen telafi ediyor; yıllık oran ise %0,4'ten %0,1'e geriledi. Aylık beklenti aşılırken yıllık oranın sert ıskalaması, önceki ayların aşağı revize edildiğine ya da baz etkisine işaret edebilir; revizyon verisi ve aynı anda açıklanan İtalya rakamı elimizde yok.",
+            "meaning": "Aylık toparlanma teknik bir geri dönüş görünümünde; yıllık bazda tüketim neredeyse yatay seyrediyor ve hanehalkı talebinin zayıf kaldığını teyit ediyor. Sinyal karışık olduğu için ECB beklentisini değiştirecek güçte değil; EUR/USD için yön, aynı gün açıklanan ABD istihdam verisinin gölgesinde kalır.",
+            "next": "Revize edilen eylül verisi ve İtalya kalemi, yıllık ıskalamanın kaynağını netleştirecek. Ardından Aralık ECB toplantısındaki projeksiyonlar ve aralık öncü PMI'larının hizmet/tüketim bileşenleri, talep zayıflığının kalıcılığını sınayacak."
           }
         },
         {
@@ -1970,6 +1948,36 @@
             "above": "92 binin belirgin üstündeki okuma yavaşlama tezini çürütür; Fed indirim beklentisi geri çekilir, US02Y ve DXY yükselir, EURUSD aşağı, USDJPY yukarı, XAUUSD aşağı gider, yükselen kısa vadeli faiz BTCUSD ve US100'ü baskılar.",
             "below": "92 binin altındaki okuma yavaşlamanın derinleştiğini gösterir; Fed indirim beklentisi artar, US02Y ve DXY düşer, EURUSD ve XAUUSD yukarı gider, BTCUSD ve US100 düşen faizden destek alır; ancak okuma negatife dönerse büyüme korkusu US100'deki kazancı sınırlayabilir.",
             "watch": "Önceki 165 binlik okumanın revizyonu ve saatlik ücret artışı, manşet rakamla ters yönde gelirse piyasanın tepkisini tamamen değiştirebilir."
+          },
+          "results": [
+            {
+              "name": "Unemployment Rate",
+              "actual": "4",
+              "forecast": "4.1",
+              "previous": "4.1",
+              "surprise": -0.1
+            },
+            {
+              "name": "Nonfarm Payrolls",
+              "actual": "-6",
+              "forecast": "37",
+              "previous": "165",
+              "surprise": -43
+            },
+            {
+              "name": "Participation Rate",
+              "actual": "61.8",
+              "forecast": "62.1",
+              "previous": "61.9",
+              "surprise": -0.3
+            }
+          ],
+          "actual": "4",
+          "resultBrief": {
+            "headline": "ABD'de tarım dışı istihdam kasımda 6 bin azaldı; beklenti 37 bin artıştı, işsizlik oranı ise %4,1'den %4,0'a indi.",
+            "detail": "Manşet istihdam beklentinin 43 bin altında geldi ve önceki ayın 165 binlik artışından sert bir dönüşü işaret ediyor. İşsizlik oranındaki düşüş, katılım oranının %61,9'dan %61,8'e gerilemesiyle (beklenti %62,1) açıklanıyor: İş gücü daraldığı için oran düştü, istihdam artışı yüzünden değil. Ortalama saatlik kazanç verisi elimizde yok.",
+            "meaning": "Negatif bordro rakamı Fed'in faiz indirimi beklentisini destekleyen güvercin bir sinyal; mantıksal yön, kısa vadeli ABD faizleri ve dolar üzerinde aşağı yönlü baskı. Düşen işsizlik oranı bu sinyali kısmen törpüleyebilir, ancak bunun katılım kaybından kaynaklanması oranın sıkı piyasa göstergesi olarak okunmasını zayıflatıyor.",
+            "next": "Önceki ayların revizyonları ve elimizde olmayan saatlik kazanç verisi kritik: 165 binlik artışın aşağı revize edilmesi zayıflık trendini teyit eder, güçlü bir ücret artışı ise güvercin okumayı sınırlar. Sonraki adımda haftalık işsizlik başvuruları, kasım TÜFE ve Aralık FOMC kararıyla birlikte açıklanacak nokta grafiği izlenecek."
           }
         },
         {
