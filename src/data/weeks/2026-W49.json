@@ -3,12 +3,12 @@
   "label": "29 Kasım – 4 Aralık 2026",
   "start": "2026-11-29",
   "end": "2026-12-04",
-  "updatedAt": "2026-12-03T04:36:26.592Z",
+  "updatedAt": "2026-12-04T05:43:34.353Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-03T04:35:42.406Z"
+    "fetchedAt": "2026-12-04T05:43:10.714Z"
   },
   "ai": {
     "headline": "92 bin beklentili tarım dışı istihdam haftanın ağırlık merkezi",
@@ -1157,7 +1157,6 @@
               "surprise": 0
             }
           ],
-          "actual": "1.9",
           "resultBrief": {
             "headline": "Avustralya ekonomisi 3. çeyrekte beklentiye paralel %0,3 büyüdü, ancak deflatör -%0,6 ile beklenenden sert düştü.",
             "detail": "Çeyreklik büyüme %0,3 ile tam beklentide geldi ve önceki %0,4'ün altında kaldı; yıllık büyüme %1,9 ile beklenen %1,5'i aştı ama önceki %2,1'den geriledi. Çeyreklik verinin tutarlı olması, yıllık sapmanın büyük ihtimalle önceki çeyreklerdeki yukarı revizyonlardan geldiğini düşündürüyor; zincirleme fiyat endeksi ise -%0,6 ile beklenen -%0,2'den belirgin biçimde zayıf.",
@@ -1255,7 +1254,6 @@
               "surprise": -28.503
             }
           ],
-          "actual": "-4.234",
           "resultBrief": {
             "headline": "İspanya'da kayıtlı işsiz sayısı 24.269 kişilik artış beklenirken 4.234 kişi azaldı.",
             "detail": "Kayıtlı işsizlikte 4.234 kişilik düşüş, beklenen 24.269 kişilik artışın ve önceki ayki 43.128 kişilik artışın belirgin biçimde altında kaldı. Kasım ayında sezonsal olarak artış beklendiği düşünüldüğünde, bu düşüş güçlü bir sapma anlamına geliyor.",
@@ -1371,7 +1369,6 @@
               "surprise": 0.1
             }
           ],
-          "actual": "6.5",
           "resultBrief": {
             "headline": "İtalya'da işsizlik oranı beklenen %6,4'ün üzerinde %6,5'e yükseldi.",
             "detail": "Oran beklentiyi 0,1 puan aştı ve önceki %6,3'ten 0,2 puan arttı; bu da art arda yükselişe işaret ediyor. Sapmanın kendisi küçük, ancak yönü İspanya'daki güçlü veriyle çelişiyor.",
@@ -1433,7 +1430,6 @@
               "surprise": 0.1
             }
           ],
-          "actual": "6.6",
           "resultBrief": {
             "headline": "Euro Bölgesi'nde işsizlik oranı beklenen %6,5 yerine %6,6'ya çıktı.",
             "detail": "Oran beklentiyi ve önceki ayı 0,1 puan aştı; sapma sınırlı. Ülke kırılımında ayrışma belirgin: İspanya'da işsizlik beklenmedik şekilde düşerken İtalya'da yükseldi.",
@@ -1515,7 +1511,6 @@
               "surprise": -12
             }
           ],
-          "actual": "76",
           "resultBrief": {
             "headline": "ADP özel sektör istihdamı 88 bin beklentiye karşılık 76 bin arttı.",
             "detail": "Gelen rakam beklentinin 12 bin, önceki 86 binin ise 10 bin altında kaldı. Sapma orta büyüklükte, ancak istihdam artışındaki yavaşlama eğilimiyle uyumlu.",
@@ -1605,7 +1600,6 @@
               "surprise": 0.271
             }
           ],
-          "actual": "3.288",
           "resultBrief": {
             "headline": "EIA ham petrol stokları, hafif düşüş beklenirken 3,29 milyon varil arttı.",
             "detail": "Ham petrolde 3,29 milyon varillik artış, beklenen 0,12 milyon varillik düşüşün belirgin biçimde üzerinde; ithalatın yaklaşık 1 milyon varil/gün azalmasına rağmen stoklar yükseldi. Benzin stokları 1,14 milyon varil ile beklenen 0,69 milyon varilin üzerinde arttı; distilat stokları ise 1,19 milyon varil ile beklenen 2,60 milyon varilin altında kaldı, distilat üretimi de 0,31 milyon varil/gün yükseldi.",
@@ -1673,6 +1667,29 @@
             "above": "Şahin ton DE10Y'yi yükseltir ve EURUSD ile EURJPY'yi yukarı taşır; DXY'nin geri çekilmesi cuma öncesi BTCUSD ve US100 için dolar tarafında destek oluşturur.",
             "below": "Güvercin ton DE10Y'yi düşürür, EURUSD ve EURJPY geriler; DXY'nin güçlenmesi cuma öncesi BTCUSD ve US100 üzerinde dolar kaynaklı baskı yaratır.",
             "watch": "Üç konuşma arasında söylem tutarlıysa etkisi azalır; tek bir ifade değişikliği bile EURUSD'yi cuma öncesi yeniden konumlandırır."
+          },
+          "results": [
+            {
+              "name": "S&P Global Services PMI",
+              "actual": "51.4",
+              "forecast": "51.2",
+              "previous": "51.2",
+              "surprise": 0.2
+            },
+            {
+              "name": "S&P Global Composite PMI",
+              "actual": "51.9",
+              "forecast": "51.7",
+              "previous": "51.7",
+              "surprise": 0.2
+            }
+          ],
+          "actual": "51.4",
+          "resultBrief": {
+            "headline": "Euro Bölgesi nihai hizmet PMI'ı 51.4, bileşik PMI 51.9 ile öncü okumanın 0.2 puan üzerinde kesinleşti; Lagarde'ın konuşma içeriği elimizde yok.",
+            "detail": "Hizmet PMI 51.4 (beklenti ve önceki 51.2), bileşik PMI 51.9 (beklenti ve önceki 51.7) geldi; iki ölçü de aynı yönde ve aynı büyüklükte yukarı revize edildi. Lagarde'ın politika, enflasyon ya da faiz yoluna dair ne söylediği verilmediği için konuşmanın tonu değerlendirilemiyor.",
+            "meaning": "0.2 puanlık yukarı revizyon küçük bir sürpriz; ılımlı genişleme alanındaki aktiviteyi teyit ediyor ama ECB beklentisini tek başına değiştirecek büyüklükte değil. EUR/USD ve EUR/JPY için mantıksal yön hafif destekleyici, Bund faizleri için hafif yukarı baskı; asıl yönü Lagarde'ın tonu belirler ve bu bilgi elimizde yok.",
+            "next": "Aralık ECB toplantısı öncesi gelecek Euro Bölgesi enflasyon verileri ve ücret göstergeleri, bu sınırlı toparlanmanın politika beklentisine yansıyıp yansımayacağını gösterecek. Lagarde'ın açıklamalarının metni ya da özetleri, konuşmanın şahin mi güvercin mi okunacağını netleştirecek."
           }
         },
         {
@@ -1739,6 +1756,50 @@
             "above": "Beklentiyi aşan okuma hizmet sektörünün güçlü kaldığını gösterir; Fed indirim beklentisi geri çekilir, US10Y ve DXY yükselir, EURUSD aşağı, USDJPY yukarı, XAUUSD ve XAGUSD aşağı gider, BTCUSD baskılanır.",
             "below": "Beklentinin altındaki okuma hizmet tarafında ivme kaybını gösterir; US10Y ve DXY geriler, EURUSD ve XAUUSD yukarı gider, BTCUSD ve US500 düşen faizden destek alır.",
             "watch": "İstihdam alt endeksinin 50'nin altına inip inmediği, 92 binlik tarım dışı istihdam beklentisinin aşağı ya da yukarı riskini belirleyecek."
+          },
+          "results": [
+            {
+              "name": "ISM Non-Manufacturing PMI",
+              "actual": "55.8",
+              "forecast": "55.2",
+              "previous": "54.5",
+              "surprise": 0.6
+            },
+            {
+              "name": "Factory Orders m/m",
+              "actual": "1",
+              "forecast": "0.2",
+              "previous": "1.8",
+              "surprise": 0.8
+            },
+            {
+              "name": "Factory Orders excl. Transportation m/m",
+              "actual": "1.3",
+              "forecast": "1.9",
+              "previous": "1.3",
+              "surprise": -0.6
+            },
+            {
+              "name": "Nondefense Capital Goods Shipments excl. Aircraft m/m",
+              "actual": "0.6",
+              "forecast": "0.6",
+              "previous": "0.6",
+              "surprise": 0
+            },
+            {
+              "name": "ISM Non-Manufacturing Business Activity",
+              "actual": "59.4",
+              "forecast": "51.9",
+              "previous": "53.8",
+              "surprise": 7.5
+            }
+          ],
+          "actual": "55.8",
+          "resultBrief": {
+            "headline": "ABD ISM hizmet PMI'ı 55.8 ile beklentiyi 0.6 puan aştı; iş aktivitesi alt endeksi 59.4'e sıçradı.",
+            "detail": "Manşet 55.8 (beklenti 55.2, önceki 54.5) geldi; iş aktivitesi 59.4 ile 51.9 beklentisinin 7.5 puan üzerinde, asıl sürpriz bu kalemde. Fabrika siparişlerinde ayrışma var: manşet %1.0 ile beklentiyi (%0.2) aştı, ancak ulaşım hariç %1.3 beklentinin (%1.9) altında kaldı; ulaşım hariç rakamın manşetin üzerinde olması ulaşım kaleminin negatif katkı verdiğine işaret ediyor. Çekirdek sermaye malı sevkiyatları %0.6 ile beklentiye uydu.",
+            "meaning": "Hizmet sektöründeki güçlü ivme Fed'in faiz indirimlerini hızlandırma gerekçesini zayıflatır. ABD faizleri ve dolar lehine çalışır; mantıksal yön DXY ve USD/JPY için yukarı, EUR/USD ve altın için aşağıdır. Fiyatlar ve istihdam alt endeksleri verilmediği için enflasyon kanalı değerlendirilemiyor; sanayi tarafındaki karışık sipariş verisi hikâyeyi hizmetlerle sınırlı tutuyor.",
+            "next": "Cuma günkü tarım dışı istihdam ve ortalama saatlik kazançlar, hizmetlerdeki bu gücün istihdama ve ücretlere yansıyıp yansımadığını test edecek. Aralık FOMC öncesi açıklanacak TÜFE ise güçlü aktivitenin fiyat baskısına dönüşüp dönüşmediğini gösterecek; fabrika siparişlerindeki revizyonlar da sanayi tarafını netleştirecek."
           }
         }
       ]
@@ -1758,10 +1819,10 @@
           "region": "Kripto",
           "category": "kripto",
           "impact": 2,
-          "volatility": 64,
+          "volatility": 65,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "710,8 mn $ · BTC %16,1 · ETH %16,3"
+            "value": "810,9 mn $ · BTC %16,3 · ETH %17,4"
           },
           "source": {
             "label": "OKX opsiyon verisi",
