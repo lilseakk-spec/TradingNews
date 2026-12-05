@@ -3,12 +3,12 @@
   "label": "29 Kasım – 4 Aralık 2026",
   "start": "2026-11-29",
   "end": "2026-12-04",
-  "updatedAt": "2026-12-04T13:59:38.355Z",
+  "updatedAt": "2026-12-05T13:59:28.536Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-04T13:59:15.842Z"
+    "fetchedAt": "2026-12-05T13:59:28.536Z"
   },
   "ai": {
     "headline": "92 bin beklentili tarım dışı istihdam haftanın ağırlık merkezi",
@@ -1872,7 +1872,6 @@
               "surprise": 0.4
             }
           ],
-          "actual": "0.1",
           "resultBrief": {
             "headline": "Euro Bölgesi perakende satışları ekimde aylık %0,4 artarak %0 beklentisini aştı, ancak yıllık artış %0,1 ile %1 beklentisinin çok altında kaldı.",
             "detail": "Aylık %0,4'lük artış, önceki ayın -%0,7'lik düşüşünü yalnızca kısmen telafi ediyor; yıllık oran ise %0,4'ten %0,1'e geriledi. Aylık beklenti aşılırken yıllık oranın sert ıskalaması, önceki ayların aşağı revize edildiğine ya da baz etkisine işaret edebilir; revizyon verisi ve aynı anda açıklanan İtalya rakamı elimizde yok.",
@@ -1972,7 +1971,6 @@
               "surprise": -0.3
             }
           ],
-          "actual": "4",
           "resultBrief": {
             "headline": "ABD'de tarım dışı istihdam kasımda 6 bin azaldı; beklenti 37 bin artıştı, işsizlik oranı ise %4,1'den %4,0'a indi.",
             "detail": "Manşet istihdam beklentinin 43 bin altında geldi ve önceki ayın 165 binlik artışından sert bir dönüşü işaret ediyor. İşsizlik oranındaki düşüş, katılım oranının %61,9'dan %61,8'e gerilemesiyle (beklenti %62,1) açıklanıyor: İş gücü daraldığı için oran düştü, istihdam artışı yüzünden değil. Ortalama saatlik kazanç verisi elimizde yok.",
