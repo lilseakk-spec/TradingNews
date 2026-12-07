@@ -3,12 +3,12 @@
   "label": "13 – 18 Aralık 2026",
   "start": "2026-12-13",
   "end": "2026-12-18",
-  "updatedAt": "2026-12-06T14:58:31.399Z",
+  "updatedAt": "2026-12-07T16:39:08.811Z",
   "preliminary": true,
   "calendarSource": {
     "label": "biquote ekonomik takvim (on izleme)",
     "url": "https://biquote.io/api/calendar",
-    "fetchedAt": "2026-12-06T14:58:31.399Z"
+    "fetchedAt": "2026-12-07T16:39:08.811Z"
   },
   "ai": {
     "headline": "Takvim ön izlemesi",
@@ -21,7 +21,7 @@
     "watchlist": [],
     "risks": [],
     "generatedBy": "bekliyor",
-    "generatedAt": "2026-12-06T14:58:31.399Z"
+    "generatedAt": "2026-12-07T16:39:08.811Z"
   },
   "days": [
     {
@@ -1416,7 +1416,7 @@
           "volatility": 59,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "438,7 mn $ · BTC %10,3 · ETH %11"
+            "value": "474,3 mn $ · BTC %10,9 · ETH %11,8"
           },
           "source": {
             "label": "OKX opsiyon verisi",
