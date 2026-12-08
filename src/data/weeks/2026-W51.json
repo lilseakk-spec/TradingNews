@@ -3,12 +3,12 @@
   "label": "13 – 18 Aralık 2026",
   "start": "2026-12-13",
   "end": "2026-12-18",
-  "updatedAt": "2026-12-07T16:39:08.811Z",
+  "updatedAt": "2026-12-08T16:12:52.385Z",
   "preliminary": true,
   "calendarSource": {
     "label": "biquote ekonomik takvim (on izleme)",
     "url": "https://biquote.io/api/calendar",
-    "fetchedAt": "2026-12-07T16:39:08.811Z"
+    "fetchedAt": "2026-12-08T16:12:52.385Z"
   },
   "ai": {
     "headline": "Takvim ön izlemesi",
@@ -21,7 +21,7 @@
     "watchlist": [],
     "risks": [],
     "generatedBy": "bekliyor",
-    "generatedAt": "2026-12-07T16:39:08.811Z"
+    "generatedAt": "2026-12-08T16:12:52.385Z"
   },
   "days": [
     {
@@ -1383,6 +1383,7 @@
           "category": "buyume",
           "impact": 3,
           "volatility": 56,
+          "previous": "0.7%",
           "source": {
             "label": "Forex Factory takvimi"
           },
@@ -1416,7 +1417,7 @@
           "volatility": 59,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "474,3 mn $ · BTC %10,9 · ETH %11,8"
+            "value": "465,5 mn $ · BTC %11,1 · ETH %11,5"
           },
           "source": {
             "label": "OKX opsiyon verisi",
@@ -1451,6 +1452,8 @@
           "category": "istihdam",
           "impact": 2,
           "volatility": 50,
+          "forecast": "5.2%",
+          "previous": "5.2%",
           "source": {
             "label": "Forex Factory takvimi"
           },

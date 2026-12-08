@@ -242,6 +242,15 @@
       "outputTokens": 4587,
       "cost": 0.09861,
       "items": 3
+    },
+    {
+      "at": "2026-12-08T16:13:21.666Z",
+      "job": "sonuc",
+      "model": "claude-opus-5-5",
+      "inputTokens": 1707,
+      "outputTokens": 2610,
+      "cost": 0.05903,
+      "items": 3
     }
   ]
 }

@@ -3,12 +3,12 @@
   "label": "6 – 11 Aralık 2026",
   "start": "2026-12-06",
   "end": "2026-12-11",
-  "updatedAt": "2026-12-07T16:39:52.067Z",
+  "updatedAt": "2026-12-08T16:13:21.665Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-07T16:39:07.604Z"
+    "fetchedAt": "2026-12-08T16:12:51.012Z"
   },
   "ai": {
     "headline": "fed artırımı ve ertesi gün tüfe: sıkılaşma döngüsü sınavda",
@@ -108,7 +108,6 @@
               "previous": "758.504"
             }
           ],
-          "actual": "765.676",
           "resultBrief": {
             "headline": "İsviçre döviz rezervleri 758,5'ten 765,7 milyar CHF'ye yükseldi; başlıktaki işsizlik oranı rakamı elimizde yok.",
             "detail": "Gelen tek ölçü SNB döviz rezervleri ve yaklaşık 7,2 milyar CHF (%0,9) artış gösteriyor. Beklenti verilmediği için sürpriz ölçülemiyor, işsizlik oranı da ölçüler arasında olmadığından işgücü piyasası hakkında yorum yapılamaz.",
@@ -242,7 +241,6 @@
               "surprise": 0
             }
           ],
-          "actual": "0.7",
           "resultBrief": {
             "headline": "Euro Bölgesi revize GSYH'de veriler çelişkili: bir seri çeyreklik %0,7 (beklenti %0,2), diğeri beklentiyle aynı %0,4.",
             "detail": "'GDP Growth Rate' serisi çeyreklik %0,7 (önceki 0,4) ve yıllık %2,0 (beklenti 1,7) ile belirgin yukarı sapıyor; 'GDP' serisi ise çeyreklik %0,4 ve yıllık %1,3 ile beklenti ve önceki değerle birebir aynı. İstihdam çeyreklik %0,0 ile yatay; aynı çeyrek için iki farklı büyüme rakamı birlikte doğru olamaz ve hangisinin resmi Euro Bölgesi verisi olduğu belirsiz.",
@@ -332,7 +330,6 @@
               "surprise": 0
             }
           ],
-          "actual": "0",
           "resultBrief": {
             "headline": "Euro Bölgesi istihdamı çeyreklik %0,0, yıllık %0,4 ile beklentiyle birebir geldi.",
             "detail": "Her iki ölçü de hem beklenti hem önceki değerle aynı; istihdam üst üste ikinci çeyrekte yatay. Aynı bültendeki GSYH ölçüleri ise çelişkili: bir seri %0,7 (beklenti 0,2), diğeri %0,4 (beklenti 0,4) gösteriyor.",
@@ -431,6 +428,50 @@
             "above": "Kazanç %3.8'in üstünde gelirse BoJ'un artırım beklentisi güçlenir, Japon faizleri yükselir ve yen alıcı bulur. USDJPY ve EURJPY aşağı gider. Güçlü yen ihracatçı kârlarını sıkıştırarak NIKKEI225'e baskı yapar.",
             "below": "Kazanç %3.8'in altında gelirse BoJ'un normalleşme beklentisi zayıflar ve faiz farkı yenin aleyhine açılır. USDJPY ve EURJPY yukarı gider. Zayıf yen ihracatçıların yen bazlı gelirini artırarak NIKKEI225'i destekler.",
             "watch": "İkramiyeler hariç düzenli kazanç ve enflasyondan arındırılmış reel ücretler izlenmeli; ikramiye kaynaklı dalgalanma manşeti saptırabilir."
+          },
+          "results": [
+            {
+              "name": "Household Spending y/y",
+              "actual": "-1.4",
+              "forecast": "-3.7",
+              "previous": "-6.8",
+              "surprise": 2.3
+            },
+            {
+              "name": "Real Wage y/y",
+              "actual": "0.9",
+              "forecast": "2.2",
+              "previous": "2.2",
+              "surprise": -1.3
+            },
+            {
+              "name": "Household Spending m/m",
+              "actual": "1.9",
+              "forecast": "2.6",
+              "previous": "-2.8",
+              "surprise": -0.7
+            },
+            {
+              "name": "Labor Cash Earnings y/y",
+              "actual": "3.6",
+              "forecast": "4.3",
+              "previous": "4.6",
+              "surprise": -0.7
+            },
+            {
+              "name": "Overtime Pay y/y",
+              "actual": "4",
+              "forecast": "3.7",
+              "previous": "3.6",
+              "surprise": 0.3
+            }
+          ],
+          "actual": "-1.4",
+          "resultBrief": {
+            "headline": "Japonya'da nominal ücret artışı %3,6'ya geriledi; %4,3 beklentinin ve önceki %4,6'nın belirgin altında kaldı.",
+            "detail": "Reel ücretler %0,9 ile %2,2 beklentinin yarısından azında kaldı, buna karşın fazla mesai ödemeleri %4,0 ile beklentiyi (%3,7) aştı. Aynı saatte gelen hane harcaması yıllık -%1,4 ile beklenenden (-%3,7) çok daha az daraldı, ancak aylık %1,9 ile %2,6 beklentinin altında kaldı.",
+            "meaning": "Asıl sinyal ücret tarafında: 0,7 puanlık nominal ıska, BoJ'nin faiz artırımı gerekçesi olan ücret-fiyat sarmalı anlatısını zayıflatır ve mantıksal yönü yen aleyhine, USD/JPY ile EUR/JPY lehinedir. Güçlü fazla mesai ve yıllık bazda iyileşen harcama, emek talebinin ve tüketimin çökmediğini gösterdiği için bu etkiyi kısmen dengeler.",
+            "next": "Ücret verisi aylık bazda sık revize edilir, bu yüzden düşüşün kalıcılığını bir sonraki ayın okuması teyit edecek. Daha belirleyici olan, Aralık Tankan anketi ve BoJ'nin Aralık toplantısındaki ücret değerlendirmesi."
           }
         },
         {
@@ -475,6 +516,50 @@
             "above": "Büyüme pozitife revize edilirse BoJ'un sıkılaştırma alanı genişler ve yen güçlenir. USDJPY ve EURJPY aşağı gider. NIKKEI225 güçlü iç talep ile güçlü yen arasında sıkışır.",
             "below": "Büyüme daralmaya revize edilirse BoJ'un artırım yapması zorlaşır ve yen satılır. USDJPY ve EURJPY yukarı gider. Zayıf yen ihracatçı kârlarını desteklediği için NIKKEI225 tutunabilir.",
             "watch": "Deflatörün yıllık değişimi izlenmeli; büyüme düz kalsa bile deflatör yüksekse BoJ okuması şahin kalır. Özel sermaye harcaması revizyonu da takip edilmeli."
+          },
+          "results": [
+            {
+              "name": "GDP y/y",
+              "actual": "-0.8",
+              "forecast": "-0.1",
+              "previous": "-0.1",
+              "surprise": -0.7
+            },
+            {
+              "name": "GDP q/q",
+              "actual": "-0.2",
+              "forecast": "0",
+              "previous": "0",
+              "surprise": -0.2
+            },
+            {
+              "name": "GDP Price Index y/y",
+              "actual": "2.5",
+              "forecast": "2.4",
+              "previous": "2.4",
+              "surprise": 0.1
+            },
+            {
+              "name": "Net Exports Contribution to GDP q/q",
+              "actual": "-0.7",
+              "forecast": "-0.6",
+              "previous": "-0.6",
+              "surprise": -0.1
+            },
+            {
+              "name": "Private Non-Residential Investment q/q",
+              "actual": "1.8",
+              "forecast": "1.6",
+              "previous": "1.6",
+              "surprise": 0.2
+            }
+          ],
+          "actual": "-0.8",
+          "resultBrief": {
+            "headline": "Japonya 3. çeyrek GSYH'si %0'dan -%0,2'ye aşağı revize edildi; ön tahmindeki durgunluk daralmaya döndü.",
+            "detail": "Yıllık bazda okuma -%0,1'den -%0,8'e indi; net ihracat katkısı -0,7 puanla ön tahminden biraz daha olumsuz geldi. Buna karşılık özel sektör yatırımları %1,6'dan %1,8'e, GSYH deflatörü %2,4'ten %2,5'e yukarı revize edildi; özel tüketim kalemi elimizdeki verilerde yok.",
+            "meaning": "Revizyon büyüklüğü sınırlı (0,2 puan) ve bozulma dış talepten geliyor. İç yatırımın güçlenmesi ve deflatörün yükselmesi, BoJ açısından enflasyon-yatırım tarafını desteklediğinden net etki karışık. Büyüme cephesi yen aleyhine, fiyat-yatırım cephesi yen lehine okunur; ücret verisiyle birlikte değerlendirildiğinde gün genelinde ağırlık hafifçe güvercin tarafa kayıyor.",
+            "next": "Aralık Tankan'ındaki büyük imalatçı güveni ve yatırım planları, yatırım revizyonunun sürdürülebilirliğini teyit edecek. Net ihracat zayıflığının devamı ise bir sonraki dış ticaret verisinden izlenecek."
           }
         },
         {
@@ -511,6 +596,22 @@
             "above": "Satışlar %1.3'ün üstünde gelirse tüketimin dirençli olduğu okunur ve BoE'den gevşeme beklentisi geri çekilir. GBPUSD yukarı gider. FTSE100'de iç piyasa perakendecileri desteklenir ama güçlü sterlin endeksi ağırlaştırır.",
             "below": "Satışlar %1.3'ün altında gelirse hane talebinin zayıfladığı okunur ve BoE'den gevşeme fiyatlaması artar. Sterlin faiz desteğini kaybeder, GBPUSD aşağı gider. Zayıf sterlin ihracatçı ağırlıklı FTSE100'e destek verir.",
             "watch": "Gıda ve gıda dışı ayrımına bakılmalı; artış gıda fiyatlarından geliyorsa bu hacim büyümesi değil enflasyon olarak okunur."
+          },
+          "results": [
+            {
+              "name": "BRC Retail Sales Monitor YoY",
+              "actual": "0.2",
+              "forecast": "1.3",
+              "previous": "1.1",
+              "surprise": -1.1
+            }
+          ],
+          "actual": "0.2",
+          "resultBrief": {
+            "headline": "İngiltere BRC perakende satışları yıllık yalnızca %0,2 arttı; %1,3 beklenti ve önceki %1,1 ile karşılaştırıldığında sert bir yavaşlama.",
+            "detail": "Tek ölçü var ve 1,1 puanla beklentinin belirgin altında kaldı; satışlar fiilen yatay seyretti. Alt kırılım (gıda ve gıda dışı) elimizdeki veride yok.",
+            "meaning": "Zayıf hane harcaması, BoE'nin faiz indirimi beklentisini destekleyen yönde bir veri; mantıksal etki sterlin aleyhinedir ve takip edilen GBP/USD yukarı senaryosuyla ters düşer. Ancak BRC üye perakendecilerin anketidir ve Kasım dönemi, Black Friday'in hangi haftaya düştüğüne bağlı olarak bozulmaya açıktır.",
+            "next": "Okumanın sinyal mi takvim etkisi mi olduğunu ONS'un Kasım perakende satış verisi netleştirecek. Hemen öncesinde gelecek İngiltere istihdam ve TÜFE verileri ise BoE'nin Aralık kararı için tüketim verisinden daha ağırlıklı."
           }
         },
         {
@@ -555,15 +656,16 @@
         },
         {
           "id": "2026-12-08-USD-adp-weekly-employment-change",
-          "time": "16:15",
+          "time": "16:14",
           "date": "2026-12-08",
-          "utc": "2026-12-08T13:15:00.000Z",
+          "utc": "2026-12-08T13:14:00.000Z",
           "title": "ADP Weekly Employment Change",
           "region": "ABD",
           "currency": "USD",
           "category": "istihdam",
           "impact": 2,
           "volatility": 42,
+          "previous": "21.0K",
           "source": {
             "label": "Forex Factory takvimi"
           },
@@ -1280,10 +1382,10 @@
           "region": "Kripto",
           "category": "kripto",
           "impact": 2,
-          "volatility": 66,
+          "volatility": 67,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "742,9 mn $ · BTC %16,9 · ETH %19,3"
+            "value": "748 mn $ · BTC %17,6 · ETH %19,6"
           },
           "source": {
             "label": "OKX opsiyon verisi",
