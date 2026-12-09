@@ -3,12 +3,12 @@
   "label": "6 – 11 Aralık 2026",
   "start": "2026-12-06",
   "end": "2026-12-11",
-  "updatedAt": "2026-12-08T16:13:21.665Z",
+  "updatedAt": "2026-12-09T18:42:14.590Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-08T16:12:51.012Z"
+    "fetchedAt": "2026-12-09T18:41:42.867Z"
   },
   "ai": {
     "headline": "fed artırımı ve ertesi gün tüfe: sıkılaşma döngüsü sınavda",
@@ -466,7 +466,6 @@
               "surprise": 0.3
             }
           ],
-          "actual": "-1.4",
           "resultBrief": {
             "headline": "Japonya'da nominal ücret artışı %3,6'ya geriledi; %4,3 beklentinin ve önceki %4,6'nın belirgin altında kaldı.",
             "detail": "Reel ücretler %0,9 ile %2,2 beklentinin yarısından azında kaldı, buna karşın fazla mesai ödemeleri %4,0 ile beklentiyi (%3,7) aştı. Aynı saatte gelen hane harcaması yıllık -%1,4 ile beklenenden (-%3,7) çok daha az daraldı, ancak aylık %1,9 ile %2,6 beklentinin altında kaldı.",
@@ -554,7 +553,6 @@
               "surprise": 0.2
             }
           ],
-          "actual": "-0.8",
           "resultBrief": {
             "headline": "Japonya 3. çeyrek GSYH'si %0'dan -%0,2'ye aşağı revize edildi; ön tahmindeki durgunluk daralmaya döndü.",
             "detail": "Yıllık bazda okuma -%0,1'den -%0,8'e indi; net ihracat katkısı -0,7 puanla ön tahminden biraz daha olumsuz geldi. Buna karşılık özel sektör yatırımları %1,6'dan %1,8'e, GSYH deflatörü %2,4'ten %2,5'e yukarı revize edildi; özel tüketim kalemi elimizdeki verilerde yok.",
@@ -606,7 +604,6 @@
               "surprise": -1.1
             }
           ],
-          "actual": "0.2",
           "resultBrief": {
             "headline": "İngiltere BRC perakende satışları yıllık yalnızca %0,2 arttı; %1,3 beklenti ve önceki %1,1 ile karşılaştırıldığında sert bir yavaşlama.",
             "detail": "Tek ölçü var ve 1,1 puanla beklentinin belirgin altında kaldı; satışlar fiilen yatay seyretti. Alt kırılım (gıda ve gıda dışı) elimizdeki veride yok.",
@@ -763,6 +760,20 @@
             "above": "Faiz yolu projeksiyonu ek artırımlar gösterirse Yeni Zelanda kısa vadeli faizleri yükselir ve NZDUSD yukarı gider. Bölgesel faiz algısıyla AUDUSD sınırlı destek bulur.",
             "below": "Metin artırımın döngünün sonu olduğunu ima ederse karar güvercin bir artırım olarak okunur. NZDUSD artırıma rağmen aşağı gider; AUDUSD sınırlı etkilenir.",
             "watch": "Faiz yolu projeksiyonunun zirve noktası ve bu zirveye ne zaman ulaşıldığı izlenmeli."
+          },
+          "results": [
+            {
+              "name": "RBNZ Interest Rate Decision",
+              "actual": "3",
+              "previous": "2.75"
+            }
+          ],
+          "actual": "3",
+          "resultBrief": {
+            "headline": "RBNZ politika faizini 25 baz puan artırarak %3,00'e çıkardı; karar metni, para politikası metni ve basın toplantısı aynı anda geldi.",
+            "detail": "Elimizdeki tek ölçü faiz kararı: 2,75'ten 3,00'e. Beklenti verisi, metnin içeriği, OCR projeksiyon patikası ve oylama dağılımı elimizde yok; sürprizin büyüklüğünü ve yönlendirmenin şahin mi temkinli mi olduğunu bu veriyle ölçemiyoruz.",
+            "meaning": "Artış NZD lehine faiz farkını açıyor, bu da NZD/USD için yukarı yönlü mantık kuruyor. Etkinin kalıcılığı metne bağlı: OCR patikası ek artış ima ediyorsa etki güçlenir, artış tek seferlik ya da döngü sonu gibi sunulduysa zayıflar.",
+            "next": "Para politikası metnindeki OCR projeksiyonu ve basın toplantısında ek sıkılaştırmaya kapı açılıp açılmadığı bu kararın ağırlığını belirleyecek. Aralık ortasında gelecek 3. çeyrek GSYH, artışın büyümeyi ne kadar zorlayacağını gösterecek."
           }
         },
         {
@@ -799,6 +810,20 @@
             "above": "Artırım 25 baz puanı aşarsa Yeni Zelanda dolarının faiz avantajı beklenmedik biçimde genişler ve NZDUSD sert yükselir. AUDUSD bölgesel faiz algısıyla sınırlı destek bulur.",
             "below": "Faiz %2.75'te sabit tutulursa fiyatlanmış artırım geri alınır ve NZDUSD sert düşer. Küresel sıkılaşma temasında ilk çatlak oluşur ve AUDUSD'ye sınırlı yayılır.",
             "watch": "Kararın oybirliğiyle mi alındığı izlenmeli; ayrışma varsa hangi yönde olduğu bir sonraki adımın sinyalidir."
+          },
+          "results": [
+            {
+              "name": "RBNZ Interest Rate Decision",
+              "actual": "3",
+              "previous": "2.75"
+            }
+          ],
+          "actual": "3",
+          "resultBrief": {
+            "headline": "Yeni Zelanda resmi nakit faizi (OCR) 25 baz puanlık artışla %2,75'ten %3,00'e yükseldi.",
+            "detail": "Karar bir sıkılaştırma: politika faizi 25 baz puan yukarı. Konsensüs verisi elimizde olmadığı için bu adımın fiyatlanmış mı yoksa sürpriz mi olduğunu söyleyemiyoruz.",
+            "meaning": "Daha yüksek OCR, NZD'nin USD karşısındaki getiri avantajını artırıyor ve NZD/USD için yukarı yönlü baskı mantığı doğuruyor. AUD/USD'ye ana kanal AUD/NZD çaprazı: RBA'ya göre açılan faiz farkı AUD'yi NZD karşısında görece zayıflatma yönünde çalışıyor, bu da AUD/USD'de net yönden çok oynaklık anlamına geliyor.",
+            "next": "Faiz yolunun teyidi için bir sonraki kritik veri Ocak'taki 4. çeyrek TÜFE. Enflasyon yavaşlarsa bu artışın döngü başlangıcı değil tekil bir düzeltme olduğu okunur."
           }
         },
         {
@@ -840,6 +865,36 @@
             "above": "Enflasyon %0.6'nın üstünde gelirse iç talebin toparlandığı okunur ve emtia talebi beklentisi artar. AUDUSD yükselir, BRENT destek bulur. US500 küresel büyüme kanalıyla hafif olumlu etkilenir.",
             "below": "Enflasyon %0.6'nın altında gelirse deflasyona yaklaşma ve zayıf talep okunur, emtia talebi beklentisi düşer. AUDUSD ve BRENT aşağı baskı görür. US500 küresel büyüme kaygısıyla hafif olumsuz etkilenir.",
             "watch": "Gıda ve çekirdek enflasyon ayrımı izlenmeli; düşüş gıda fiyatlarından geliyorsa iç talep okuması yanıltıcı olur."
+          },
+          "results": [
+            {
+              "name": "PPI y/y",
+              "actual": "5.3",
+              "forecast": "5.8",
+              "previous": "5.7",
+              "surprise": -0.5
+            },
+            {
+              "name": "CPI y/y",
+              "actual": "0.6",
+              "forecast": "0.3",
+              "previous": "0.7",
+              "surprise": 0.3
+            },
+            {
+              "name": "CPI m/m",
+              "actual": "-0.2",
+              "forecast": "-0.1",
+              "previous": "0",
+              "surprise": -0.1
+            }
+          ],
+          "actual": "5.3",
+          "resultBrief": {
+            "headline": "Çin'de yıllık TÜFE %0,6 ile beklentinin (%0,3) üzerinde geldi, ancak aylık TÜFE -%0,2 ve ÜFE %5,3 beklentilerin altında kaldı.",
+            "detail": "Yıllık TÜFE 0,3 puan pozitif sürpriz yaptı, fakat aylık TÜFE -%0,2 ile beklentiden (-%0,1) zayıf; yıllık güç büyük olasılıkla baz etkisinden geliyor, aylık momentum negatif. ÜFE %5,7'den %5,3'e geriledi ve 0,5 puanla beklentinin belirgin altında kaldı; üretici fiyatlarında ivme kaybı tüketici tarafındaki yıllık sürprizden daha anlamlı.",
+            "meaning": "Zayıf aylık TÜFE ve hızla yavaşlayan ÜFE, talep ve maliyet tarafında soğuma sinyali veriyor ve PBoC'nin gevşeme alanını koruyor. Emtia talebi kanalıyla bu tablo AUD ve Brent için aşağı yönlü bir eğilim taşıyor, ancak yıllık TÜFE'deki pozitif sürpriz karışık bir görüntü yarattığı için net bir yön üretmiyor.",
+            "next": "Ay ortasında gelecek sanayi üretimi ve perakende satış verileri, ÜFE'deki yavaşlamanın talep zayıflığından mı kaynaklandığını gösterecek. Aralık ortasındaki Merkezi Ekonomik Çalışma Konferansı'ndan çıkacak teşvik mesajları da bu okumanın emtia tarafına yansımasını değiştirebilir."
           }
         },
         {
@@ -980,6 +1035,7 @@
           "category": "enerji",
           "impact": 2,
           "volatility": 36,
+          "forecast": "1.5M",
           "previous": "3.3M",
           "source": {
             "label": "Forex Factory takvimi"
@@ -1385,7 +1441,7 @@
           "volatility": 67,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "748 mn $ · BTC %17,6 · ETH %19,6"
+            "value": "835,7 mn $ · BTC %17,8 · ETH %20,2"
           },
           "source": {
             "label": "OKX opsiyon verisi",
