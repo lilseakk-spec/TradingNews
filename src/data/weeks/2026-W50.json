@@ -3,12 +3,12 @@
   "label": "6 – 11 Aralık 2026",
   "start": "2026-12-06",
   "end": "2026-12-11",
-  "updatedAt": "2026-12-09T18:42:14.590Z",
+  "updatedAt": "2026-12-10T20:35:05.078Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-09T18:41:42.867Z"
+    "fetchedAt": "2026-12-10T20:34:24.751Z"
   },
   "ai": {
     "headline": "fed artırımı ve ertesi gün tüfe: sıkılaşma döngüsü sınavda",
@@ -768,7 +768,6 @@
               "previous": "2.75"
             }
           ],
-          "actual": "3",
           "resultBrief": {
             "headline": "RBNZ politika faizini 25 baz puan artırarak %3,00'e çıkardı; karar metni, para politikası metni ve basın toplantısı aynı anda geldi.",
             "detail": "Elimizdeki tek ölçü faiz kararı: 2,75'ten 3,00'e. Beklenti verisi, metnin içeriği, OCR projeksiyon patikası ve oylama dağılımı elimizde yok; sürprizin büyüklüğünü ve yönlendirmenin şahin mi temkinli mi olduğunu bu veriyle ölçemiyoruz.",
@@ -818,7 +817,6 @@
               "previous": "2.75"
             }
           ],
-          "actual": "3",
           "resultBrief": {
             "headline": "Yeni Zelanda resmi nakit faizi (OCR) 25 baz puanlık artışla %2,75'ten %3,00'e yükseldi.",
             "detail": "Karar bir sıkılaştırma: politika faizi 25 baz puan yukarı. Konsensüs verisi elimizde olmadığı için bu adımın fiyatlanmış mı yoksa sürpriz mi olduğunu söyleyemiyoruz.",
@@ -889,7 +887,6 @@
               "surprise": -0.1
             }
           ],
-          "actual": "5.3",
           "resultBrief": {
             "headline": "Çin'de yıllık TÜFE %0,6 ile beklentinin (%0,3) üzerinde geldi, ancak aylık TÜFE -%0,2 ve ÜFE %5,3 beklentilerin altında kaldı.",
             "detail": "Yıllık TÜFE 0,3 puan pozitif sürpriz yaptı, fakat aylık TÜFE -%0,2 ile beklentiden (-%0,1) zayıf; yıllık güç büyük olasılıkla baz etkisinden geliyor, aylık momentum negatif. ÜFE %5,7'den %5,3'e geriledi ve 0,5 puanla beklentinin belirgin altında kaldı; üretici fiyatlarında ivme kaybı tüketici tarafındaki yıllık sürprizden daha anlamlı.",
@@ -1139,6 +1136,20 @@
             "above": "Artırım 25 baz puanı aşarsa ya da nokta grafiği ek artırımlar gösterirse US02Y ve DXY yükselir. EURUSD aşağı, USDJPY yukarı gider. XAUUSD yükselen reel faizle düşer. US100, US500 ve BTCUSD değerleme ve dolar likiditesi kanalından satış baskısı görür.",
             "below": "Fed artırımı atlar ya da projeksiyonlar bunun son artırım olduğunu gösterirse US02Y ve DXY geriler. EURUSD yükselir, USDJPY düşer. XAUUSD reel faiz rahatlamasıyla yükselir. US100, US500 ve BTCUSD likidite beklentisiyle toparlanır.",
             "watch": "Nokta grafiğinin medyanı ve karşı oylar izlenmeli; basın toplantısında perşembe TÜFE'ye yapılacak atıf ertesi günün tepkisini önceden fiyatlatır."
+          },
+          "results": [
+            {
+              "name": "Fed Interest Rate Decision",
+              "actual": "4.25",
+              "previous": "4"
+            }
+          ],
+          "actual": "4.25",
+          "resultBrief": {
+            "headline": "Fed politika faizini 25 baz puan artırarak %4,00'dan %4,25'e çıkardı.",
+            "detail": "Elimizdeki tek ölçü faiz kararı: önceki 4,00, gelen 4,25; beklenti verisi olmadığı için kararın sürpriz olup olmadığını söyleyemiyoruz. Aynı anda açıklanan ekonomik projeksiyonlar (nokta grafiği), karar metni ve basın toplantısı içeriği elimizde yok.",
+            "meaning": "Faiz artışı kısa vadeli dolar getirisini yükseltir ve 2 yıllık tahvil faizi ile Dolar/Yen tarafında yukarı yönlü mekanizmayı çalıştırır. Aynı mekanizma EUR/USD ve faiz getirmeyen altın üzerinde aşağı yönlü baskı üretir. Kalıcılığı, projeksiyonların 2027 için ek artış mı yoksa duraklama mı ima ettiğine bağlı ve bu bilgi elimizde değil.",
+            "next": "Ertesi gün gelen çekirdek TÜFE, artışın veriyle desteklenip desteklenmediğinin ilk testi. Nokta grafiğindeki 2027 medyanı ve basın toplantısında 'tek seferlik' ya da 'sürecin başı' yönündeki çerçeve, bu kararın vadeli fiyatlamaya etkisini belirleyecek."
           }
         }
       ]
@@ -1193,6 +1204,22 @@
             "above": "Veri yukarı revize edilirse fiyat düşüşünün sanıldığı kadar derin olmadığı okunur ve ECB'den gevşeme beklentisi azalır. DE10Y yükselir, EURUSD ve EURJPY yukarı gider.",
             "below": "Veri aşağı revize edilirse fiyat düşüşünün derinleştiği okunur ve ECB'den gevşeme fiyatlaması artar. DE10Y düşer, EURUSD ve EURJPY aşağı gider. Düşen faiz DAX40'ı destekler.",
             "watch": "Aynı bültende yer alan AB uyumlaştırılmış TÜFE (HICP) revizyonu izlenmeli; ECB'nin hedeflediği seri bu olduğu için manşetten daha önemli."
+          },
+          "results": [
+            {
+              "name": "Balance of Trade",
+              "actual": "-1.22",
+              "forecast": "-0.9",
+              "previous": "-1.01",
+              "surprise": -0.32
+            }
+          ],
+          "actual": "-1.22",
+          "resultBrief": {
+            "headline": "Almanya final TÜFE rakamı veri setinde yok; bu başlık altında yalnızca -1,22 gelen bir 'Balance of Trade' ölçüsü var.",
+            "detail": "Gelen ölçü -1,22; beklenti -0,9, önceki -1,01, yani beklentinin 0,32 puan altında. Etiket TÜFE olayıyla uyuşmuyor ve birim belirtilmemiş, bu yüzden rakamın neyi ölçtüğünü teyit edemiyoruz. Final TÜFE aylık ve yıllık değerleri gelmedi.",
+            "meaning": "Asıl ölçü olan TÜFE olmadan EUR/USD veya Bund faizi için enflasyon kaynaklı bir yön çıkarılamaz. Final TÜFE normalde öncü veriyi teyit ettiği için zaten düşük sürpriz potansiyeli taşır.",
+            "next": "Gerçek final TÜFE rakamının öncü veriden sapıp sapmadığı kontrol edilmeli; sapma yoksa olayın etkisi sıfıra yakın kabul edilebilir. Euro Bölgesi tarafında asıl yön ay sonundaki öncü HICP verisinden gelecek."
           }
         },
         {
@@ -1232,6 +1259,20 @@
             "above": "SNB sürpriz artırım yaparsa frankın faiz desteği beklenmedik biçimde güçlenir ve USDCHF sert düşer. XAUUSD'ye frank kanalından sınırlı etki geçer.",
             "below": "SNB faizi sıfırın altına indirirse frank faiz getirisini kaybeder ve USDCHF yükselir. Negatif faiz, güvenli liman alternatifi olarak XAUUSD'ye sınırlı talep getirir.",
             "watch": "Döviz piyasasına müdahale dili izlenmeli; faiz sabit kalsa bile müdahale vurgusu USDCHF'nin yönünü faizden daha fazla belirleyebilir."
+          },
+          "results": [
+            {
+              "name": "SNB Interest Rate Decision",
+              "actual": "0",
+              "previous": "0"
+            }
+          ],
+          "actual": "0",
+          "resultBrief": {
+            "headline": "SNB politika faizini %0'da sabit tuttu.",
+            "detail": "Faiz 0, önceki de 0; beklenti verisi yok, bu yüzden sürpriz büyüklüğü ölçülemiyor. Basın toplantısındaki enflasyon tahminleri ve döviz müdahalesi dili elimizde değil.",
+            "meaning": "Bir gün önce Fed'in 25 baz puan artırmasıyla birlikte ABD-İsviçre faiz farkı 25 baz puan açıldı. Bu mekanizma, takip listesindeki 'aşağı' beklentisinin tersine USD/CHF için yukarı yönlüdür. Sabit faiz tek başına frank için yeni bir sinyal içermiyor.",
+            "next": "Basın toplantısında negatif faize dönüş veya döviz müdahalesine hazır olma vurgusu varsa frank aleyhine okunur. Bu okumayı teyit edecek sonraki veri ocak başındaki İsviçre TÜFE'si."
           }
         },
         {
@@ -1266,6 +1307,20 @@
             "above": "Enflasyon tahmini yukarı revize edilirse negatif faiz olasılığı fiyatlamadan çıkar ve frank güçlenir, USDCHF aşağı gider. XAUUSD'ye etkisi sınırlı kalır.",
             "below": "Enflasyon tahmini aşağı revize edilirse negatif faiz bir sonraki toplantı için fiyatlanır ve frank satılır, USDCHF yükselir. XAUUSD frank kanalından sınırlı etkilenir.",
             "watch": "Frankın aşırı değerli olduğuna dair ifadeler izlenmeli; bu ifade müdahale olasılığını artırır ve USDCHF'de tabanı belirler."
+          },
+          "results": [
+            {
+              "name": "SNB Interest Rate Decision",
+              "actual": "0",
+              "previous": "0"
+            }
+          ],
+          "actual": "0",
+          "resultBrief": {
+            "headline": "SNB para politikası değerlendirmesinde faiz %0'da sabit kaldı; veri, politika faizi kaydıyla aynı.",
+            "detail": "Bu kayıt aynı kararın tekrarı: 0, önceki 0. Değerlendirme metnindeki koşullu enflasyon tahmini ve büyüme görünümü veri setinde yok.",
+            "meaning": "Yorum politika faizi kaydıyla aynı: SNB'nin sabit kalması Fed artışıyla birleşince faiz farkı dolar lehine açılıyor. Metinde enflasyon tahmini aşağı revize edildiyse bu yöndeki baskı güçlenir, ancak tahmin elimizde olmadığı için bunu doğrulayamıyoruz.",
+            "next": "Koşullu enflasyon tahmininin 2027 yolu, özellikle %0'ın altına inen çeyrek olup olmadığı izlenmeli. Bir sonraki karar mart 2027 toplantısında."
           }
         },
         {
@@ -1337,6 +1392,43 @@
             "above": "Çekirdek TÜFE %0.3 veya üstünde gelirse artırım döngüsünün süreceği fiyatlanır, US02Y ve DXY yükselir. EURUSD aşağı, USDJPY yukarı gider, XAUUSD düşer. US100, US500 ve BTCUSD yükselen reel faizle satış baskısı görür.",
             "below": "Çekirdek TÜFE %0.1 veya altında gelirse Fed'in son artırımını yapmış olabileceği fiyatlanır, US02Y ve DXY geriler. EURUSD yükselir, USDJPY düşer, XAUUSD destek bulur. US100, US500 ve BTCUSD faiz rahatlamasıyla yükselir.",
             "watch": "Barınma ve barınma hariç hizmet enflasyonu izlenmeli; manşet ile çekirdek ayrışırsa bunun enerji fiyatlarından geldiği ve çekirdeğin baskın okunacağı unutulmamalı."
+          },
+          "results": [
+            {
+              "name": "Core CPI m/m",
+              "actual": "0.2",
+              "forecast": "0.2",
+              "previous": "0.3",
+              "surprise": 0
+            },
+            {
+              "name": "Core CPI y/y",
+              "actual": "2.9"
+            },
+            {
+              "name": "Core CPI n.s.a. m/m",
+              "actual": "0",
+              "previous": "0.2"
+            },
+            {
+              "name": "Core CPI",
+              "actual": "340.732",
+              "forecast": "340.46",
+              "previous": "339.9",
+              "surprise": 0.272
+            },
+            {
+              "name": "Core CPI n.s.a.",
+              "actual": "339.968",
+              "previous": "339.921"
+            }
+          ],
+          "actual": "0.2",
+          "resultBrief": {
+            "headline": "ABD çekirdek TÜFE aylık %0,2 ile beklentiye denk geldi, önceki %0,3'ten yavaşladı; yıllık %2,9.",
+            "detail": "Aylık değer yuvarlanmış haliyle beklentiye denk, ancak endeks 340,732 ile beklenen 340,46'nın üstünde. Bu, yuvarlanmamış aylık artışın beklentinin ima ettiği yaklaşık %0,17 yerine yaklaşık %0,25 olduğunu gösteriyor, yani %0,3 sınırına yakın. Mevsimsellikten arındırılmamış aylık %0 (önceki %0,2) mevsimsel etkiden kaynaklanıyor; manşet TÜFE aylık ve yıllık rakamları veri setinde yok.",
+            "meaning": "Yuvarlanmış rakam sürpriz içermiyor. Yuvarlanmamış değerin üst bantta olması, dünkü Fed artışını haklı çıkaran hafif şahin bir ayrıntı ve dolar ile 2 yıllık faiz için mantıksal yönü yukarı yapıyor. Etki büyüklüğü sınırlı, çünkü aylık ivme yine de bir önceki aya göre geriledi.",
+            "next": "Kasım PCE çekirdek verisi, Fed'in takip ettiği ölçüde bu %0,25 civarı ivmenin teyit edilip edilmediğini gösterecek. Bunun yanında ÜFE'nin PCE'ye giren kalemleri ve eksik olan manşet TÜFE değerleri kontrol edilmeli."
           }
         }
       ]
@@ -1438,10 +1530,10 @@
           "region": "Kripto",
           "category": "kripto",
           "impact": 2,
-          "volatility": 67,
+          "volatility": 68,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "835,7 mn $ · BTC %17,8 · ETH %20,2"
+            "value": "865,1 mn $ · BTC %18,6 · ETH %22,3"
           },
           "source": {
             "label": "OKX opsiyon verisi",
