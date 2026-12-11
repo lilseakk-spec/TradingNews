@@ -1,0 +1,1097 @@
+{
+  "id": "2026-W52",
+  "label": "20 – 25 Aralık 2026",
+  "start": "2026-12-20",
+  "end": "2026-12-25",
+  "updatedAt": "2026-12-11T21:42:04.601Z",
+  "preliminary": true,
+  "calendarSource": {
+    "label": "biquote ekonomik takvim (on izleme)",
+    "url": "https://biquote.io/api/calendar",
+    "fetchedAt": "2026-12-11T21:39:10.051Z"
+  },
+  "ai": {
+    "headline": "ince noel likiditesinde çekirdek pce ve çeyreklik opsiyon vadesi",
+    "thesis": "Haftanın merkezi çarşamba 16:30. Çekirdek PCE, GSYH, GSYH fiyat endeksi ve dayanıklı mal siparişleri aynı anda açıklanıyor. Bu paket önce US10Y üzerinden Fed faiz beklentisini, ardından DXY ve reel faiz kanalıyla XAUUSD, US500 ve BTCUSD fiyatlamasını belirler. İkinci eksen yen tarafında: salı BoJ çekirdek enflasyon ölçüleri, çarşamba gecesi BoJ tutanakları ve cuma Tokyo TÜFE, USDJPY üzerinden carry pozisyonlarını ve NIKKEI225'i test ediyor. Cuma 11:00'deki BTC ve ETH çeyreklik opsiyon vadesinde ABD ve Avrupa piyasaları Noel nedeniyle kapalı olacak, kripto ise açık kalacak; makro yön yerine opsiyon hedge akışının fiyatı sürükleyebileceği ince bir pencere oluşuyor.",
+    "regime": {
+      "label": "ABD enflasyon paketinin yönü belirsiz, yen tarafında ise sıkılaşma riski birikiyor; Noel likiditesi her iki şoku da büyütmeye açık.",
+      "tone": "karisik"
+    },
+    "scenarios": [
+      {
+        "name": "Dezenflasyon teyidi",
+        "trigger": "Çekirdek PCE aylık %0.2 veya altında gelir, GSYH fiyat endeksi de yumuşar.",
+        "reaction": "US10Y ve DXY geriler, EURUSD ve XAUUSD yükselir, düşen reel faiz US500 ve BTCUSD'yi destekler.",
+        "bias": "yukari"
+      },
+      {
+        "name": "Yapışkan enflasyon",
+        "trigger": "Çekirdek PCE aylık %0.4'e çıkar ve CB tüketici güveni 111.8 beklentisini aşar.",
+        "reaction": "Fed indirim fiyatlaması geri çekilir, US10Y ve DXY yükselir, XAUUSD ile EURUSD düşer, US500 ve BTCUSD reel faiz baskısı altına girer.",
+        "bias": "asagi"
+      },
+      {
+        "name": "Beklentiye paralel",
+        "trigger": "Çekirdek PCE %0.3 beklentisinde gelir, dayanıklı mallar ve GSYH çelişkili sinyal vermez.",
+        "reaction": "DXY ve US10Y dar bantta kalır; yön BoJ tutanakları ile Tokyo TÜFE'deki USDJPY hareketine ve cuma opsiyon vadesindeki BTCUSD hedge akışına devreder.",
+        "bias": "notr"
+      }
+    ],
+    "watchlist": [
+      "US10Y",
+      "DXY",
+      "USDJPY",
+      "BTCUSD",
+      "ETHUSD",
+      "US500"
+    ],
+    "risks": [
+      "BoJ tutanakları veya Tokyo TÜFE beklenenden şahin okunursa yen carry pozisyonları çözülür; NIKKEI225 ve BTCUSD, ABD verisinden bağımsız olarak satış baskısı görür.",
+      "Cuma vadesi ABD ve Avrupa kapalıyken gerçekleşeceği için opsiyon hedge akışları ince emir defterinde makro tezle ilgisiz sert BTCUSD ve ETHUSD hareketleri üretebilir.",
+      "Yüksek GSYH fiyat endeksi ile zayıf dayanıklı mal siparişleri aynı anda gelirse stagflasyon okuması oluşur; US10Y yükselirken US500 düşer ve tek yönlü senaryolar geçersizleşir."
+    ],
+    "generatedBy": "claude-opus-5-5",
+    "generatedAt": "2026-12-11T21:42:04.600Z"
+  },
+  "days": [
+    {
+      "key": "pazar",
+      "label": "PAZAR",
+      "date": "2026-12-20",
+      "events": []
+    },
+    {
+      "key": "pazartesi",
+      "label": "PAZARTESİ",
+      "date": "2026-12-21",
+      "events": [
+        {
+          "id": "2026-12-21-EUR-unemployment-rate",
+          "time": "13:00",
+          "date": "2026-12-21",
+          "utc": "2026-12-21T10:00:00.000Z",
+          "title": "İşsizlik oranı",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "istihdam",
+          "impact": 2,
+          "volatility": 50,
+          "forecast": "3.7%",
+          "previous": "3.6%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "brief": {
+            "what": "İş arayan ama iş bulamayan kişilerin toplam işgücüne oranını ölçer.",
+            "why": "Beklenti %3.6'dan %3.7'ye yükseliş yönünde; işgücü piyasasında gevşeme ECB'nin gevşeme argümanını besler. Haftanın ilk verisi olduğu için ince likiditede EUR fiyatlamasının tonunu belirler.",
+            "above": "İşsizlik %3.7'yi aşarsa ücret baskısı beklentisi zayıflar ve ECB indirim fiyatlaması güçlenir; DE10Y düşer, faiz farkı aleyhe döndüğü için EURUSD ve EURJPY geriler, DAX40 düşük faiz desteği ile büyüme kaygısı arasında iki yönlü kalır.",
+            "below": "İşsizlik %3.6'da kalır veya düşerse işgücü piyasasının sıkı olduğu ve ücret kaynaklı enflasyon riskinin sürdüğü okunur; ECB indirim beklentisi geri çekilir, DE10Y yükselir, EURUSD ve EURJPY faiz farkı desteğiyle yükselir.",
+            "watch": "Takvimde aynı hafta Euro Bölgesi etiketli iki ayrı işsizlik verisi var (%3.7 ve %9.8 bandı); seviye farkı farklı kapsamlara işaret ettiğinden hangisinin bölge geneli olduğunu kaynaktan teyit edin."
+          }
+        }
+      ],
+      "focus": "Günü tek bir veri belirliyor: 13:00'teki Euro Bölgesi işsizlik oranı, %3.6'dan %3.7'ye yükseliş beklentisiyle. EURUSD ve DE10Y'de ECB faiz beklentisinin bu veriye ne kadar tepki verdiğine bakın; tatil öncesi düşük hacimde küçük sürprizler fiyatı orantısız hareket ettirebilir."
+    },
+    {
+      "key": "sali",
+      "label": "SALI",
+      "date": "2026-12-22",
+      "events": [
+        {
+          "id": "2026-12-22-JPY-boj-trimmed-mean-core-cpi-y-y",
+          "time": "08:00",
+          "date": "2026-12-22",
+          "utc": "2026-12-22T05:00:00.000Z",
+          "title": "BoJ Trimmed Mean Core CPI (yıllık)",
+          "region": "Japonya",
+          "currency": "JPY",
+          "category": "enflasyon",
+          "impact": 2,
+          "volatility": 59,
+          "forecast": "2.8%",
+          "previous": "2.6%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "USDJPY",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "NIKKEI225",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "asagi",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "BoJ Weighted Median Core CPI (yıllık)"
+          ],
+          "brief": {
+            "what": "Japonya Merkez Bankası'nın (BoJ) hesapladığı, tüketici fiyat dağılımının en uçtaki artış ve düşüşlerini kırparak ana enflasyon eğilimini ölçen yıllık TÜFE göstergesidir; aynı anda ağırlıklı medyan ölçüsü de açıklanır.",
+            "why": "Beklenti %2.6'dan %2.8'e yükseliş yönünde, yani %2 hedefinin üzerinde ivmelenme bekleniyor. Bu veri ertesi gece yayımlanacak BoJ tutanaklarının ve cuma Tokyo TÜFE'nin okunacağı çerçeveyi kurar.",
+            "above": "%2.8'in üzeri, enflasyonun geniş tabanlı olduğunu gösterir ve BoJ faiz artırımı fiyatlamasını öne çeker; Japon tahvil faizleri yükselir, yen değer kazanır, USDJPY ve EURJPY düşer, güçlü yen ihracatçı kârlarını sıkıştırdığı için NIKKEI225 baskı görür.",
+            "below": "%2.8'in altı, fiyat artışının birkaç kaleme sıkıştığını ve ana eğilimin yavaşladığını gösterir; BoJ artırım beklentisi ötelenir, faiz farkı doların lehine kalır, yen zayıflar ve USDJPY ile EURJPY yükselir, zayıf yen ihracatçılar üzerinden NIKKEI225'i destekler.",
+            "watch": "Kırpılmış ortalama ile ağırlıklı medyan arasındaki fark; ikisi birlikte yükselmezse enflasyonun yayıldığı tezi zayıflar."
+          }
+        },
+        {
+          "id": "2026-12-22-EUR-unemployment-rate",
+          "time": "09:00",
+          "date": "2026-12-22",
+          "utc": "2026-12-22T06:00:00.000Z",
+          "title": "İşsizlik oranı",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "istihdam",
+          "impact": 2,
+          "volatility": 50,
+          "forecast": "9.8%",
+          "previous": "10%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "brief": {
+            "what": "İşgücünün iş arayan ancak istihdam edilmeyen kısmının yüzdesini ölçer.",
+            "why": "Beklenti %10'dan %9.8'e iyileşme yönünde; pazartesi verisinde beklenen yükselişle ters sinyal verirse EUR tarafındaki işgücü okuması bulanıklaşır.",
+            "above": "İşsizlik %9.8'in üzerinde kalırsa beklenen iyileşme gerçekleşmemiş olur; ECB gevşeme beklentisi destek bulur, DE10Y düşer, EURUSD ve EURJPY faiz farkı kanalıyla geriler.",
+            "below": "İşsizlik %9.8'in altına inerse işgücü piyasasındaki toparlanma hızlanmış olur; ECB'nin indirim alanı daralır, DE10Y yükselir, EURUSD ve EURJPY yukarı yönlü destek bulur, DAX40'ta büyüme iyimserliği ile yüksek faiz birbirini dengeler.",
+            "watch": "Pazartesi verisiyle aynı yöne işaret edip etmediği; iki veri ters yönde çıkarsa EURUSD tepkisi kısa ömürlü kalır."
+          }
+        },
+        {
+          "id": "2026-12-22-GBP-gdp-growth-rate-yoy-final",
+          "time": "10:00",
+          "date": "2026-12-22",
+          "utc": "2026-12-22T07:00:00.000Z",
+          "title": "GDP Growth Rate YoY Final",
+          "region": "İngiltere",
+          "currency": "GBP",
+          "category": "buyume",
+          "impact": 2,
+          "volatility": 50,
+          "forecast": "1.9%",
+          "previous": "1.4%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "GBPUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "FTSE100",
+              "direction": "volatil",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "GDP Growth Rate QoQ Final"
+          ],
+          "brief": {
+            "what": "İngiltere ekonomisinin bir önceki yılın aynı çeyreğine göre ne kadar büyüdüğünün nihai ölçümüdür; aynı anda çeyreklik nihai büyüme de açıklanır.",
+            "why": "Nihai veri olduğu için sürpriz alanı revizyonla sınırlı; yine de %1.4'ten %1.9'a beklenen sıçrama, BoE'nin faiz indirimi temposunu sorgulatacak kadar güçlü bir büyüme resmi çiziyor.",
+            "above": "%1.9'un üzeri, Birleşik Krallık İngiltere Merkez Bankası'nın (BoE) gevşeme ihtiyacını azaltır; gilt faizleri yükselir ve GBPUSD faiz farkı desteğiyle yükselir, güçlü sterlin çok uluslu şirketlerin sterlin cinsinden gelirini düşürdüğü için FTSE100 iki yönlü kalır.",
+            "below": "%1.9'un altına revizyon, büyüme ivmesinin abartıldığını gösterir; BoE indirim beklentisi güçlenir, gilt faizleri düşer, GBPUSD geriler, zayıf sterlin döviz bazlı kazançları şişirdiği için FTSE100 kısmen desteklenir.",
+            "watch": "Çeyreklik nihai büyümedeki revizyon; yıllık rakam tutsa bile çeyreklik aşağı revize edilirse GBPUSD tepkisi tersine döner."
+          }
+        },
+        {
+          "id": "2026-12-22-USD-adp-nonfarm-employment-change",
+          "time": "16:15",
+          "date": "2026-12-22",
+          "utc": "2026-12-22T13:15:00.000Z",
+          "title": "ADP özel sektör istihdamı",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "istihdam",
+          "impact": 3,
+          "volatility": 54,
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "DXY",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "EURUSD",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "USDJPY",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAUUSD",
+              "direction": "asagi",
+              "strength": 2
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "US10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAGUSD",
+              "direction": "asagi",
+              "strength": 1
+            }
+          ],
+          "brief": {
+            "what": "Bordro hizmeti şirketi ADP'nin müşteri verisine dayanarak hesapladığı, ABD özel sektöründe bir ayda eklenen veya kaybedilen istihdam sayısıdır.",
+            "why": "Takvimde bu hafta resmi tarım dışı istihdam verisi yok; ADP, haftanın tek ABD istihdam okuması olarak ertesi günkü çekirdek PCE öncesinde Fed beklentilerine ilk girdiyi sağlar.",
+            "above": "Güçlü istihdam artışı, ücret ve tüketim üzerinden enflasyon riskinin sürdüğünü gösterir; Fed indirim fiyatlaması geri çekilir, US10Y ve DXY yükselir, EURUSD ile XAUUSD düşer, artan reel faiz BTCUSD ve US500'ü baskılar.",
+            "below": "Zayıf istihdam, işgücü piyasasının soğuduğunu ve Fed'in gevşeme alanının açıldığını gösterir; US10Y ve DXY geriler, EURUSD ile XAUUSD yükselir, düşen reel faiz BTCUSD'ye destek olur, US500 ise büyüme kaygısı ile faiz rahatlaması arasında iki yönlü kalır.",
+            "watch": "Takvimde beklenti verilmediğinden önceki ay ve piyasa konsensüsüyle karşılaştırın; ayrıca ADP raporundaki işini değiştirmeyenlerin ücret artışı kalemine bakın."
+          }
+        },
+        {
+          "id": "2026-12-22-USD-cb-consumer-confidence-index",
+          "time": "18:00",
+          "date": "2026-12-22",
+          "utc": "2026-12-22T15:00:00.000Z",
+          "title": "CB Consumer Confidence Index",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "buyume",
+          "impact": 3,
+          "volatility": 40,
+          "forecast": "111.8",
+          "previous": "103.3",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "DXY",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "EURUSD",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "USDJPY",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAUUSD",
+              "direction": "asagi",
+              "strength": 2
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "US10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAGUSD",
+              "direction": "asagi",
+              "strength": 1
+            }
+          ],
+          "brief": {
+            "what": "Conference Board'un hanehalkı anketiyle ölçtüğü, tüketicilerin bugünkü ekonomik koşulları ve önümüzdeki altı aya dair beklentilerini özetleyen endekstir.",
+            "why": "Beklenti 103.3'ten 111.8'e sert bir sıçrama yönünde; tatil harcama döneminde tüketimin ne kadar dirençli olduğunu ve çarşambaki reel PCE verisinin muhtemel yönünü önceden işaret eder.",
+            "above": "111.8'in üzeri, tüketim talebinin güçlü kaldığını gösterir; büyüme ve enflasyon beklentisi yükselir, US10Y ve DXY çıkar, EURUSD ve XAUUSD düşer, US500 güçlü talep ile yüksek faiz arasında iki yönlü kalır.",
+            "below": "Büyük sıçrama beklentisinin karşılanmaması, tüketici iyimserliğinin fiyatlandığından zayıf olduğunu gösterir; US10Y ve DXY geriler, XAUUSD ve EURUSD yükselir, BTCUSD düşen faizden destek alır.",
+            "watch": "İşgücü farkı kalemi, yani işlerin bol olduğunu söyleyenlerle iş bulmanın zor olduğunu söyleyenler arasındaki makas; ADP ile aynı yönde mi değişiyor."
+          }
+        }
+      ],
+      "focus": "Gün iki ayaklı: sabah 08:00'de BoJ çekirdek enflasyon ölçüleri yen tarafını açıyor, akşam 16:15 ADP ve 18:00 CB güveni ABD tüketici ve istihdam resmini veriyor. Sabah USDJPY'nin %2.8 beklentisine tepkisini, akşam ise US10Y'nin CB güvenindeki 103.3'ten 111.8'e beklenen sıçramayı teyit edip etmediğini izleyin."
+    },
+    {
+      "key": "carsamba",
+      "label": "ÇARŞAMBA",
+      "date": "2026-12-23",
+      "events": [
+        {
+          "id": "2026-12-23-JPY-boj-monetary-policy-meeting-minutes",
+          "time": "02:50",
+          "date": "2026-12-23",
+          "utc": "2026-12-22T23:50:00.000Z",
+          "title": "BoJ Monetary Policy Meeting Minutes",
+          "region": "Japonya",
+          "currency": "JPY",
+          "category": "merkez-banka",
+          "impact": 3,
+          "volatility": 74,
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "USDJPY",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "NIKKEI225",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "asagi",
+              "strength": 2
+            },
+            {
+              "symbol": "US10Y",
+              "direction": "volatil",
+              "strength": 2
+            }
+          ],
+          "brief": {
+            "what": "BoJ yönetim kurulunun önceki para politikası toplantısındaki tartışmalarının ayrıntılı kaydıdır ve üyelerin faiz, enflasyon ve yen üzerine görüşlerini gösterir.",
+            "why": "Salıki çekirdek enflasyon ölçüleri ile cuma Tokyo TÜFE arasına sıkışıyor; piyasa bir sonraki faiz artırımının zamanlaması için üyelerin ifadelerini tarayacak. 02:50'deki yayın Asya seansının ince likiditesine denk geliyor.",
+            "above": "Şahin ton, yani ücret ve yen zayıflığı gerekçesiyle artırım isteyen üyelerin çoğalması, BoJ fiyatlamasını öne çeker; yen değer kazanır, USDJPY ve EURJPY düşer, NIKKEI225 baskılanır, Japon yatırımcıların yurt dışı tahvilden fon çekme ihtimali US10Y'ye yukarı yönlü baskı yapar.",
+            "below": "Güvercin ton, yani üyelerin acele etmeme vurgusu, artırım beklentisini öteler; yen zayıflar, USDJPY ve EURJPY yükselir, NIKKEI225 desteklenir, yen fonlamalı carry pozisyonları sürer ve risk varlıklarına likidite akışı bozulmaz.",
+            "watch": "Yen zayıflığının ithal enflasyon kanalıyla ilk kez gerekçe olarak anılıp anılmadığı ve artırım lehine konuşan üye sayısı."
+          }
+        },
+        {
+          "id": "2026-12-23-EUR-gdp-q-q",
+          "time": "11:00",
+          "date": "2026-12-23",
+          "utc": "2026-12-23T08:00:00.000Z",
+          "title": "GSYH büyümesi (çeyreklik)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "buyume",
+          "impact": 2,
+          "volatility": 59,
+          "forecast": "0.6%",
+          "previous": "0.6%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "GSYH büyümesi (yıllık)"
+          ],
+          "brief": {
+            "what": "Euro Bölgesi ekonomisinin bir önceki çeyreğe göre ne kadar büyüdüğünü ölçer; aynı anda yıllık büyüme de açıklanır.",
+            "why": "Beklenti %0.6 ile önceki çeyrekle aynı; büyümenin istikrarlı olduğu teyit edilirse ECB'nin ek gevşeme gerekçesi zayıflar. Aynı gün 13:30'da gelecek enflasyon verisinin hangi büyüme zemininde okunacağını belirler.",
+            "above": "%0.6'nın üzeri, ECB'nin büyümeyi desteklemek için gevşemesine gerek olmadığını gösterir; DE10Y yükselir, EURUSD ve EURJPY faiz farkı desteğiyle çıkar, DAX40 güçlü büyüme ile yüksek faiz arasında iki yönlü kalır.",
+            "below": "%0.6'nın altı, ivme kaybını gösterir ve ECB indirim beklentisini besler; DE10Y düşer, EURUSD ve EURJPY geriler, DAX40 düşük faizden destek alırken kâr beklentisi baskı yaratır.",
+            "watch": "Yıllık büyüme rakamı ve perşembe 08:30'daki nihai veriyle tutarlılık; iki okuma arasındaki fark revizyon riskini gösterir."
+          }
+        },
+        {
+          "id": "2026-12-23-EUR-inflation-rate-mom",
+          "time": "13:30",
+          "date": "2026-12-23",
+          "utc": "2026-12-23T10:30:00.000Z",
+          "title": "Enflasyon oranı (aylık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "enflasyon",
+          "impact": 2,
+          "volatility": 50,
+          "forecast": "0.1%",
+          "previous": "0.4%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Enflasyon oranı (yıllık)",
+            "Harmonised Inflation Rate YoY Prel"
+          ],
+          "brief": {
+            "what": "Euro Bölgesi tüketici fiyatlarının aylık değişimini ölçer; aynı anda yıllık oran ve AB genelinde karşılaştırılabilir yöntemle hesaplanan Uyumlaştırılmış Tüketici Fiyat Endeksi'nin (HICP) yıllık öncü değeri açıklanır.",
+            "why": "Aylık enflasyonun %0.4'ten %0.1'e sert yavaşlaması bekleniyor; bu kadar büyük bir düşüş ECB'nin indirim argümanını güçlendirir, beklentinin tutmaması ise fiyatlamayı tersine çevirir.",
+            "above": "%0.1'in üzeri, fiyat baskısının beklendiği kadar sönmediğini gösterir; ECB indirim beklentisi azalır, DE10Y yükselir, EURUSD ve EURJPY faiz desteğiyle çıkar, yükselen faiz DAX40 değerlemelerini baskılar.",
+            "below": "%0.1 veya altı, dezenflasyonun hızlandığını gösterir; ECB indirim fiyatlaması güçlenir, DE10Y düşer, EURUSD ve EURJPY geriler, DAX40 düşen iskonto oranından destek alır.",
+            "watch": "HICP yıllık öncü değeri ve hizmet enflasyonu; aylık rakam düşse bile hizmetler yapışkansa ECB okuması değişmez."
+          }
+        },
+        {
+          "id": "2026-12-23-USD-core-pce-price-index-m-m",
+          "time": "16:30",
+          "date": "2026-12-23",
+          "utc": "2026-12-23T13:30:00.000Z",
+          "title": "Çekirdek PCE enflasyonu (aylık)",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "enflasyon",
+          "impact": 3,
+          "volatility": 76,
+          "forecast": "0.3%",
+          "previous": "0.3%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "DXY",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "EURUSD",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "USDJPY",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAUUSD",
+              "direction": "asagi",
+              "strength": 2
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "US10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAGUSD",
+              "direction": "asagi",
+              "strength": 1
+            }
+          ],
+          "also": [
+            "Çekirdek PCE enflasyonu (yıllık)",
+            "PCE enflasyonu (aylık)",
+            "PCE enflasyonu (yıllık)",
+            "Real PCE (aylık)",
+            "Çekirdek PCE enflasyonu (çeyreklik)",
+            "PCE enflasyonu (çeyreklik)",
+            "Real PCE (çeyreklik)"
+          ],
+          "brief": {
+            "what": "Kişisel Tüketim Harcamaları (PCE) fiyat endeksinin gıda ve enerji hariç aylık değişimidir ve Fed'in enflasyon hedefini izlerken esas aldığı göstergedir.",
+            "why": "Beklenti %0.3 ile önceki ayla aynı; manşet PCE, reel PCE ve çeyreklik PCE ile birlikte, üstüne GSYH ve dayanıklı mallarla aynı anda açıklandığı için haftanın ABD bilgisinin büyük kısmı tek baskıda geliyor.",
+            "above": "%0.4 veya üzeri, Fed'in indirimlerine ara vermesi gerektiği yönünde okunur; US10Y ve DXY yükselir, EURUSD ve XAUUSD düşer, artan reel faiz değerlemeleri sıkıştırdığı için US500 ve BTCUSD baskılanır.",
+            "below": "%0.2 veya altı, çekirdek enflasyonun hedefe doğru gerilediğini teyit eder; Fed indirim fiyatlaması güçlenir, US10Y ve DXY düşer, XAUUSD ve EURUSD yükselir, düşen reel faiz US500 ve BTCUSD'ye destek olur.",
+            "watch": "Reel PCE: çekirdek enflasyon yüksekken reel harcama zayıf gelirse stagflasyon okuması oluşur ve US10Y ile US500 aynı anda aşağı yön bulamaz."
+          }
+        },
+        {
+          "id": "2026-12-23-USD-durable-goods-orders-m-m",
+          "time": "16:30",
+          "date": "2026-12-23",
+          "utc": "2026-12-23T13:30:00.000Z",
+          "title": "Dayanıklı mal siparişleri (aylık)",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "buyume",
+          "impact": 3,
+          "volatility": 70,
+          "forecast": "-0.8%",
+          "previous": "0.2%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "DXY",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "EURUSD",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "USDJPY",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAUUSD",
+              "direction": "asagi",
+              "strength": 2
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "US10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAGUSD",
+              "direction": "asagi",
+              "strength": 1
+            }
+          ],
+          "also": [
+            "GSYH büyümesi (çeyreklik)",
+            "GSYH fiyat endeksi (çeyreklik)",
+            "GDP Sales (çeyreklik)"
+          ],
+          "brief": {
+            "what": "Uçak, makine ve araç gibi en az üç yıl kullanılması öngörülen mallar için verilen yeni siparişlerin aylık değişimidir ve şirketlerin yatırım iştahını gösterir.",
+            "why": "Beklenti %0.2'den %-0.8'e düşüş yönünde; aynı anda açıklanan çeyreklik GSYH ve GSYH fiyat endeksiyle birlikte, enflasyonun güçlü mü zayıf mı bir ekonomide seyrettiğini belirler.",
+            "above": "%-0.8'den iyi bir okuma, yatırım talebinin dirençli olduğunu gösterir; büyüme beklentisi yükselir, US10Y ve DXY çıkar, döngüsel hisseler üzerinden US500 desteklenir, XAUUSD baskı görür.",
+            "below": "%-0.8'den kötü bir okuma, şirket yatırımlarında daralmanın derinleştiğini gösterir; büyüme kaygısı US10Y ve DXY'yi aşağı çeker, XAUUSD ve EURUSD yükselir, US500'de faiz rahatlaması ile kâr kaygısı çatışır.",
+            "watch": "Manşeti savuran uçak siparişlerinden arındırılmış çekirdek sermaye malları (savunma ve uçak hariç) ile aynı anda gelen GSYH fiyat endeksi."
+          }
+        },
+        {
+          "id": "2026-12-23-CAD-gdp-m-m",
+          "time": "16:30",
+          "date": "2026-12-23",
+          "utc": "2026-12-23T13:30:00.000Z",
+          "title": "GSYH büyümesi (aylık)",
+          "region": "Kanada",
+          "currency": "CAD",
+          "category": "buyume",
+          "impact": 2,
+          "volatility": 59,
+          "forecast": "0%",
+          "previous": "-0.3%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "USDCAD",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "WTI",
+              "direction": "volatil",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "GSYH büyümesi (yıllık)"
+          ],
+          "brief": {
+            "what": "Kanada ekonomisinin bir önceki aya göre büyüme hızını ölçer; aynı anda yıllık büyüme de açıklanır.",
+            "why": "Önceki ay %-0.3 daralmanın ardından %0 ile durgunluk bekleniyor; Kanada Merkez Bankası (BoC) gevşeme beklentisi bu toparlanmanın gerçekleşip gerçekleşmediğine bağlı.",
+            "above": "Pozitif büyüme, daralmanın geçici olduğunu gösterir ve BoC indirim beklentisini zayıflatır; Kanada tahvil faizleri yükselir, CAD değer kazanır ve USDCAD düşer.",
+            "below": "Yeniden daralma, BoC'nin gevşemeye devam etmesi gerektiği yönünde okunur; Kanada faizleri düşer, CAD zayıflar ve USDCAD yükselir, petrol ihracatçısı ekonominin zayıflığı WTI ile zayıf bir bağ üzerinden okunur.",
+            "watch": "ABD 16:30 paketiyle eş zamanlı açıklandığı için USDCAD'de dolar tarafının etkisi baskın olabilir; Kanada istatistik kurumunun bir sonraki aya ilişkin öncü tahminine bakın."
+          }
+        },
+        {
+          "id": "2026-12-23-USD-new-home-sales",
+          "time": "18:00",
+          "date": "2026-12-23",
+          "utc": "2026-12-23T15:00:00.000Z",
+          "title": "Yeni konut satışları",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "buyume",
+          "impact": 3,
+          "volatility": 70,
+          "forecast": "0.767M",
+          "previous": "0.701M",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "DXY",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "EURUSD",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "USDJPY",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAUUSD",
+              "direction": "asagi",
+              "strength": 2
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "US10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAGUSD",
+              "direction": "asagi",
+              "strength": 1
+            }
+          ],
+          "brief": {
+            "what": "ABD'de yeni inşa edilmiş tek aile konutlarının mevsimsellikten arındırılmış ve yıllığa çevrilmiş satış adedini ölçer.",
+            "why": "Beklenti 0.701 milyondan 0.767 milyona yükseliş yönünde; konut, mortgage faizlerine en duyarlı sektör olduğundan bu veri yüksek faizin talebi ne kadar kısıtladığını test eder ve PCE'den 90 dakika sonra gelir.",
+            "above": "0.767 milyonun üzeri, konut talebinin faizlere rağmen dirençli olduğunu gösterir; büyüme beklentisi US10Y ve DXY'yi yukarı iter, XAUUSD ve EURUSD baskı görür.",
+            "below": "0.767 milyonun altı, faiz duyarlı talebin zayıfladığını gösterir; Fed'in gevşeme gerekçesi güçlenir, US10Y ve DXY geriler, XAUUSD yükselir, BTCUSD düşen faizden destek alır.",
+            "watch": "Önceki ayların revizyonları ve medyan satış fiyatı; bu veri sık ve büyük revize edildiğinden manşet tek başına yanıltıcı olabilir."
+          }
+        },
+        {
+          "id": "2026-12-23-USD-dallas-fed-trimmed-mean-pce-inflation-ra",
+          "time": "18:00",
+          "date": "2026-12-23",
+          "utc": "2026-12-23T15:00:00.000Z",
+          "title": "Dallas Fed Trimmed Mean PCE Inflation Rate",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "enflasyon",
+          "impact": 2,
+          "volatility": 59,
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "DXY",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "EURUSD",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "USDJPY",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAUUSD",
+              "direction": "asagi",
+              "strength": 2
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "US10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAGUSD",
+              "direction": "asagi",
+              "strength": 1
+            }
+          ],
+          "brief": {
+            "what": "Dallas Fed'in PCE kalemlerinden en uç fiyat değişimlerini kırparak hesapladığı, ana enflasyon eğilimini gösteren alternatif ölçüdür.",
+            "why": "Çekirdek PCE'den 90 dakika sonra gelir ve 16:30'daki hareketin geniş tabanlı mı yoksa birkaç kalemden mi kaynaklandığını test eder; takvimde beklenti verilmemiştir.",
+            "above": "Kırpılmış ortalamanın yükselmesi, fiyat artışının kalemler geneline yayıldığını gösterir; çekirdek PCE'deki şahin okumayı teyit eder, US10Y ve DXY yükselişini kalıcılaştırır, XAUUSD ve BTCUSD baskı görür.",
+            "below": "Kırpılmış ortalamanın gerilemesi, çekirdek PCE'deki artışın dar bir kalem grubundan geldiğini gösterir; şahin okuma yumuşar, US10Y ve DXY ilk tepkiyi geri verir, XAUUSD ve US500 toparlanır.",
+            "watch": "Bir aylık yıllıklandırılmış oran ile altı aylık ve on iki aylık oranlar arasındaki fark; kısa vadeli ivme uzun vadeli eğilimden ayrışıyor mu."
+          }
+        },
+        {
+          "id": "2026-12-23-USD-eia-crude-oil-stocks-change",
+          "time": "18:30",
+          "date": "2026-12-23",
+          "utc": "2026-12-23T15:30:00.000Z",
+          "title": "Ham petrol stokları",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "enerji",
+          "impact": 3,
+          "volatility": 46,
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "WTI",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "BRENT",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "USDCAD",
+              "direction": "volatil",
+              "strength": 1
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 1
+            }
+          ],
+          "also": [
+            "EIA Cushing Crude Oil Stocks Change"
+          ],
+          "brief": {
+            "what": "ABD Enerji Bilgi İdaresi'nin (EIA) ticari ham petrol stoklarındaki haftalık değişimi ölçtüğü veridir; aynı anda WTI'nın fiziki teslim merkezi Cushing'deki stoklar da açıklanır.",
+            "why": "Tatil haftasında petrol piyasası makro veriden çok fiziki arz-talep dengesine tepki verir; veri 16:30'daki ABD paketinden iki saat sonra geldiği için WTI'da büyüme okumasının üzerine eklenir.",
+            "above": "Beklenenden büyük stok artışı, talebin zayıf veya arzın fazla olduğunu gösterir; WTI ve BRENT düşer, ihracat gelirleri azalan Kanada'nın para birimi zayıfladığı için USDCAD yükselir.",
+            "below": "Beklenenden büyük stok düşüşü, talebin arzı aştığını gösterir; WTI ve BRENT yükselir, CAD ticaret hadleri iyileştiği için USDCAD geriler, enerji hisseleri üzerinden US500'e sınırlı destek gelir.",
+            "watch": "Cushing stokları ve rafineri kullanım oranı; manşet ile Cushing ayrışırsa WTI ile BRENT arasındaki makas hareket eder."
+          }
+        }
+      ],
+      "focus": "Gün 02:50'de BoJ tutanaklarıyla açılıyor, ağırlık ise 16:30'da: çekirdek PCE, GSYH ve dayanıklı mallar aynı anda geliyor, 18:00'de Dallas Fed kırpılmış ortalama PCE bu okumayı sınıyor. US10Y'nin ilk tepkisinin BTCUSD ve US500'e geçip geçmediğine, 18:30'da ise EIA stoklarıyla WTI'ya bakın."
+    },
+    {
+      "key": "persembe",
+      "label": "PERŞEMBE",
+      "date": "2026-12-24",
+      "events": [
+        {
+          "id": "2026-12-24-EUR-gdp-growth-rate-qoq-final",
+          "time": "08:30",
+          "date": "2026-12-24",
+          "utc": "2026-12-24T05:30:00.000Z",
+          "title": "GDP Growth Rate QoQ Final",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "buyume",
+          "impact": 2,
+          "volatility": 50,
+          "forecast": "0.6%",
+          "previous": "0.7%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "GDP Growth Rate YoY Final"
+          ],
+          "brief": {
+            "what": "Euro Bölgesi'nin çeyreklik büyümesinin tüm veriler toplandıktan sonraki nihai tahminidir; aynı anda yıllık nihai büyüme de açıklanır.",
+            "why": "Beklenti %0.7'den %0.6'ya hafif aşağı revizyon yönünde; Noel arifesinde 08:30'da tek veri olarak gelir ve çarşamba okumasını teyit edip etmediğiyle değerlendirilir.",
+            "above": "%0.6'nın üzerinde nihai değer, büyümenin önceki tahminden güçlü olduğunu gösterir; ECB gevşeme beklentisi azalır, DE10Y yükselir, EURUSD ve EURJPY yukarı yönlü destek alır.",
+            "below": "%0.6'nın altında nihai değer, büyümenin aşağı revize edildiğini gösterir; ECB indirim beklentisi güçlenir, DE10Y düşer, EURUSD ve EURJPY geriler, DAX40 düşük faizden kısmi destek alır.",
+            "watch": "Çarşamba 11:00 okumasıyla fark; ince arife likiditesinde küçük bir revizyon bile EURUSD'de orantısız hareket yaratabilir."
+          }
+        }
+      ],
+      "focus": "Noel arifesinde takvimde yalnızca 08:30'da Euro Bölgesi GSYH nihai verisi var; ABD verisi bulunmuyor. EURUSD'de çarşamba okuması ile nihai revizyon arasında fark çıkıp çıkmadığına bakın; gün içinde likidite giderek incelir."
+    },
+    {
+      "key": "cuma",
+      "label": "CUMA",
+      "date": "2026-12-25",
+      "events": [
+        {
+          "id": "2026-12-25-JPY-tokyo-cpi-excl-food-and-energy-y-y",
+          "time": "02:30",
+          "date": "2026-12-25",
+          "utc": "2026-12-24T23:30:00.000Z",
+          "title": "Tokyo çekirdek TÜFE (gıda ve enerji hariç) (yıllık)",
+          "region": "Japonya",
+          "currency": "JPY",
+          "category": "enflasyon",
+          "impact": 3,
+          "volatility": 64,
+          "forecast": "2.7%",
+          "previous": "2.5%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "USDJPY",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "NIKKEI225",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "asagi",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Tokyo tÜFE (yıllık)",
+            "Tokyo çekirdek TÜFE (yıllık)",
+            "Tokyo CPI s.a. (aylık)"
+          ],
+          "brief": {
+            "what": "Tokyo bölgesinde taze gıda ve enerji hariç tüketici fiyatlarının yıllık değişimidir ve ülke geneli TÜFE'den önce açıklandığı için öncü gösterge sayılır; aynı anda manşet, çekirdek ve aylık Tokyo TÜFE de gelir.",
+            "why": "Beklenti %2.5'ten %2.7'ye yükseliş yönünde; salıki BoJ ölçüleri ve çarşamba tutanaklarının ardından haftanın son yen girdisi olarak Batı piyasalarının kapalı olduğu Noel sabahı açıklanır.",
+            "above": "%2.7'nin üzeri, ana enflasyonun hızlandığını ve BoJ artırımının yaklaştığını gösterir; yen değer kazanır, USDJPY ve EURJPY düşer, NIKKEI225 baskılanır, carry pozisyonlarının ince likiditede çözülmesi BTCUSD'ye satış baskısı olarak yansıyabilir.",
+            "below": "%2.7'nin altı, enflasyon ivmesinin beklendiği kadar güçlü olmadığını gösterir; BoJ artırım beklentisi ötelenir, yen zayıflar, USDJPY ve EURJPY yükselir, NIKKEI225 desteklenir ve carry kaynaklı risk iştahı korunur.",
+            "watch": "Tokyo hizmet enflasyonu; ücret kaynaklı fiyat artışını en iyi o yansıtır ve BoJ'nin asıl takip ettiği kalemdir."
+          }
+        },
+        {
+          "id": "2026-12-25-JPY-unemployment-rate",
+          "time": "02:30",
+          "date": "2026-12-25",
+          "utc": "2026-12-24T23:30:00.000Z",
+          "title": "İşsizlik oranı",
+          "region": "Japonya",
+          "currency": "JPY",
+          "category": "istihdam",
+          "impact": 2,
+          "volatility": 50,
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "USDJPY",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "NIKKEI225",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "asagi",
+              "strength": 2
+            }
+          ],
+          "brief": {
+            "what": "Japonya'da işgücünün iş arayan ancak istihdam edilmeyen kısmının yüzdesini ölçer.",
+            "why": "Tokyo TÜFE ile aynı anda gelir; sıkı işgücü piyasası, BoJ'nin ücret-fiyat döngüsü tezinin dayanağıdır. Takvimde beklenti verilmemiştir.",
+            "above": "İşsizliğin artması, ücret baskısının zayıflayabileceğini gösterir ve BoJ artırım argümanını gevşetir; yen zayıflar, USDJPY ve EURJPY yükselir.",
+            "below": "İşsizliğin düşmesi, işgücü piyasasının sıkılaştığını ve ücret artışlarının süreceğini gösterir; BoJ artırım beklentisi güçlenir, yen değer kazanır, USDJPY ve EURJPY düşer, NIKKEI225 baskı görür.",
+            "watch": "Aynı anda açıklanan iş başvurusu başına açık pozisyon oranı; işsizlik sabit kalsa bile bu oran düşerse işgücü talebinin soğuduğu okunur."
+          }
+        },
+        {
+          "id": "okx-opsiyon-vadesi-2026-12-25",
+          "time": "11:00",
+          "date": "2026-12-25",
+          "utc": "2026-12-25T08:00:00.000Z",
+          "title": "BTC ve ETH çeyreklik opsiyon vadesi",
+          "region": "Kripto",
+          "category": "kripto",
+          "impact": 3,
+          "volatility": 90,
+          "metric": {
+            "label": "vadesi dolan açık pozisyon",
+            "value": "1,4 mlr $ · BTC %36,5 · ETH %27,7"
+          },
+          "source": {
+            "label": "OKX opsiyon verisi",
+            "url": "https://www.okx.com"
+          },
+          "affected": [
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "ETHUSD",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "TOTAL",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "BTC.D",
+              "direction": "volatil",
+              "strength": 1,
+              "note": "vade sonrasi rotasyon"
+            }
+          ],
+          "brief": {
+            "what": "Bitcoin ve Ethereum'un üç ayda bir sona eren opsiyon sözleşmelerinin vadesidir; vade anında pozisyonlar kapanır ve piyasa yapıcıların bu pozisyonlara karşı tuttuğu spot ve vadeli hedge'ler serbest kalır.",
+            "why": "Çeyreklik vadeler aylık vadelere göre daha büyük açık pozisyon taşır ve bu vade, ABD ile Avrupa piyasalarının Noel nedeniyle kapalı olduğu güne denk gelir. Kripto açık kaldığı için ince emir defterinde hedge akışı fiyatı makrodan bağımsız hareket ettirebilir.",
+            "above": "Fiyat vade öncesinde en yoğun açık pozisyon bölgesinin üzerinde seyrederse, kısa gama pozisyonundaki piyasa yapıcılar yükselişte spot alarak hedge yapar ve hareketi büyütür; vade sonrası bu hedge'ler çözülünce BTCUSD ve ETHUSD'de destek kaybolabilir, TOTAL aynı yönde etkilenir.",
+            "below": "Fiyat vade öncesinde en yoğun açık pozisyon bölgesinin altında seyrederse, kısa gama hedge'i düşüşte spot satışı gerektirir ve satış baskısını derinleştirir; vade sonrası satış hedge'leri kapanınca BTCUSD ve ETHUSD'de baskı hafifleyebilir, ETHUSD'nin daha sığ derinliği nedeniyle BTC.D yükselir.",
+            "watch": "Put/call oranı ve vade sonrası örtük oynaklığın (DVOL) düşüp düşmediği; vadeden sonra oynaklık primi sönerse fiyatı yeniden makro ve yen akışı belirler."
+          }
+        }
+      ],
+      "focus": "Batı piyasaları Noel nedeniyle kapalı; gün 02:30'da Tokyo TÜFE ve Japonya işsizliğiyle başlıyor, 11:00'deki BTC ve ETH çeyreklik opsiyon vadesiyle sürüyor. Gece USDJPY'deki yen tepkisinin kriptoya sızıp sızmadığını, ardından BTCUSD ve ETHUSD'nin vade öncesi ve sonrası hedge çözülmesine nasıl tepki verdiğini izleyin."
+    }
+  ]
+}

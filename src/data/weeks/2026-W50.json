@@ -3,12 +3,12 @@
   "label": "6 – 11 Aralık 2026",
   "start": "2026-12-06",
   "end": "2026-12-11",
-  "updatedAt": "2026-12-10T20:35:05.078Z",
+  "updatedAt": "2026-12-11T21:39:08.996Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-10T20:34:24.751Z"
+    "fetchedAt": "2026-12-11T21:39:08.996Z"
   },
   "ai": {
     "headline": "fed artırımı ve ertesi gün tüfe: sıkılaşma döngüsü sınavda",
@@ -1144,7 +1144,6 @@
               "previous": "4"
             }
           ],
-          "actual": "4.25",
           "resultBrief": {
             "headline": "Fed politika faizini 25 baz puan artırarak %4,00'dan %4,25'e çıkardı.",
             "detail": "Elimizdeki tek ölçü faiz kararı: önceki 4,00, gelen 4,25; beklenti verisi olmadığı için kararın sürpriz olup olmadığını söyleyemiyoruz. Aynı anda açıklanan ekonomik projeksiyonlar (nokta grafiği), karar metni ve basın toplantısı içeriği elimizde yok.",
@@ -1214,7 +1213,6 @@
               "surprise": -0.32
             }
           ],
-          "actual": "-1.22",
           "resultBrief": {
             "headline": "Almanya final TÜFE rakamı veri setinde yok; bu başlık altında yalnızca -1,22 gelen bir 'Balance of Trade' ölçüsü var.",
             "detail": "Gelen ölçü -1,22; beklenti -0,9, önceki -1,01, yani beklentinin 0,32 puan altında. Etiket TÜFE olayıyla uyuşmuyor ve birim belirtilmemiş, bu yüzden rakamın neyi ölçtüğünü teyit edemiyoruz. Final TÜFE aylık ve yıllık değerleri gelmedi.",
@@ -1267,7 +1265,6 @@
               "previous": "0"
             }
           ],
-          "actual": "0",
           "resultBrief": {
             "headline": "SNB politika faizini %0'da sabit tuttu.",
             "detail": "Faiz 0, önceki de 0; beklenti verisi yok, bu yüzden sürpriz büyüklüğü ölçülemiyor. Basın toplantısındaki enflasyon tahminleri ve döviz müdahalesi dili elimizde değil.",
@@ -1315,7 +1312,6 @@
               "previous": "0"
             }
           ],
-          "actual": "0",
           "resultBrief": {
             "headline": "SNB para politikası değerlendirmesinde faiz %0'da sabit kaldı; veri, politika faizi kaydıyla aynı.",
             "detail": "Bu kayıt aynı kararın tekrarı: 0, önceki 0. Değerlendirme metnindeki koşullu enflasyon tahmini ve büyüme görünümü veri setinde yok.",
@@ -1423,7 +1419,6 @@
               "previous": "339.921"
             }
           ],
-          "actual": "0.2",
           "resultBrief": {
             "headline": "ABD çekirdek TÜFE aylık %0,2 ile beklentiye denk geldi, önceki %0,3'ten yavaşladı; yıllık %2,9.",
             "detail": "Aylık değer yuvarlanmış haliyle beklentiye denk, ancak endeks 340,732 ile beklenen 340,46'nın üstünde. Bu, yuvarlanmamış aylık artışın beklentinin ima ettiği yaklaşık %0,17 yerine yaklaşık %0,25 olduğunu gösteriyor, yani %0,3 sınırına yakın. Mevsimsellikten arındırılmamış aylık %0 (önceki %0,2) mevsimsel etkiden kaynaklanıyor; manşet TÜFE aylık ve yıllık rakamları veri setinde yok.",
@@ -1519,49 +1514,6 @@
             "above": "Veri yukarı revize edilirse fiyat düşüşünün sığ olduğu okunur ve ECB'den gevşeme beklentisi azalır. DE10Y yükselir, EURUSD ve EURJPY yukarı gider.",
             "below": "Veri aşağı revize edilirse Euro Bölgesi'nde dezenflasyonun derinleştiği okunur ve ECB'den gevşeme fiyatlaması artar. DE10Y düşer, EURUSD ve EURJPY aşağı gider, DAX40 düşük faizle destek bulur.",
             "watch": "ECB'nin hedeflediği AB uyumlaştırılmış seri (HICP) revizyonu izlenmeli; manşet aynı kalsa bile bu seri farklı yönde düzeltilebilir."
-          }
-        },
-        {
-          "id": "okx-opsiyon-vadesi-2026-12-11",
-          "time": "11:00",
-          "date": "2026-12-11",
-          "utc": "2026-12-11T08:00:00.000Z",
-          "title": "BTC ve ETH haftalık opsiyon vadesi",
-          "region": "Kripto",
-          "category": "kripto",
-          "impact": 2,
-          "volatility": 68,
-          "metric": {
-            "label": "vadesi dolan açık pozisyon",
-            "value": "865,1 mn $ · BTC %18,6 · ETH %22,3"
-          },
-          "source": {
-            "label": "OKX opsiyon verisi",
-            "url": "https://www.okx.com"
-          },
-          "affected": [
-            {
-              "symbol": "BTCUSD",
-              "direction": "volatil",
-              "strength": 3
-            },
-            {
-              "symbol": "ETHUSD",
-              "direction": "volatil",
-              "strength": 3
-            },
-            {
-              "symbol": "TOTAL",
-              "direction": "volatil",
-              "strength": 2
-            }
-          ],
-          "brief": {
-            "what": "BTC ve ETH opsiyon kontratlarının haftalık vadesinin dolması; açık pozisyonlar uzlaşır ve piyasa yapıcıların korunma (delta hedge) pozisyonları çözülür.",
-            "why": "Fed kararı ve ABD TÜFE'nin hemen ardından geliyor. Vade öncesinde opsiyon pozisyonları spotu yoğun kullanım fiyatlarına sabitleyebilir, vade sonrasında bu baskı kalkar ve makro tepki serbest kalır.",
-            "above": "Spot, açık pozisyonun yoğun olduğu kullanım fiyatlarının üstünde vadeye girerse alım (call) opsiyonu satanların korunma alımları BTCUSD ve ETHUSD'yi yukarı iter, hareket TOTAL'e yayılır. Vade sonrasında bu mekanik destek kalkar ve geri çekilme riski doğar.",
-            "below": "Spot, yoğun kullanım fiyatlarının altında vadeye girerse satım (put) opsiyonu satanların korunma satışları BTCUSD ve ETHUSD'deki düşüşü derinleştirir, TOTAL aşağı çekilir. Vade sonrasında bu satış baskısı kalkar ve tepki alımına alan açılır.",
-            "watch": "Put/call oranı ile spotun maksimum acı (max pain) noktasına uzaklığı izlenmeli; vadeden sonraki ilk iki saatteki yön, Fed-TÜFE hareketinin kalıcılığını gösterir."
           }
         },
         {
