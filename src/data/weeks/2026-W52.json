@@ -3,12 +3,12 @@
   "label": "20 – 25 Aralık 2026",
   "start": "2026-12-20",
   "end": "2026-12-25",
-  "updatedAt": "2026-12-12T20:24:24.254Z",
+  "updatedAt": "2026-12-13T20:43:22.327Z",
   "preliminary": true,
   "calendarSource": {
     "label": "biquote ekonomik takvim (on izleme)",
     "url": "https://biquote.io/api/calendar",
-    "fetchedAt": "2026-12-12T20:24:24.254Z"
+    "fetchedAt": "2026-12-13T20:43:22.327Z"
   },
   "ai": {
     "headline": "ince noel likiditesinde çekirdek pce ve çeyreklik opsiyon vadesi",
@@ -1054,7 +1054,7 @@
           "volatility": 90,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "1,4 mlr $ · BTC %36,1 · ETH %27,1"
+            "value": "1,5 mlr $ · BTC %35,6 · ETH %28,4"
           },
           "source": {
             "label": "OKX opsiyon verisi",
