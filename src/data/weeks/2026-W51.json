@@ -3,12 +3,12 @@
   "label": "13 – 18 Aralık 2026",
   "start": "2026-12-13",
   "end": "2026-12-18",
-  "updatedAt": "2026-12-13T20:46:13.601Z",
+  "updatedAt": "2026-12-14T21:57:56.990Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-13T20:43:21.213Z"
+    "fetchedAt": "2026-12-14T21:57:55.193Z"
   },
   "ai": {
     "headline": "piyasa üç artırım fiyatlıyor: boe, ecb ve boj perşembe-cuma masada",
@@ -64,6 +64,7 @@
       "key": "pazartesi",
       "label": "PAZARTESİ",
       "date": "2026-12-14",
+      "focus": "Günün tek belirleyicisi Kanada TÜFE: aylık beklenti -0.4%, önceki 0.2%. USDCAD'da manşet ile median, trimmed ve common çekirdek ölçüler arasındaki ayrışma izlenmeli; manşet düşse de çekirdek ölçüler sabit kalırsa CAD satışı sınırlı kalır.",
       "events": [
         {
           "id": "2026-12-14-CAD-cpi-m-m",
@@ -96,7 +97,6 @@
           "also": [
             "Median CPI (yıllık)",
             "Trimmed CPI (yıllık)",
-            "Common CPI (yıllık)",
             "Çekirdek TÜFE (aylık)"
           ],
           "brief": {
@@ -105,15 +105,53 @@
             "above": "Fiyat düşüşü beklenenden sığ kalırsa BoC'nin gevşeme alanı daralır, CAD faiz beklentisi yükselir ve USDCAD aşağı yönlenir.",
             "below": "Düşüş -0.4%'ten derin gelirse BoC'nin gevşeme fiyatlaması güçlenir, CAD'ın faiz desteği zayıflar ve USDCAD yukarı yönlenir.",
             "watch": "Manşet düşüşün çekirdek ölçülere yansıyıp yansımadığı: median ve trimmed yıllık ölçüler sabit kalırsa manşetteki düşüş geçici sayılır ve CAD tepkisi söner."
-          }
+          },
+          "results": [
+            {
+              "name": "CPI y/y",
+              "actual": "2.4",
+              "forecast": "3.3",
+              "previous": "3.1",
+              "surprise": -0.9
+            },
+            {
+              "name": "CPI m/m",
+              "actual": "-0.6",
+              "forecast": "0.1",
+              "previous": "0.2",
+              "surprise": -0.7
+            },
+            {
+              "name": "Core CPI m/m",
+              "actual": "-0.3",
+              "forecast": "0.2",
+              "previous": "0.4",
+              "surprise": -0.5
+            },
+            {
+              "name": "Core CPI y/y",
+              "actual": "1.8",
+              "forecast": "1.9",
+              "previous": "2",
+              "surprise": -0.1
+            },
+            {
+              "name": "Median CPI y/y",
+              "actual": "2",
+              "forecast": "2.1",
+              "previous": "2",
+              "surprise": -0.1
+            }
+          ],
+          "actual": "2.4"
         }
-      ],
-      "focus": "Günün tek belirleyicisi Kanada TÜFE: aylık beklenti -0.4%, önceki 0.2%. USDCAD'da manşet ile median, trimmed ve common çekirdek ölçüler arasındaki ayrışma izlenmeli; manşet düşse de çekirdek ölçüler sabit kalırsa CAD satışı sınırlı kalır."
+      ]
     },
     {
       "key": "sali",
       "label": "SALI",
       "date": "2026-12-15",
+      "focus": "Asya seansını 05:00'te Çin perakende ve istihdam verisi, Londra seansını 10:00'da İngiltere işsizliği, New York seansını 16:15 ADP ve 16:30 çekirdek ÜFE belirliyor. Çekirdek ÜFE'nin 0.2% beklentisine göre US10Y ve DXY tepkisi izlenmeli; 22:20'deki Macklem konuşması ise düşük likiditede USDCAD'ı oynatır.",
       "events": [
         {
           "id": "2026-12-15-CNY-nbs-press-conference",
@@ -450,13 +488,13 @@
             "watch": "Macklem'in pazartesi TÜFE'deki düşüşü geçici mi yoksa eğilim mi olarak tanımladığı; geçici çerçevesi CAD satışını sınırlar."
           }
         }
-      ],
-      "focus": "Asya seansını 05:00'te Çin perakende ve istihdam verisi, Londra seansını 10:00'da İngiltere işsizliği, New York seansını 16:15 ADP ve 16:30 çekirdek ÜFE belirliyor. Çekirdek ÜFE'nin 0.2% beklentisine göre US10Y ve DXY tepkisi izlenmeli; 22:20'deki Macklem konuşması ise düşük likiditede USDCAD'ı oynatır."
+      ]
     },
     {
       "key": "carsamba",
       "label": "ÇARŞAMBA",
       "date": "2026-12-16",
+      "focus": "BoE kararından önceki son enflasyon okuması olan İngiltere TÜFE (beklenti 3.7%) GBPUSD'de perşembenin fiyatlamasını şekillendiriyor. 16:30'da ABD çekirdek perakende satışların -0.1% beklentisi, DXY'nin ECB öncesi hangi zeminden işlem göreceğini belirler.",
       "events": [
         {
           "id": "2026-12-16-GBP-cpi-y-y",
@@ -611,13 +649,13 @@
             "watch": "Benzin ve rafineri kullanım verisi ham petrol değişimiyle çelişirse WTI'daki ilk tepki geri alınabilir."
           }
         }
-      ],
-      "focus": "BoE kararından önceki son enflasyon okuması olan İngiltere TÜFE (beklenti 3.7%) GBPUSD'de perşembenin fiyatlamasını şekillendiriyor. 16:30'da ABD çekirdek perakende satışların -0.1% beklentisi, DXY'nin ECB öncesi hangi zeminden işlem göreceğini belirler."
+      ]
     },
     {
       "key": "persembe",
       "label": "PERŞEMBE",
       "date": "2026-12-17",
+      "focus": "Haftanın ana günü: BoE 15:00 ve ECB 16:15, aralarında 75 dakika var; Asya seansında da Yeni Zelanda GSYH ve Avustralya istihdam verisi açıklanıyor. EURUSD ve GBPUSD'nin iki karara verdiği göreli tepki ile DE10Y'nin ECB basın toplantısı boyunca yönü izlenmeli.",
       "events": [
         {
           "id": "2026-12-17-NZD-gdp-q-q",
@@ -897,13 +935,13 @@
             "watch": "Politika metnindeki ileriye dönük dil: karar beklentiye uygun gelse bile basın toplantısındaki ton EURUSD'nin ilk hareketini tersine çevirebilir."
           }
         }
-      ],
-      "focus": "Haftanın ana günü: BoE 15:00 ve ECB 16:15, aralarında 75 dakika var; Asya seansında da Yeni Zelanda GSYH ve Avustralya istihdam verisi açıklanıyor. EURUSD ve GBPUSD'nin iki karara verdiği göreli tepki ile DE10Y'nin ECB basın toplantısı boyunca yönü izlenmeli."
+      ]
     },
     {
       "key": "cuma",
       "label": "CUMA",
       "date": "2026-12-18",
+      "focus": "Japonya çekirdek TÜFE 02:30'da, BoJ kararı 06:30'da, basın toplantısı 09:30'da açıklanıyor; OKX opsiyon vadesi ise 11:00'de. USDJPY'deki yen hareketinin BTCUSD ve ETHUSD'ye vade öncesi hedge akışıyla aktarılıp aktarılmadığı izlenmeli, 16:30'da da Kanada perakende verisi USDCAD'ı kapatır.",
       "events": [
         {
           "id": "2026-12-18-JPY-national-core-cpi-y-y",
@@ -1045,7 +1083,7 @@
           "category": "buyume",
           "impact": 2,
           "volatility": 52,
-          "forecast": "-0.2%",
+          "forecast": "-0.3%",
           "previous": "0.7%",
           "source": {
             "label": "Forex Factory takvimi"
@@ -1079,10 +1117,10 @@
           "region": "Kripto",
           "category": "kripto",
           "impact": 2,
-          "volatility": 63,
+          "volatility": 65,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "616,9 mn $ · BTC %14,3 · ETH %14,7"
+            "value": "679,4 mn $ · BTC %15,9 · ETH %18,7"
           },
           "source": {
             "label": "OKX opsiyon verisi",
@@ -1216,8 +1254,7 @@
             "watch": "Aynı anda açıklanan manşet perakende ile ayrışma: düşüş otomobil dışı kalemlerde yoğunlaşıyorsa CAD baskısı kalıcı olur."
           }
         }
-      ],
-      "focus": "Japonya çekirdek TÜFE 02:30'da, BoJ kararı 06:30'da, basın toplantısı 09:30'da açıklanıyor; OKX opsiyon vadesi ise 11:00'de. USDJPY'deki yen hareketinin BTCUSD ve ETHUSD'ye vade öncesi hedge akışıyla aktarılıp aktarılmadığı izlenmeli, 16:30'da da Kanada perakende verisi USDCAD'ı kapatır."
+      ]
     }
   ]
 }
