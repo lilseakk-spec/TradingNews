@@ -3,12 +3,12 @@
   "label": "13 – 18 Aralık 2026",
   "start": "2026-12-13",
   "end": "2026-12-18",
-  "updatedAt": "2026-12-14T21:57:56.990Z",
+  "updatedAt": "2026-12-16T00:56:05.823Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-14T21:57:55.193Z"
+    "fetchedAt": "2026-12-16T00:55:14.697Z"
   },
   "ai": {
     "headline": "piyasa üç artırım fiyatlıyor: boe, ecb ve boj perşembe-cuma masada",
@@ -143,7 +143,12 @@
               "surprise": -0.1
             }
           ],
-          "actual": "2.4"
+          "resultBrief": {
+            "headline": "Kanada'da yıllık TÜFE %3,3 beklentiye karşı %2,4'e indi, aylık bazda -%0,6 ile sert düştü.",
+            "detail": "Manşette ıska çok büyük: yıllık 0,9 puan, aylık 0,7 puan, çekirdek aylık -%0,3 (beklenti +%0,2). BoC'nin baz aldığı Median %2,0 (beklenti %2,1) ve çekirdek yıllık %1,8 (beklenti %1,9) ise yalnızca 0,1 puan saptı; Trimmed CPI rakamı elimizde yok.",
+            "meaning": "Manşet ile medyan arasındaki büyük fark, düşüşün geniş tabanlı olmadığını ve tek seferlik ya da baz etkili kalemlerden geldiğini düşündürüyor; bu yüzden BoC açısından güvercin etki manşetin ima ettiğinden sınırlı. Yine de çekirdek yıllık %2 hedefin altında kaldığı için gevşeme beklentisi lehine okunur; mantıksal yön CAD aleyhine, USD/CAD yukarı.",
+            "next": "Eksik Trimmed CPI rakamı ve enerji ile vergi kaynaklı kalem dağılımı, düşüşün geçici olup olmadığını netleştirecek. Ocak ortasındaki TÜFE ve Ocak BoC kararı bu okumayı teyit edecek ya da iptal edecek."
+          }
         }
       ]
     },
@@ -190,6 +195,46 @@
             "above": "İç talep ve istihdam konusunda iyimser bir değerlendirme Çin'in emtia ve ithalat talebine dair beklentiyi yükseltir; AUDUSD ve BRENT yukarı, US500 vadelileri hafif pozitif tepki verir.",
             "below": "Talep zayıflığını kabul eden ya da ek destek ihtiyacını vurgulayan bir ton, Çin'in emtia talebine dair beklentiyi düşürür; AUDUSD ve BRENT aşağı yönlenir.",
             "watch": "Sözcünün tüketimi destekleyici politikalara gönderme yapıp yapmadığı; teşvik vurgusu zayıf veriyi dengeleyerek AUDUSD satışını sınırlayabilir."
+          },
+          "results": [
+            {
+              "name": "Fixed Asset Investment y/y",
+              "actual": "-8.9",
+              "forecast": "-7.4",
+              "previous": "-8.1",
+              "surprise": -1.5
+            },
+            {
+              "name": "Retail Sales y/y",
+              "actual": "0.5",
+              "forecast": "1.1",
+              "previous": "0.4",
+              "surprise": -0.6
+            },
+            {
+              "name": "Industrial Production y/y",
+              "actual": "4.6",
+              "forecast": "4.7",
+              "previous": "4.8",
+              "surprise": -0.1
+            },
+            {
+              "name": "Industrial Production YTD y/y",
+              "actual": "5.2",
+              "previous": "5.3"
+            },
+            {
+              "name": "Retail Sales YTD y/y",
+              "actual": "1",
+              "previous": "1"
+            }
+          ],
+          "actual": "-8.9",
+          "resultBrief": {
+            "headline": "Çin'de sabit sermaye yatırımları %-8,9 ile beklentiden (%-7,4) belirgin kötü geldi, kasım verilerinin tamamı beklentinin altında kaldı.",
+            "detail": "En büyük sapma yatırımlarda: daralma bir önceki %-8,1'den derinleşti. Perakende %0,5 ile beklentinin 0,6 puan altında kaldı; sanayi üretimi %4,6 ile yalnızca 0,1 puan saptı.",
+            "meaning": "Üretim görece korunurken iç talep ve yatırım zayıf; bu arz fazlası deflasyonist baskıyı ve emtia talebi üzerindeki riski artırıyor. Mekanizma emtia kanalı üzerinden AUD ve petrol aleyhine işler, ek teşvik ve PBoC gevşeme beklentisini ise güçlendirir.",
+            "next": "Bu ayın LPR fiksingi ve 31 Aralık resmi PMI izlenecek. Teşvik açıklaması gelmezse zayıf talep okuması geçerliliğini korur."
           }
         },
         {
@@ -231,6 +276,46 @@
             "above": "İşsizlik 5.1%'in üstüne çıkarsa hanehalkı tüketimi ve emtia talebi beklentisi zayıflar; AUDUSD ve BRENT aşağı yönlenir.",
             "below": "İşsizlik 5.1%'in altına inerse iç talep görünümü güçlenir; Çin'e ihracat bağımlılığı yüksek olan AUD alınır, AUDUSD ve BRENT yukarı yönlenir.",
             "watch": "Aynı anda açıklanan perakende satışlarla tutarlılık: işsizlik düşüp perakende zayıf kalırsa sinyal karışır ve AUDUSD tepkisi kalıcı olmaz."
+          },
+          "results": [
+            {
+              "name": "Fixed Asset Investment y/y",
+              "actual": "-8.9",
+              "forecast": "-7.4",
+              "previous": "-8.1",
+              "surprise": -1.5
+            },
+            {
+              "name": "Retail Sales y/y",
+              "actual": "0.5",
+              "forecast": "1.1",
+              "previous": "0.4",
+              "surprise": -0.6
+            },
+            {
+              "name": "Industrial Production y/y",
+              "actual": "4.6",
+              "forecast": "4.7",
+              "previous": "4.8",
+              "surprise": -0.1
+            },
+            {
+              "name": "Industrial Production YTD y/y",
+              "actual": "5.2",
+              "previous": "5.3"
+            },
+            {
+              "name": "Retail Sales YTD y/y",
+              "actual": "1",
+              "previous": "1"
+            }
+          ],
+          "actual": "-8.9",
+          "resultBrief": {
+            "headline": "Çin'de kentsel işsizlik oranı verisi elimizde yok; aynı anda açıklanan yatırım (%-8,9) ve perakende (%0,5) verileri beklentinin altında kaldı.",
+            "detail": "Manşet olan işsizlik oranı rakamı gelmedi, bu yüzden yorum yapılamıyor ve tahmin edilmiyor. Eşlik eden veriler zayıf: yatırımlar %-8,9 (beklenti %-7,4), perakende %0,5 (beklenti %1,1), sanayi üretimi %4,6 (beklenti %4,7).",
+            "meaning": "Derinleşen yatırım daralması ve durgun tüketim, istihdam tarafında baskı riskine işaret ediyor; ancak işsizlik rakamı olmadan bunu teyit etmek mümkün değil. Mantıksal yön, teşvik beklentisinin artması ve AUD aleyhine bir emtia kanalı.",
+            "next": "Öncelik, işsizlik oranının (özellikle genç işsizliğin) teyidi. Ardından PMI istihdam alt endeksleri izlenecek."
           }
         },
         {
@@ -272,6 +357,46 @@
             "above": "0.8%'in üstündeki bir okuma iç talebin toparlandığını gösterir; emtia talebi beklentisi yükselir, AUDUSD ve BRENT yukarı yönlenir.",
             "below": "0.8%'in altında kalırsa, özellikle 0.4%'ün de altına inerse, talep zayıflığı derinleşir; AUDUSD ve BRENT aşağı, US500 vadelileri hafif negatif tepki verir.",
             "watch": "NBS toplantısında tüketim teşviklerine yapılacak gönderme, zayıf bir okumanın AUDUSD üzerindeki etkisini yumuşatabilir."
+          },
+          "results": [
+            {
+              "name": "Retail Sales y/y",
+              "actual": "0.5",
+              "forecast": "1.1",
+              "previous": "0.4",
+              "surprise": -0.6
+            },
+            {
+              "name": "Retail Sales YTD y/y",
+              "actual": "1",
+              "previous": "1"
+            },
+            {
+              "name": "Fixed Asset Investment y/y",
+              "actual": "-8.9",
+              "forecast": "-7.4",
+              "previous": "-8.1",
+              "surprise": -1.5
+            },
+            {
+              "name": "Industrial Production y/y",
+              "actual": "4.6",
+              "forecast": "4.7",
+              "previous": "4.8",
+              "surprise": -0.1
+            },
+            {
+              "name": "Industrial Production YTD y/y",
+              "actual": "5.2",
+              "previous": "5.3"
+            }
+          ],
+          "actual": "0.5",
+          "resultBrief": {
+            "headline": "Çin perakende satışları yıllık %0,5 ile %1,1 beklentinin yarısında kaldı.",
+            "detail": "Önceki ayki %0,4'ten yalnızca sembolik bir toparlanma var; yılbaşından bu yana büyüme %1'de sabit. Yatırımlar %-8,9 ile daha da zayıf, sanayi üretimi %4,6 ile beklentiye yakın.",
+            "meaning": "Hane talebi neredeyse durmuş durumda; bu tablo fiyat baskısının düşük kalacağını ve tüketim odaklı teşvik ihtiyacının arttığını gösteriyor. Mantıksal etki, Çin talebine bağlı AUD ve petrol için olumsuz; politika gevşemesi beklentisi lehine.",
+            "next": "Ocak ortasındaki Çin TÜFE ve aralık perakende verisi takip edilecek. Tüketim sübvansiyonlarına dair yeni adımlar bu okumayı değiştirebilecek tek gelişme."
           }
         },
         {
@@ -308,6 +433,50 @@
             "above": "İşsizlik 4.6%'nın üstüne çıkarsa BoE'nin artırım alanı sorgulanır; GBP faiz beklentisi düşer, GBPUSD aşağı, FTSE100 ise zayıf sterlin sayesinde yukarı yönlenir.",
             "below": "İşsizlik 4.6%'nın altına inerse sıkı iş piyasası artırımı destekler; GBPUSD yukarı, FTSE100 ise güçlü sterlinin döviz geliri etkisiyle aşağı yönlenir.",
             "watch": "Oran sabit gelirse GBPUSD'nin yönü çarşamba TÜFE verisine kalır; tepkinin sabit okumada sönmesi beklenir."
+          },
+          "results": [
+            {
+              "name": "Employment Change",
+              "actual": "114",
+              "forecast": "165",
+              "previous": "156",
+              "surprise": -51
+            },
+            {
+              "name": "HMRC Payrolls Change",
+              "actual": "1",
+              "forecast": "-10",
+              "previous": "1",
+              "surprise": 11
+            },
+            {
+              "name": "Claimant Count Change",
+              "actual": "16.5",
+              "forecast": "25.3",
+              "previous": "-0.3",
+              "surprise": -8.8
+            },
+            {
+              "name": "Unemployment Rate",
+              "actual": "4.7",
+              "forecast": "4.6",
+              "previous": "4.6",
+              "surprise": 0.1
+            },
+            {
+              "name": "Average Earnings incl. Bonus (3Mo/Yr)",
+              "actual": "3.3",
+              "forecast": "3.4",
+              "previous": "3.7",
+              "surprise": -0.1
+            }
+          ],
+          "actual": "114",
+          "resultBrief": {
+            "headline": "İngiltere'de işsizlik oranı %4,7'ye çıktı (beklenti %4,6), bonuslu ücret artışı %3,3'e geriledi.",
+            "detail": "Tablo karışık: istihdam değişimi 114 bin ile beklentinin (165 bin) altında kaldı ve işsizlik yükseldi; buna karşın HMRC bordroları +1 bin (beklenti -10 bin) ve işsizlik başvuruları 16,5 bin (beklenti 25,3 bin) beklentiden iyi geldi. Bonuslu ücretler %3,7'den %3,3'e indi (beklenti %3,4); bonussuz ücret rakamı elimizde yok.",
+            "meaning": "İşsizlik ve ücret tarafı, gevşeyen iş gücü piyasasını ve azalan enflasyon baskısını teyit ediyor; idari veriler ise sert bir bozulma göstermiyor. Ağırlık BoE faiz indirimi beklentisini destekleyen yönde, mantıksal etki GBP aleyhine.",
+            "next": "Çarşamba açıklanacak TÜFE ve bu haftaki BoE kararı, özellikle oy dağılımı, belirleyici olacak. Bonussuz ücret verisi ve HMRC revizyonları da ücret okumasını teyit edecek."
           }
         },
         {
@@ -442,6 +611,50 @@
             "above": "0.2%'nin üstündeki bir okuma ABD fiyat baskısının sürdüğünü gösterir; US10Y yükselir, DXY ve USDJPY yukarı, EURUSD, XAUUSD ve BTCUSD aşağı yönlenir.",
             "below": "0.2%'nin altındaki bir okuma ABD faiz beklentisini düşürür; US10Y geriler, DXY aşağı, EURUSD, XAUUSD, XAGUSD ve BTCUSD yukarı yönlenir.",
             "watch": "Aynı anda açıklanan manşet ÜFE ile ayrışma: çekirdek ılımlı gelirken manşet sıçrarsa enerji etkisi ayrılır ve tepki çekirdeğe göre fiyatlanır."
+          },
+          "results": [
+            {
+              "name": "Core PPI y/y",
+              "actual": "4.9",
+              "forecast": "5.3",
+              "previous": "5",
+              "surprise": -0.4
+            },
+            {
+              "name": "Core PPI m/m",
+              "actual": "0.4",
+              "forecast": "0.3",
+              "previous": "0.3",
+              "surprise": 0.1
+            },
+            {
+              "name": "PPI m/m",
+              "actual": "-0.1",
+              "forecast": "0.4",
+              "previous": "0.3",
+              "surprise": -0.5
+            },
+            {
+              "name": "PPI y/y",
+              "actual": "5.7",
+              "forecast": "5.5",
+              "previous": "6.5",
+              "surprise": 0.2
+            },
+            {
+              "name": "NY Fed Empire State Manufacturing Index",
+              "actual": "15.9",
+              "forecast": "3.4",
+              "previous": "7.8",
+              "surprise": 12.5
+            }
+          ],
+          "actual": "4.9",
+          "resultBrief": {
+            "headline": "ABD ÜFE aylık -%0,1 ile beklentinin (+%0,4) altında kaldı, çekirdek aylık ise %0,4 ile beklentiyi aştı.",
+            "detail": "Aylık ve yıllık okumalar ters yönde: manşet aylık düşerken yıllık %5,7 ile beklentiyi (%5,5) aştı. Çekirdek aylık beklentinin üstünde, yıllık ise %4,9 ile beklentinin (%5,3) altında; bu ayrışma önceki ay revizyonlarına ve baz etkisine işaret ediyor. Empire State endeksi 15,9 ile beklentiyi (3,4) büyük farkla geçti.",
+            "meaning": "Manşetteki düşüş büyük olasılıkla enerji ve gıda kaynaklı; çekirdek aylık hızın yüksek kalması ve %5 civarındaki yıllık seviyeler boru hattındaki fiyat baskısının sürdüğünü gösteriyor. Güçlü Empire verisiyle birlikte Fed için şahin taraf ağır basıyor ve mantıksal yön USD lehine, altın aleyhine; ancak manşetteki ıska bu etkiyi zayıflatıyor.",
+            "next": "PCE'ye geçen portföy yönetimi ve sağlık kalemleri ile önceki ay revizyonları izlenecek. Empire'ın fiyat alt endeksleri elimizde yok; asıl teyit PCE deflatöründen gelecek."
           }
         },
         {
@@ -615,6 +828,7 @@
           "category": "enerji",
           "impact": 2,
           "volatility": 36,
+          "forecast": "2.1M",
           "previous": "2.4M",
           "source": {
             "label": "Forex Factory takvimi"
@@ -1117,10 +1331,10 @@
           "region": "Kripto",
           "category": "kripto",
           "impact": 2,
-          "volatility": 65,
+          "volatility": 67,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "679,4 mn $ · BTC %15,9 · ETH %18,7"
+            "value": "737,6 mn $ · BTC %16,6 · ETH %21,5"
           },
           "source": {
             "label": "OKX opsiyon verisi",
