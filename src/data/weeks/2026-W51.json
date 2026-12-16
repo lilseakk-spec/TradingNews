@@ -3,12 +3,12 @@
   "label": "13 – 18 Aralık 2026",
   "start": "2026-12-13",
   "end": "2026-12-18",
-  "updatedAt": "2026-12-16T00:56:05.823Z",
+  "updatedAt": "2026-12-16T15:48:08.910Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-16T00:55:14.697Z"
+    "fetchedAt": "2026-12-16T15:47:42.471Z"
   },
   "ai": {
     "headline": "piyasa üç artırım fiyatlıyor: boe, ecb ve boj perşembe-cuma masada",
@@ -229,7 +229,6 @@
               "previous": "1"
             }
           ],
-          "actual": "-8.9",
           "resultBrief": {
             "headline": "Çin'de sabit sermaye yatırımları %-8,9 ile beklentiden (%-7,4) belirgin kötü geldi, kasım verilerinin tamamı beklentinin altında kaldı.",
             "detail": "En büyük sapma yatırımlarda: daralma bir önceki %-8,1'den derinleşti. Perakende %0,5 ile beklentinin 0,6 puan altında kaldı; sanayi üretimi %4,6 ile yalnızca 0,1 puan saptı.",
@@ -310,7 +309,6 @@
               "previous": "1"
             }
           ],
-          "actual": "-8.9",
           "resultBrief": {
             "headline": "Çin'de kentsel işsizlik oranı verisi elimizde yok; aynı anda açıklanan yatırım (%-8,9) ve perakende (%0,5) verileri beklentinin altında kaldı.",
             "detail": "Manşet olan işsizlik oranı rakamı gelmedi, bu yüzden yorum yapılamıyor ve tahmin edilmiyor. Eşlik eden veriler zayıf: yatırımlar %-8,9 (beklenti %-7,4), perakende %0,5 (beklenti %1,1), sanayi üretimi %4,6 (beklenti %4,7).",
@@ -391,7 +389,6 @@
               "previous": "5.3"
             }
           ],
-          "actual": "0.5",
           "resultBrief": {
             "headline": "Çin perakende satışları yıllık %0,5 ile %1,1 beklentinin yarısında kaldı.",
             "detail": "Önceki ayki %0,4'ten yalnızca sembolik bir toparlanma var; yılbaşından bu yana büyüme %1'de sabit. Yatırımlar %-8,9 ile daha da zayıf, sanayi üretimi %4,6 ile beklentiye yakın.",
@@ -471,7 +468,6 @@
               "surprise": -0.1
             }
           ],
-          "actual": "114",
           "resultBrief": {
             "headline": "İngiltere'de işsizlik oranı %4,7'ye çıktı (beklenti %4,6), bonuslu ücret artışı %3,3'e geriledi.",
             "detail": "Tablo karışık: istihdam değişimi 114 bin ile beklentinin (165 bin) altında kaldı ve işsizlik yükseldi; buna karşın HMRC bordroları +1 bin (beklenti -10 bin) ve işsizlik başvuruları 16,5 bin (beklenti 25,3 bin) beklentiden iyi geldi. Bonuslu ücretler %3,7'den %3,3'e indi (beklenti %3,4); bonussuz ücret rakamı elimizde yok.",
@@ -649,7 +645,6 @@
               "surprise": 12.5
             }
           ],
-          "actual": "4.9",
           "resultBrief": {
             "headline": "ABD ÜFE aylık -%0,1 ile beklentinin (+%0,4) altında kaldı, çekirdek aylık ise %0,4 ile beklentiyi aştı.",
             "detail": "Aylık ve yıllık okumalar ters yönde: manşet aylık düşerken yıllık %5,7 ile beklentiyi (%5,5) aştı. Çekirdek aylık beklentinin üstünde, yıllık ise %4,9 ile beklentinin (%5,3) altında; bu ayrışma önceki ay revizyonlarına ve baz etkisine işaret ediyor. Empire State endeksi 15,9 ile beklentiyi (3,4) büyük farkla geçti.",
@@ -746,6 +741,50 @@
             "above": "3.7%'nin üstündeki bir okuma BoE artırımını kesinleştirir ve devam fiyatlamasını açar; GBPUSD yukarı, FTSE100 ise güçlü sterlinin döviz bazlı gelirleri aşındırmasıyla aşağı yönlenir.",
             "below": "3.7%'nin altındaki bir okuma artırımın gerekliliğini sorgulatır; GBP faiz beklentisi düşer, GBPUSD aşağı, FTSE100 yukarı yönlenir.",
             "watch": "Aynı anda açıklanan çekirdek TÜFE: manşet yükselip çekirdek gerilerse BoE artırımı tek seferlik olarak fiyatlanır."
+          },
+          "results": [
+            {
+              "name": "PPI Output MoM",
+              "actual": "0.1",
+              "forecast": "-0.1",
+              "previous": "0.4",
+              "surprise": 0.2
+            },
+            {
+              "name": "PPI Core Output MoM",
+              "actual": "0.3",
+              "forecast": "0.1",
+              "previous": "0",
+              "surprise": 0.2
+            },
+            {
+              "name": "PPI Core Output YoY",
+              "actual": "3.1",
+              "forecast": "2.9",
+              "previous": "2.9",
+              "surprise": 0.2
+            },
+            {
+              "name": "PPI Input YoY",
+              "actual": "10",
+              "forecast": "9.8",
+              "previous": "11",
+              "surprise": 0.2
+            },
+            {
+              "name": "PPI Output YoY",
+              "actual": "5",
+              "forecast": "4.9",
+              "previous": "5.1",
+              "surprise": 0.1
+            }
+          ],
+          "actual": "0.1",
+          "resultBrief": {
+            "headline": "İngiltere'de üretici fiyatları beklentinin üzerinde geldi; çekirdek çıktı fiyatları aylık %0,3 artışla beklenen %0,1'i aştı, ancak manşet ve çekirdek TÜFE rakamları elimizde yok.",
+            "detail": "Çıktı ÜFE aylık %0,1 (beklenti -%0,1), yıllık %5,0 (beklenti %4,9) geldi; çekirdek çıktı yıllık %3,1 ile hem beklentiyi hem önceki %2,9'u aştı, girdi ÜFE ise %10 ile beklentinin 0,2 puan üstünde olsa da önceki %11'den geriledi. Yıllık sapmalar 0,1-0,2 puanla küçük; anlamlı sürpriz yalnızca çekirdek çıktıdaki aylık hızlanmada var.",
+            "meaning": "Çekirdek üretici fiyatlarındaki hızlanma, maliyetlerin tüketici fiyatlarına geçişinin sürdüğünü gösteriyor ve BoE'nin faiz indirimlerinde temkinli kalması yönünde hafif şahin bir sinyal veriyor; bu da mantıksal olarak sterlini destekleyen tarafta. Ancak GBP/USD için asıl belirleyici olan TÜFE ve hizmet enflasyonu bu veri setinde yer almadığından, ÜFE tek başına sınırlı bir girdi.",
+            "next": "Manşet, çekirdek ve özellikle hizmet TÜFE rakamları ÜFE'deki yukarı yönlü sinyali teyit ederse BoE fiyatlamasında şahin yöne kayma güçlenir; zayıf gelirlerse bu okuma geçersizleşir. Girdi fiyatlarındaki gerilemenin önümüzdeki aylarda çıktı fiyatlarına yansıyıp yansımayacağı da izlenmeli."
           }
         },
         {
@@ -815,6 +854,50 @@
             "above": "Pozitif ya da -0.1%'in üstünde bir okuma tüketimin dirençli olduğunu gösterir; US10Y ve DXY yukarı, EURUSD ve XAUUSD aşağı, BTCUSD faiz baskısıyla zayıf yönlenir.",
             "below": "-0.1%'in altındaki bir okuma tüketim daralmasını teyit eder; US10Y ve DXY aşağı, EURUSD ve XAUUSD yukarı yönlenir, BTCUSD ve US500 için ise etki faiz rahatlaması ile büyüme endişesi arasında bölünür.",
             "watch": "Önceki 0.6%'nın revizyonu: aşağı revizyon zayıf bir okumanın etkisini katlar, yukarı revizyon ise dengeler."
+          },
+          "results": [
+            {
+              "name": "Core Retail Sales m/m",
+              "actual": "0",
+              "forecast": "1.3",
+              "previous": "0.6",
+              "surprise": -1.3
+            },
+            {
+              "name": "Retail Sales y/y",
+              "actual": "6.2",
+              "forecast": "6.6",
+              "previous": "6.8",
+              "surprise": -0.4
+            },
+            {
+              "name": "Retail Sales m/m",
+              "actual": "0",
+              "forecast": "0.3",
+              "previous": "0.2",
+              "surprise": -0.3
+            },
+            {
+              "name": "Retail Control m/m",
+              "actual": "0.7",
+              "forecast": "0.5",
+              "previous": "0.6",
+              "surprise": 0.2
+            },
+            {
+              "name": "Retail Sales excl. Autos and Gas m/m",
+              "actual": "0.7",
+              "forecast": "0.5",
+              "previous": "0.5",
+              "surprise": 0.2
+            }
+          ],
+          "actual": "0",
+          "resultBrief": {
+            "headline": "ABD perakende satışları aylık %0'da yatay kaldı ve beklentinin gerisinde kaldı; buna karşın kontrol grubu %0,7 ile beklenen %0,5'i aştı.",
+            "detail": "Manşet aylık %0 (beklenti %0,3), otomobil hariç %0 (beklenti %1,3, sıra dışı yüksek bir beklenti) ve yıllık %6,2 (beklenti %6,6) geldi. Buna karşılık otomobil ve benzin hariç satışlar ile kontrol grubu %0,7 ile beklentinin 0,2 puan üstünde; bu ayrışma, manşetteki zayıflığın büyük ölçüde benzin istasyonu satışlarındaki düşüşten kaynaklandığını gösteriyor.",
+            "meaning": "Manşetteki zayıflık akaryakıt fiyatına bağlı mekanik bir etki gibi duruyor; GSYH hesabına giren kontrol grubu ise çekirdek tüketimin güçlü kaldığını gösteriyor ve Fed'in güvercin yöne kaymasını gerektirecek bir talep zayıflığına işaret etmiyor. Mantıksal yön, ilk bakışta manşetin güvercin okunmasına rağmen niteliksel olarak dolar lehine ve faiz duyarlı varlıklar (altın) aleyhine.",
+            "next": "Önceki ayların revizyonları ve GDPNow gibi GSYH tahminlerinin kontrol grubuna tepkisi bu okumayı teyit edecek ana ölçüt olacak. TÜFE'deki benzin kalemi, manşet zayıflığının fiyat kaynaklı olduğunu doğrulamak için kontrol edilmeli; ardından PCE harcama verisi tüketim gücünü teyit ya da iptal edecek."
           }
         },
         {
@@ -1331,10 +1414,10 @@
           "region": "Kripto",
           "category": "kripto",
           "impact": 2,
-          "volatility": 67,
+          "volatility": 68,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "737,6 mn $ · BTC %16,6 · ETH %21,5"
+            "value": "709 mn $ · BTC %16,8 · ETH %22,4"
           },
           "source": {
             "label": "OKX opsiyon verisi",
