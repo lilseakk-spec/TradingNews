@@ -3,12 +3,12 @@
   "label": "13 – 18 Aralık 2026",
   "start": "2026-12-13",
   "end": "2026-12-18",
-  "updatedAt": "2026-12-16T15:48:08.910Z",
+  "updatedAt": "2026-12-17T11:27:11.598Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-16T15:47:42.471Z"
+    "fetchedAt": "2026-12-17T11:26:41.172Z"
   },
   "ai": {
     "headline": "piyasa üç artırım fiyatlıyor: boe, ecb ve boj perşembe-cuma masada",
@@ -779,7 +779,6 @@
               "surprise": 0.1
             }
           ],
-          "actual": "0.1",
           "resultBrief": {
             "headline": "İngiltere'de üretici fiyatları beklentinin üzerinde geldi; çekirdek çıktı fiyatları aylık %0,3 artışla beklenen %0,1'i aştı, ancak manşet ve çekirdek TÜFE rakamları elimizde yok.",
             "detail": "Çıktı ÜFE aylık %0,1 (beklenti -%0,1), yıllık %5,0 (beklenti %4,9) geldi; çekirdek çıktı yıllık %3,1 ile hem beklentiyi hem önceki %2,9'u aştı, girdi ÜFE ise %10 ile beklentinin 0,2 puan üstünde olsa da önceki %11'den geriledi. Yıllık sapmalar 0,1-0,2 puanla küçük; anlamlı sürpriz yalnızca çekirdek çıktıdaki aylık hızlanmada var.",
@@ -892,7 +891,6 @@
               "surprise": 0.2
             }
           ],
-          "actual": "0",
           "resultBrief": {
             "headline": "ABD perakende satışları aylık %0'da yatay kaldı ve beklentinin gerisinde kaldı; buna karşın kontrol grubu %0,7 ile beklenen %0,5'i aştı.",
             "detail": "Manşet aylık %0 (beklenti %0,3), otomobil hariç %0 (beklenti %1,3, sıra dışı yüksek bir beklenti) ve yıllık %6,2 (beklenti %6,6) geldi. Buna karşılık otomobil ve benzin hariç satışlar ile kontrol grubu %0,7 ile beklentinin 0,2 puan üstünde; bu ayrışma, manşetteki zayıflığın büyük ölçüde benzin istasyonu satışlarındaki düşüşten kaynaklandığını gösteriyor.",
@@ -988,6 +986,43 @@
             "above": "0.5%'in üstündeki büyüme RBNZ fiyatlamasını şahin yöne kaydırır; NZD faiz beklentisi yükselir, NZDUSD yukarı, AUDUSD bölgesel taşınmayla hafif yukarı yönlenir.",
             "below": "0.5%'in altındaki büyüme RBNZ'nin gevşeme alanını genişletir; NZDUSD aşağı, AUDUSD hafif aşağı yönlenir.",
             "watch": "Önceki çeyreğin 0.2%'lik okumasının revizyonu: aşağı revize edilirse güçlü bir manşet bile düşük bazdan gelen toparlanma olarak okunur."
+          },
+          "results": [
+            {
+              "name": "GDP y/y",
+              "actual": "1.7",
+              "forecast": "2.6",
+              "previous": "2.6",
+              "surprise": -0.9
+            },
+            {
+              "name": "GDP Expenditures q/q",
+              "actual": "0.6",
+              "forecast": "0",
+              "previous": "0.4",
+              "surprise": 0.6
+            },
+            {
+              "name": "GDP Annual Change",
+              "actual": "1.7",
+              "forecast": "1.1",
+              "previous": "1.7",
+              "surprise": 0.6
+            },
+            {
+              "name": "GDP q/q",
+              "actual": "0.3",
+              "forecast": "0.2",
+              "previous": "0.2",
+              "surprise": 0.1
+            }
+          ],
+          "actual": "1.7",
+          "resultBrief": {
+            "headline": "Yeni Zelanda ekonomisi çeyreklik %0,3 büyüdü; %0,2 beklentinin hafif üzerinde, harcama tarafı ise %0,6 ile belirgin güçlü.",
+            "detail": "Üretim bazlı çeyreklik büyüme beklentiyi yalnızca 0,1 puan aştı, harcama bazlı GSYH ise %0 beklentiye karşı %0,6 geldi. Yıllık değişim iki ayrı kalemde de %1,7, ancak beklentiler birbiriyle çelişiyor (biri 2,6, diğeri 1,1), bu yüzden yıllık rakamdan sürpriz yönü çıkarmak güvenilir değil.",
+            "meaning": "Ana çeyreklik sürpriz küçük, ama iki ölçünün de beklentiyi aşması büyümenin toparlandığını teyit ediyor ve RBNZ üzerindeki ek gevşeme baskısını azaltıyor. Bu mantık NZD/USD için destekleyici yönde, AUD/USD'ye ise ancak bölgesel risk iştahı üzerinden dolaylı geçiyor.",
+            "next": "Üretim ve harcama ölçüleri arasındaki 0,3 puanlık fark ileride revizyon riski taşıyor. Ocak sonundaki Q4 TÜFE ve şubattaki RBNZ kararı, bu büyüme okumasının politika beklentisine gerçekten yansıyıp yansımayacağını gösterecek."
           }
         },
         {
@@ -1027,6 +1062,41 @@
             "above": "İşsizlik 4.9%'un üstüne çıkarsa RBA'nın gevşeme beklentisi güçlenir; AUD faiz desteği zayıflar, AUDUSD ve NZDUSD aşağı yönlenir.",
             "below": "İşsizlik 4.9%'un altına inerse sıkı iş piyasası RBA fiyatlamasını şahinleştirir; AUDUSD yukarı, NZDUSD hafif yukarı yönlenir.",
             "watch": "İstihdam değişiminin tam ve yarı zamanlı ayrımı: artış yarı zamanlıdan geliyorsa düşük işsizlik oranının AUD'ye desteği sınırlı kalır."
+          },
+          "results": [
+            {
+              "name": "Employment Change",
+              "actual": "17.9",
+              "forecast": "19.6",
+              "previous": "-43.5",
+              "surprise": -1.7
+            },
+            {
+              "name": "Participation Rate",
+              "actual": "66.5",
+              "forecast": "66.6",
+              "previous": "66.6",
+              "surprise": -0.1
+            },
+            {
+              "name": "Unemployment Rate",
+              "actual": "4.8",
+              "forecast": "4.9",
+              "previous": "4.9",
+              "surprise": -0.1
+            },
+            {
+              "name": "Full-Time Employment Change",
+              "actual": "-41.8",
+              "previous": "-2.9"
+            }
+          ],
+          "actual": "17.9",
+          "resultBrief": {
+            "headline": "Avustralya'da işsizlik oranı %4,8'e indi ve %4,9 beklentinin altında kaldı; istihdam ise 17,9 bin ile beklentiyi hafif ıskaladı.",
+            "detail": "İşsizlikteki düşüşün bir kısmı katılım oranının %66,6'dan %66,5'e gerilemesinden geliyor. Tam zamanlı istihdam 41,8 bin azaldı, yarı zamanlı ise yaklaşık 59,7 bin arttı; önceki ayın -43,5 binlik kaybı da büyük ölçüde telafi edilmemiş durumda.",
+            "meaning": "Manşet işsizlik oranı RBA için sıkı piyasa sinyali veriyor ve AUD lehine okunabilir, ancak bileşim zayıf: tam zamanlı kayıp ve düşen katılım bu sinyali sulandırıyor. Net etki sınırlı ve iki yönlü; NZD/USD'ye yansıması yalnızca AUD üzerinden dolaylı olur.",
+            "next": "Ocak ayında açıklanacak aralık işgücü verisinde tam zamanlı kaybın devam edip etmediğine ve katılımın yeniden toparlanıp toparlanmadığına bakılacak. Ocak sonundaki Q4 TÜFE ise şubat RBA kararı için asıl belirleyici olacak."
           }
         },
         {
@@ -1076,6 +1146,48 @@
             "above": "2.4%'ün yukarı revize edilmesi ECB'nin artırım gerekçesini güçlendirir; DE10Y ve EURUSD yukarı, EURJPY yukarı yönlenir.",
             "below": "2.4%'ün aşağı revize edilmesi artırımın devam sinyalini zayıflatır; DE10Y ve EURUSD aşağı, DAX40 faiz rahatlamasıyla yukarı yönlenir.",
             "watch": "Öncü tahminden sapma olmazsa veri tepkisiz geçer ve tüm EUR hareketi 16:15 ECB kararına devredilir."
+          },
+          "results": [
+            {
+              "name": "Core CPI m/m",
+              "actual": "-0.7",
+              "forecast": "-0.7",
+              "previous": "-0.7",
+              "surprise": 0
+            },
+            {
+              "name": "Core CPI y/y",
+              "actual": "2.4",
+              "forecast": "2.4",
+              "previous": "2.4",
+              "surprise": 0
+            },
+            {
+              "name": "Core CPI",
+              "actual": "102.92",
+              "previous": "102.92"
+            },
+            {
+              "name": "CPI m/m",
+              "actual": "-0.6",
+              "forecast": "4",
+              "previous": "4",
+              "surprise": -4.6
+            },
+            {
+              "name": "CPI excl. Tobacco m/m",
+              "actual": "-0.7",
+              "forecast": "0.1",
+              "previous": "0.5",
+              "surprise": -0.8
+            }
+          ],
+          "actual": "-0.7",
+          "resultBrief": {
+            "headline": "Euro Bölgesi nihai çekirdek enflasyonu %2,4 ile öncü veriyi aynen teyit etti.",
+            "detail": "Çekirdek TÜFE yıllık %2,4, aylık %-0,7 geldi; ikisi de beklenti ve öncü veriyle birebir aynı. Manşet aylıkta 4 olarak görünen beklenti ve önceki değer gerçekçi olmadığı için büyük olasılıkla veri hatası; tütün hariç %-0,7 ise önceki ay rakamıyla karşılaştırılıyor gibi duruyor, bu nedenle bu iki kalem gerçek bir sürpriz olarak okunmamalı. Manşet yıllık TÜFE rakamı ise elimizde yok.",
+            "meaning": "Nihai veri yeni bilgi içermiyor; çekirdek enflasyonun %2 hedefinin üzerinde kalması ECB'nin beklemede kalma eğilimini değiştirmiyor. EUR/USD, EUR/JPY ve Bund faizleri için veri kaynaklı bir yön sinyali yok, DAX için de aynısı geçerli.",
+            "next": "Ocak başındaki aralık öncü HICP verisi, çekirdek enflasyonun %2,4'te takılı kalıp kalmadığını gösterecek. Manşet yıllık rakam ve aylık beklenti verisi doğrulanmadan aylık kalemlerden sonuç çıkarılmamalı."
           }
         },
         {
@@ -1417,7 +1529,7 @@
           "volatility": 68,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "709 mn $ · BTC %16,8 · ETH %22,4"
+            "value": "783,1 mn $ · BTC %17,3 · ETH %22"
           },
           "source": {
             "label": "OKX opsiyon verisi",
