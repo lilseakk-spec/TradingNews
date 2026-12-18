@@ -3,12 +3,12 @@
   "label": "13 – 18 Aralık 2026",
   "start": "2026-12-13",
   "end": "2026-12-18",
-  "updatedAt": "2026-12-17T11:27:11.598Z",
+  "updatedAt": "2026-12-18T10:55:08.809Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-17T11:26:41.172Z"
+    "fetchedAt": "2026-12-18T10:54:28.698Z"
   },
   "ai": {
     "headline": "piyasa üç artırım fiyatlıyor: boe, ecb ve boj perşembe-cuma masada",
@@ -1017,7 +1017,6 @@
               "surprise": 0.1
             }
           ],
-          "actual": "1.7",
           "resultBrief": {
             "headline": "Yeni Zelanda ekonomisi çeyreklik %0,3 büyüdü; %0,2 beklentinin hafif üzerinde, harcama tarafı ise %0,6 ile belirgin güçlü.",
             "detail": "Üretim bazlı çeyreklik büyüme beklentiyi yalnızca 0,1 puan aştı, harcama bazlı GSYH ise %0 beklentiye karşı %0,6 geldi. Yıllık değişim iki ayrı kalemde de %1,7, ancak beklentiler birbiriyle çelişiyor (biri 2,6, diğeri 1,1), bu yüzden yıllık rakamdan sürpriz yönü çıkarmak güvenilir değil.",
@@ -1091,7 +1090,6 @@
               "previous": "-2.9"
             }
           ],
-          "actual": "17.9",
           "resultBrief": {
             "headline": "Avustralya'da işsizlik oranı %4,8'e indi ve %4,9 beklentinin altında kaldı; istihdam ise 17,9 bin ile beklentiyi hafif ıskaladı.",
             "detail": "İşsizlikteki düşüşün bir kısmı katılım oranının %66,6'dan %66,5'e gerilemesinden geliyor. Tam zamanlı istihdam 41,8 bin azaldı, yarı zamanlı ise yaklaşık 59,7 bin arttı; önceki ayın -43,5 binlik kaybı da büyük ölçüde telafi edilmemiş durumda.",
@@ -1182,7 +1180,6 @@
               "surprise": -0.8
             }
           ],
-          "actual": "-0.7",
           "resultBrief": {
             "headline": "Euro Bölgesi nihai çekirdek enflasyonu %2,4 ile öncü veriyi aynen teyit etti.",
             "detail": "Çekirdek TÜFE yıllık %2,4, aylık %-0,7 geldi; ikisi de beklenti ve öncü veriyle birebir aynı. Manşet aylıkta 4 olarak görünen beklenti ve önceki değer gerçekçi olmadığı için büyük olasılıkla veri hatası; tütün hariç %-0,7 ise önceki ay rakamıyla karşılaştırılıyor gibi duruyor, bu nedenle bu iki kalem gerçek bir sürpriz olarak okunmamalı. Manşet yıllık TÜFE rakamı ise elimizde yok.",
@@ -1292,6 +1289,22 @@
             "above": "25 baz puandan fazla artırım ya da oy dağılımında ek artırım isteyen üyeler, GBP faiz beklentisini yükseltir; GBPUSD yukarı, FTSE100 güçlü sterlin baskısıyla aşağı yönlenir.",
             "below": "Faizin 4.00%'da tutulması ya da artırımın son artırım olarak çerçevelenmesi GBP faiz desteğini zayıflatır; GBPUSD aşağı, FTSE100 yukarı yönlenir.",
             "watch": "MPC oy dağılımı: artırım oybirliğiyle mi yoksa sabit tutma yönünde oylarla bölünerek mi geldiği, kararın kendisinden daha belirleyici."
+          },
+          "results": [
+            {
+              "name": "BoE Interest Rate Decision",
+              "actual": "4",
+              "forecast": "4.25",
+              "previous": "4",
+              "surprise": -0.25
+            }
+          ],
+          "actual": "4",
+          "resultBrief": {
+            "headline": "BoE, 4,25'e artırım beklentisine karşın politika faizini %4'te sabit tuttu.",
+            "detail": "Faiz 4,00 geldi; beklenti 4,25 olduğu için sonuç 25 baz puanlık güvercin bir sürpriz oldu. Oy dağılımı ve para politikası özetinin içeriği elimizdeki verilerde yok; artırım yönünde kaç oy çıktığını bilmiyoruz.",
+            "meaning": "Beklenenden düşük faiz, sterlinin diğer para birimlerine karşı faiz avantajını fiyatlanandan dar bırakıyor; bu da mantıksal olarak GBP/USD üzerinde aşağı yönlü baskı demek. FTSE 100 için daha düşük finansman maliyeti destekleyici, ancak kaçırılan artırımın ertelendiği mi yoksa iptal edildiği mi belli değil.",
+            "next": "Oy dağılımında artırım yönünde güçlü bir azınlık çıkarsa bu sonuç bir 'erteleme' olarak okunur ve güvercin etki zayıflar. Ertesi günkü perakende satışlar ile ocaktaki TÜFE, şubat toplantısı beklentisini belirleyecek."
           }
         },
         {
@@ -1342,6 +1355,30 @@
             "above": "Artırımın devam sinyaliyle gelmesi ya da 25 baz puanı aşması euro faiz beklentisini yükseltir; EURUSD, EURJPY ve DE10Y yukarı, DAX40 artan finansman maliyetiyle aşağı yönlenir.",
             "below": "Faizin 2.65%'te tutulması ya da artırımın sonlandırma sinyaliyle gelmesi DE10Y'yi düşürür; EURUSD aşağı, DAX40 faiz rahatlamasıyla yukarı yönlenir.",
             "watch": "Politika metnindeki ileriye dönük dil: karar beklentiye uygun gelse bile basın toplantısındaki ton EURUSD'nin ilk hareketini tersine çevirebilir."
+          },
+          "results": [
+            {
+              "name": "ECB Deposit Facility Rate Decision",
+              "actual": "2.75",
+              "previous": "2.5"
+            },
+            {
+              "name": "ECB Interest Rate Decision",
+              "actual": "2.9",
+              "previous": "2.65"
+            },
+            {
+              "name": "ECB Marginal Lending Facility Rate Decision",
+              "actual": "3.15",
+              "previous": "2.9"
+            }
+          ],
+          "actual": "2.75",
+          "resultBrief": {
+            "headline": "ECB üç politika faizinin tamamını 25 baz puan artırdı, mevduat faizi %2,75'e çıktı.",
+            "detail": "Mevduat faizi 2,50'den 2,75'e, ana refinansman faizi 2,65'ten 2,90'a, marjinal borç verme faizi 2,90'dan 3,15'e yükseldi; faiz koridoru değişmedi. Konsensüs beklentisi elimizdeki verilerde olmadığı için kararın sürpriz olup olmadığını söyleyemiyoruz.",
+            "meaning": "Sıkılaştırma, euro lehine faiz farkını açtığı için EUR/USD için mantıksal olarak destekleyici ve Bund getirileri üzerinde yukarı baskı yaratıyor. EUR/JPY tarafında etki net değil, çünkü ertesi gün BoJ de aynı büyüklükte artırım yaptı.",
+            "next": "Basın toplantısının tonu belirleyici olacak: Lagarde'ın ek artırım kapısını açık mı bıraktığı, yoksa bunu tek seferlik bir adım olarak mı çerçevelediği. Aralık personel projeksiyonları ve ocak başındaki öncü HICP, artırım döngüsünün devam edip etmeyeceğini test edecek."
           }
         }
       ]
@@ -1391,13 +1428,48 @@
             "above": "2.6%'nın üstündeki bir okuma BoJ'un artırımı ve devam sinyalini olası kılar; yen faiz beklentisi yükselir, USDJPY ve EURJPY aşağı, NIKKEI225 güçlü yen baskısıyla aşağı yönlenir.",
             "below": "2.6%'nın altındaki bir okuma BoJ'un temkinli kalma alanını genişletir; yen zayıflar, USDJPY ve EURJPY yukarı, NIKKEI225 yukarı yönlenir.",
             "watch": "Hızlanmanın enerji mi yoksa hizmet fiyatları kaynaklı mı olduğu; BoJ kalıcılık için hizmet enflasyonuna bakar."
+          },
+          "results": [
+            {
+              "name": "Core CPI y/y",
+              "actual": "2.6",
+              "forecast": "2.1",
+              "previous": "2.2",
+              "surprise": 0.5
+            },
+            {
+              "name": "CPI y/y",
+              "actual": "2.5",
+              "forecast": "2.3",
+              "previous": "2.3",
+              "surprise": 0.2
+            },
+            {
+              "name": "CPI excl. Food and Energy y/y",
+              "actual": "2.2",
+              "forecast": "2.4",
+              "previous": "2.2",
+              "surprise": -0.2
+            },
+            {
+              "name": "CPI s.a. m/m",
+              "actual": "0.4",
+              "previous": "0.5"
+            }
+          ],
+          "actual": "2.6",
+          "resultBrief": {
+            "headline": "Japonya'da çekirdek TÜFE yıllık %2,6 ile %2,1 beklentiyi yarım puan aştı, ancak gıda ve enerji hariç ölçü beklentinin altında kaldı.",
+            "detail": "Taze gıda hariç çekirdek TÜFE 2,6 (beklenti 2,1, önceki 2,2), manşet 2,5 (beklenti 2,3) geldi; buna karşılık gıda ve enerji hariç ölçü 2,2 ile 2,4 beklentinin altında kaldı ve önceki aya göre yatay seyretti. Aylık mevsimsellikten arındırılmış artış 0,5'ten 0,4'e geriledi; çekirdek ile 'çekirdek-çekirdek' arasındaki 0,4 puanlık fark, sürprizin enerji kaynaklı olduğuna işaret ediyor.",
+            "meaning": "Manşet ölçüler BoJ'un sıkılaştırma gerekçesini destekleyerek yen lehine yorumlanabilir. Ancak enerji dışı fiyat baskısının beklentinin altında kalması, talep kaynaklı enflasyonun hızlanmadığını gösteriyor; bu da güçlü manşet okumasının şahin etkisini sınırlıyor.",
+            "next": "Ay sonundaki aralık Tokyo TÜFE'si, gıda ve enerji hariç ölçüdeki yavaşlamanın kalıcı olup olmadığını gösterecek ilk veri. Enerji sübvansiyonlarındaki değişiklikler manşet ölçüyü oynatmaya devam edebilir."
           }
         },
         {
           "id": "2026-12-18-JPY-boj-policy-rate",
-          "time": "06:30",
+          "time": "05:53",
           "date": "2026-12-18",
-          "utc": "2026-12-18T03:30:00.000Z",
+          "utc": "2026-12-18T02:53:00.000Z",
           "title": "BoJ politika faizi",
           "region": "Japonya",
           "currency": "JPY",
@@ -1440,6 +1512,20 @@
             "above": "Artırımın 25 baz puanı aşması ya da devam sinyaliyle gelmesi yen fonlama maliyetini yükseltir; USDJPY ve EURJPY sert aşağı, NIKKEI225 aşağı yönlenir. Japon yatırımcıların yurt içine dönüş beklentisi US10Y'yi yukarı iterken carry çözülmesi BTCUSD ve US100'de satış yaratır.",
             "below": "Faizin 1.25%'te tutulması yen fonlamalı pozisyonların korunmasına izin verir; USDJPY ve EURJPY yukarı, NIKKEI225 yukarı yönlenir, risk varlıklarında fonlama baskısı kalkar.",
             "watch": "Kararın oy dağılımı: artırıma karşı oy veren üyeler varsa karar şahin, mesaj temkinli okunur ve USDJPY'deki düşüş sınırlı kalır."
+          },
+          "results": [
+            {
+              "name": "BoJ Interest Rate Decision",
+              "actual": "1.5",
+              "previous": "1.25"
+            }
+          ],
+          "actual": "1.5",
+          "resultBrief": {
+            "headline": "BoJ politika faizini 25 baz puan artırarak %1,5'e yükseltti.",
+            "detail": "Faiz 1,25'ten 1,50'ye çıktı. Konsensüs beklentisi elimizde olmadığı için kararın sürpriz derecesi bilinmiyor; aynı sabah açıklanan güçlü manşet TÜFE kararla uyumlu.",
+            "meaning": "Faiz farkının daralması, mantıksal olarak USD/JPY ve EUR/JPY üzerinde aşağı yönlü baskı anlamına geliyor. EUR/JPY'de ECB'nin bir gün önceki artırımı bu etkiyi dengeleyebilir; daha güçlü yen ve yükselen JGB getirileri ise Nikkei için olumsuz bir kanal oluşturuyor. Japon yatırımcıların fonlarını yurt içine çekme ihtimali de ABD 10 yıllık getirileri üzerinde yukarı baskı riski taşıyor.",
+            "next": "Ueda'nın basın toplantısında bir sonraki artırım için verdiği sinyal ve politika metnindeki rehberlik, bu adımın bir döngünün parçası mı olduğunu gösterecek. Ocak toplantısındaki görünüm raporu ve bahar ücret müzakerelerinden (shunto) gelecek ilk sinyaller de takip edilecek."
           }
         },
         {
@@ -1515,49 +1601,43 @@
             "above": "-0.2%'nin üstündeki bir okuma tüketimin dayanıklı olduğunu gösterir ve BoE'nin sıkılaştırmayı sürdürme alanını genişletir; GBPUSD yukarı, FTSE100 aşağı yönlenir.",
             "below": "-0.2%'nin altındaki bir okuma artırımın talebi bastırdığını gösterir ve sonraki adım beklentisini düşürür; GBPUSD aşağı, FTSE100 yukarı yönlenir.",
             "watch": "Önceki 0.7%'nin revizyonu: aşağı revizyon zayıf okumayla birleşirse GBPUSD'de BoE sonrası kazanç silinir."
-          }
-        },
-        {
-          "id": "okx-opsiyon-vadesi-2026-12-18",
-          "time": "11:00",
-          "date": "2026-12-18",
-          "utc": "2026-12-18T08:00:00.000Z",
-          "title": "BTC ve ETH haftalık opsiyon vadesi",
-          "region": "Kripto",
-          "category": "kripto",
-          "impact": 2,
-          "volatility": 68,
-          "metric": {
-            "label": "vadesi dolan açık pozisyon",
-            "value": "783,1 mn $ · BTC %17,3 · ETH %22"
           },
-          "source": {
-            "label": "OKX opsiyon verisi",
-            "url": "https://www.okx.com"
-          },
-          "affected": [
+          "results": [
             {
-              "symbol": "BTCUSD",
-              "direction": "volatil",
-              "strength": 3
+              "name": "Retail Sales MoM",
+              "actual": "0.3",
+              "forecast": "-0.3",
+              "previous": "0.6",
+              "surprise": 0.6
             },
             {
-              "symbol": "ETHUSD",
-              "direction": "volatil",
-              "strength": 3
+              "name": "Retail Sales ex Fuel MoM",
+              "actual": "0.1",
+              "forecast": "-0.5",
+              "previous": "0.9",
+              "surprise": 0.6
             },
             {
-              "symbol": "TOTAL",
-              "direction": "volatil",
-              "strength": 2
+              "name": "Retail Sales YoY",
+              "actual": "2.7",
+              "forecast": "2.4",
+              "previous": "1.9",
+              "surprise": 0.3
+            },
+            {
+              "name": "Retail Sales ex Fuel YoY",
+              "actual": "2.9",
+              "forecast": "2.6",
+              "previous": "2.1",
+              "surprise": 0.3
             }
           ],
-          "brief": {
-            "what": "OKX borsasındaki haftalık Bitcoin ve Ethereum opsiyon sözleşmelerinin sona erdiği an; vadeden önce piyasa yapıcıların delta hedge akışları spot fiyatı yoğun strike seviyelerine çekebilir.",
-            "why": "BoJ kararından 4.5 saat, basın toplantısından 90 dakika sonra geliyor; yen kaynaklı fonlama hareketi vade öncesi hedge akışıyla çakışıyor.",
-            "above": "Spot fiyat yoğun call strike'larının üzerine çıkarsa açık call pozisyonu taşıyan piyasa yapıcıların hedge alımları BTCUSD ve ETHUSD'deki yükselişi hızlandırır, TOTAL yukarı yönlenir.",
-            "below": "Spot fiyat yoğun put strike'larının altına inerse piyasa yapıcıların hedge satışları BTCUSD ve ETHUSD'deki düşüşü derinleştirir, TOTAL aşağı yönlenir.",
-            "watch": "Vade sonrasında strike'lara bağlanma etkisi kalktığında BTCUSD'nin BoJ sonrası yen yönünü takip edip etmediği."
+          "actual": "0.3",
+          "resultBrief": {
+            "headline": "İngiltere perakende satışları aylık %0,3 arttı; %0,3'lük düşüş beklentisi boşa çıktı.",
+            "detail": "Manşet aylık 0,3 (beklenti −0,3), akaryakıt hariç 0,1 (beklenti −0,5) geldi; yıllık bazda manşet 2,7, akaryakıt hariç 2,9 ile her ikisi de beklentinin 0,3 puan üzerinde. Buna karşın aylık artış önceki ayın 0,6 ve 0,9 seviyelerinden belirgin biçimde yavaşladı; akaryakıt hariç ölçünün 0,1'de kalması, manşetteki artışın bir kısmının akaryakıttan geldiğini gösteriyor.",
+            "meaning": "Tüketici talebinin beklenenden dirençli çıkması, BoE'nin bir gün önce yapmadığı artırımın gündemde kalması gerektiği yönündeki argümanı güçlendiriyor ve mantıksal olarak sterlini destekliyor. Ancak aylık ivmenin yavaşlaması, bu okumanın tek başına şubat beklentisini değiştirmesini sınırlıyor.",
+            "next": "Önceki ayın 0,6/0,9'luk güçlü okumalarındaki olası aşağı yönlü revizyonlar ve GfK tüketici güveni, talebin gerçekten dirençli olup olmadığını teyit edecek. Ocaktaki TÜFE verisi ise BoE'nin şubat kararı için asıl belirleyici olacak."
           }
         },
         {
