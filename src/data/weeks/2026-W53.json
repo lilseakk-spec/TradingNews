@@ -1,0 +1,704 @@
+{
+  "id": "2026-W53",
+  "label": "27 Aralık 2026 – 1 Ocak 2027",
+  "start": "2026-12-27",
+  "end": "2027-01-01",
+  "updatedAt": "2026-12-19T10:27:28.823Z",
+  "preliminary": true,
+  "calendarSource": {
+    "label": "biquote ekonomik takvim (on izleme)",
+    "url": "https://biquote.io/api/calendar",
+    "fetchedAt": "2026-12-19T10:27:28.823Z"
+  },
+  "ai": {
+    "headline": "Takvim ön izlemesi",
+    "thesis": "Gelecek haftanın takvimi şimdiden görülebilsin diye erken çekildi. Saatler kayabilir, haber eklenip çıkabilir. Yorum cuma günü üretilir, kesin takvim pazar sabahı yerine oturur.",
+    "regime": {
+      "label": "belirlenmedi",
+      "tone": "karisik"
+    },
+    "scenarios": [],
+    "watchlist": [],
+    "risks": [],
+    "generatedBy": "bekliyor",
+    "generatedAt": "2026-12-19T10:27:28.823Z"
+  },
+  "days": [
+    {
+      "key": "pazar",
+      "label": "PAZAR",
+      "date": "2026-12-27",
+      "events": []
+    },
+    {
+      "key": "pazartesi",
+      "label": "PAZARTESİ",
+      "date": "2026-12-28",
+      "events": [
+        {
+          "id": "2026-12-28-JPY-retail-sales-m-m",
+          "time": "02:50",
+          "date": "2026-12-28",
+          "utc": "2026-12-27T23:50:00.000Z",
+          "title": "Perakende satışlar (aylık)",
+          "region": "Japonya",
+          "currency": "JPY",
+          "category": "buyume",
+          "impact": 3,
+          "volatility": 56,
+          "forecast": "-1.6%",
+          "previous": "1.8%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "USDJPY",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "NIKKEI225",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "asagi",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Perakende satışlar (yıllık)"
+          ]
+        },
+        {
+          "id": "2026-12-28-EUR-retail-sales-mom",
+          "time": "12:30",
+          "date": "2026-12-28",
+          "utc": "2026-12-28T09:30:00.000Z",
+          "title": "Perakende satışlar (aylık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "buyume",
+          "impact": 2,
+          "volatility": 44,
+          "forecast": "0.6%",
+          "previous": "-1.4%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Perakende satışlar (yıllık)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sali",
+      "label": "SALI",
+      "date": "2026-12-29",
+      "events": [
+        {
+          "id": "2026-12-29-EUR-retail-sales-yoy",
+          "time": "10:00",
+          "date": "2026-12-29",
+          "utc": "2026-12-29T07:00:00.000Z",
+          "title": "Perakende satışlar (yıllık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "buyume",
+          "impact": 2,
+          "volatility": 44,
+          "forecast": "3.6%",
+          "previous": "4.2%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "carsamba",
+      "label": "ÇARŞAMBA",
+      "date": "2026-12-30",
+      "events": [
+        {
+          "id": "2026-12-30-EUR-gdp-yoy",
+          "time": "09:00",
+          "date": "2026-12-30",
+          "utc": "2026-12-30T06:00:00.000Z",
+          "title": "GSYH büyümesi (yıllık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "buyume",
+          "impact": 2,
+          "volatility": 50,
+          "forecast": "1%",
+          "previous": "1.2%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-EUR-cpi-y-y",
+          "time": "11:00",
+          "date": "2026-12-30",
+          "utc": "2026-12-30T08:00:00.000Z",
+          "title": "TÜFE (yıllık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "enflasyon",
+          "impact": 2,
+          "volatility": 59,
+          "forecast": "3.6%",
+          "previous": "4%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "TÜFE (aylık)",
+            "HICP enflasyonu (aylık)",
+            "HICP enflasyonu (yıllık)"
+          ]
+        },
+        {
+          "id": "2026-12-30-EUR-retail-sales-y-y",
+          "time": "11:00",
+          "date": "2026-12-30",
+          "utc": "2026-12-30T08:00:00.000Z",
+          "title": "Perakende satışlar (yıllık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "buyume",
+          "impact": 2,
+          "volatility": 44,
+          "forecast": "-1.4%",
+          "previous": "-1%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-EUR-inflation-rate-mom",
+          "time": "12:30",
+          "date": "2026-12-30",
+          "utc": "2026-12-30T09:30:00.000Z",
+          "title": "Enflasyon oranı (aylık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "enflasyon",
+          "impact": 2,
+          "volatility": 50,
+          "forecast": "0.1%",
+          "previous": "0.1%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Harmonised Inflation Rate (yıllık)",
+            "Enflasyon oranı (yıllık)"
+          ]
+        },
+        {
+          "id": "2026-12-30-EUR-retail-sales-mom",
+          "time": "13:00",
+          "date": "2026-12-30",
+          "utc": "2026-12-30T10:00:00.000Z",
+          "title": "Perakende satışlar (aylık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "buyume",
+          "impact": 2,
+          "volatility": 44,
+          "forecast": "0.3%",
+          "previous": "-0.2%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Perakende satışlar (yıllık)"
+          ]
+        },
+        {
+          "id": "2026-12-30-EUR-inflation-rate-mom-prel",
+          "time": "14:00",
+          "date": "2026-12-30",
+          "utc": "2026-12-30T11:00:00.000Z",
+          "title": "Inflation Rate MoM Prel",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "enflasyon",
+          "impact": 2,
+          "volatility": 50,
+          "forecast": "0.1%",
+          "previous": "-0.7%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Inflation Rate YoY Prel"
+          ]
+        },
+        {
+          "id": "2026-12-30-USD-mni-chicago-business-barometer",
+          "time": "17:45",
+          "date": "2026-12-30",
+          "utc": "2026-12-30T14:45:00.000Z",
+          "title": "MNI Chicago Business Barometer",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "buyume",
+          "impact": 3,
+          "volatility": 70,
+          "forecast": "59.4",
+          "previous": "57.4",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "DXY",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "EURUSD",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "USDJPY",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAUUSD",
+              "direction": "asagi",
+              "strength": 2
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "US10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAGUSD",
+              "direction": "asagi",
+              "strength": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-USD-eia-crude-oil-stocks-change",
+          "time": "18:30",
+          "date": "2026-12-30",
+          "utc": "2026-12-30T15:30:00.000Z",
+          "title": "Ham petrol stokları",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "enerji",
+          "impact": 3,
+          "volatility": 46,
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "WTI",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "BRENT",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "USDCAD",
+              "direction": "volatil",
+              "strength": 1
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 1
+            }
+          ],
+          "also": [
+            "EIA Cushing Crude Oil Stocks Change"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "persembe",
+      "label": "PERŞEMBE",
+      "date": "2026-12-31",
+      "events": [
+        {
+          "id": "2026-12-31-CNY-manufacturing-pmi",
+          "time": "04:00",
+          "date": "2026-12-31",
+          "utc": "2026-12-31T01:00:00.000Z",
+          "title": "İmalat PMI",
+          "region": "Çin",
+          "currency": "CNY",
+          "category": "buyume",
+          "impact": 3,
+          "volatility": 48,
+          "forecast": "50.2",
+          "previous": "49.4",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "AUDUSD",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "BRENT",
+              "direction": "volatil",
+              "strength": 1
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-EUR-retail-sales-mom",
+          "time": "09:00",
+          "date": "2026-12-31",
+          "utc": "2026-12-31T06:00:00.000Z",
+          "title": "Perakende satışlar (aylık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "buyume",
+          "impact": 2,
+          "volatility": 44,
+          "forecast": "-0.7%",
+          "previous": "1.5%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Perakende satışlar (yıllık)"
+          ]
+        },
+        {
+          "id": "2026-12-31-USD-initial-jobless-claims",
+          "time": "16:30",
+          "date": "2026-12-31",
+          "utc": "2026-12-31T13:30:00.000Z",
+          "title": "Haftalık işsizlik başvuruları",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "istihdam",
+          "impact": 3,
+          "volatility": 38,
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "DXY",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "EURUSD",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "USDJPY",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAUUSD",
+              "direction": "asagi",
+              "strength": 2
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "US10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAGUSD",
+              "direction": "asagi",
+              "strength": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cuma",
+      "label": "CUMA",
+      "date": "2027-01-01",
+      "events": [
+        {
+          "id": "okx-opsiyon-vadesi-2027-01-01",
+          "time": "11:00",
+          "date": "2027-01-01",
+          "utc": "2027-01-01T08:00:00.000Z",
+          "title": "BTC ve ETH haftalık opsiyon vadesi",
+          "region": "Kripto",
+          "category": "kripto",
+          "impact": 2,
+          "volatility": 54,
+          "metric": {
+            "label": "vadesi dolan açık pozisyon",
+            "value": "240,6 mn $ · BTC %5,6 · ETH %7,4"
+          },
+          "source": {
+            "label": "OKX opsiyon verisi",
+            "url": "https://www.okx.com"
+          },
+          "affected": [
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "ETHUSD",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "TOTAL",
+              "direction": "volatil",
+              "strength": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

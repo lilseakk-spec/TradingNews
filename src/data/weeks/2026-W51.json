@@ -3,12 +3,12 @@
   "label": "13 – 18 Aralık 2026",
   "start": "2026-12-13",
   "end": "2026-12-18",
-  "updatedAt": "2026-12-18T10:55:08.809Z",
+  "updatedAt": "2026-12-19T10:27:27.704Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-18T10:54:28.698Z"
+    "fetchedAt": "2026-12-19T10:27:27.705Z"
   },
   "ai": {
     "headline": "piyasa üç artırım fiyatlıyor: boe, ecb ve boj perşembe-cuma masada",
@@ -1299,7 +1299,6 @@
               "surprise": -0.25
             }
           ],
-          "actual": "4",
           "resultBrief": {
             "headline": "BoE, 4,25'e artırım beklentisine karşın politika faizini %4'te sabit tuttu.",
             "detail": "Faiz 4,00 geldi; beklenti 4,25 olduğu için sonuç 25 baz puanlık güvercin bir sürpriz oldu. Oy dağılımı ve para politikası özetinin içeriği elimizdeki verilerde yok; artırım yönünde kaç oy çıktığını bilmiyoruz.",
@@ -1373,7 +1372,6 @@
               "previous": "2.9"
             }
           ],
-          "actual": "2.75",
           "resultBrief": {
             "headline": "ECB üç politika faizinin tamamını 25 baz puan artırdı, mevduat faizi %2,75'e çıktı.",
             "detail": "Mevduat faizi 2,50'den 2,75'e, ana refinansman faizi 2,65'ten 2,90'a, marjinal borç verme faizi 2,90'dan 3,15'e yükseldi; faiz koridoru değişmedi. Konsensüs beklentisi elimizdeki verilerde olmadığı için kararın sürpriz olup olmadığını söyleyemiyoruz.",
@@ -1457,7 +1455,6 @@
               "previous": "0.5"
             }
           ],
-          "actual": "2.6",
           "resultBrief": {
             "headline": "Japonya'da çekirdek TÜFE yıllık %2,6 ile %2,1 beklentiyi yarım puan aştı, ancak gıda ve enerji hariç ölçü beklentinin altında kaldı.",
             "detail": "Taze gıda hariç çekirdek TÜFE 2,6 (beklenti 2,1, önceki 2,2), manşet 2,5 (beklenti 2,3) geldi; buna karşılık gıda ve enerji hariç ölçü 2,2 ile 2,4 beklentinin altında kaldı ve önceki aya göre yatay seyretti. Aylık mevsimsellikten arındırılmış artış 0,5'ten 0,4'e geriledi; çekirdek ile 'çekirdek-çekirdek' arasındaki 0,4 puanlık fark, sürprizin enerji kaynaklı olduğuna işaret ediyor.",
@@ -1520,7 +1517,6 @@
               "previous": "1.25"
             }
           ],
-          "actual": "1.5",
           "resultBrief": {
             "headline": "BoJ politika faizini 25 baz puan artırarak %1,5'e yükseltti.",
             "detail": "Faiz 1,25'ten 1,50'ye çıktı. Konsensüs beklentisi elimizde olmadığı için kararın sürpriz derecesi bilinmiyor; aynı sabah açıklanan güçlü manşet TÜFE kararla uyumlu.",
@@ -1632,7 +1628,6 @@
               "surprise": 0.3
             }
           ],
-          "actual": "0.3",
           "resultBrief": {
             "headline": "İngiltere perakende satışları aylık %0,3 arttı; %0,3'lük düşüş beklentisi boşa çıktı.",
             "detail": "Manşet aylık 0,3 (beklenti −0,3), akaryakıt hariç 0,1 (beklenti −0,5) geldi; yıllık bazda manşet 2,7, akaryakıt hariç 2,9 ile her ikisi de beklentinin 0,3 puan üzerinde. Buna karşın aylık artış önceki ayın 0,6 ve 0,9 seviyelerinden belirgin biçimde yavaşladı; akaryakıt hariç ölçünün 0,1'de kalması, manşetteki artışın bir kısmının akaryakıttan geldiğini gösteriyor.",
