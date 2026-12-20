@@ -332,6 +332,15 @@
       "outputTokens": 22222,
       "cost": 0.46862,
       "items": 20
+    },
+    {
+      "at": "2026-12-20T11:29:48.937Z",
+      "job": "hafta",
+      "model": "claude-opus-5-5",
+      "inputTokens": 3830,
+      "outputTokens": 14924,
+      "cost": 0.3138,
+      "items": 10
     }
   ]
 }

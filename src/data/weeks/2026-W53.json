@@ -3,12 +3,12 @@
   "label": "27 Aralık 2026 – 1 Ocak 2027",
   "start": "2026-12-27",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-19T10:27:28.823Z",
+  "updatedAt": "2026-12-20T11:27:28.441Z",
   "preliminary": true,
   "calendarSource": {
     "label": "biquote ekonomik takvim (on izleme)",
     "url": "https://biquote.io/api/calendar",
-    "fetchedAt": "2026-12-19T10:27:28.823Z"
+    "fetchedAt": "2026-12-20T11:27:28.441Z"
   },
   "ai": {
     "headline": "Takvim ön izlemesi",
@@ -21,7 +21,7 @@
     "watchlist": [],
     "risks": [],
     "generatedBy": "bekliyor",
-    "generatedAt": "2026-12-19T10:27:28.823Z"
+    "generatedAt": "2026-12-20T11:27:28.441Z"
   },
   "days": [
     {
@@ -671,10 +671,10 @@
           "region": "Kripto",
           "category": "kripto",
           "impact": 2,
-          "volatility": 54,
+          "volatility": 55,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "240,6 mn $ · BTC %5,6 · ETH %7,4"
+            "value": "246,8 mn $ · BTC %5,7 · ETH %7,6"
           },
           "source": {
             "label": "OKX opsiyon verisi",
