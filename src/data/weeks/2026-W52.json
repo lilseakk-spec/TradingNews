@@ -3,12 +3,12 @@
   "label": "20 – 25 Aralık 2026",
   "start": "2026-12-20",
   "end": "2026-12-25",
-  "updatedAt": "2026-12-20T11:29:48.936Z",
+  "updatedAt": "2026-12-21T12:34:43.508Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-20T11:27:27.480Z"
+    "fetchedAt": "2026-12-21T12:34:43.508Z"
   },
   "ai": {
     "headline": "pce ve çeyreklik opsiyon vadesi ince likiditede yönü belirliyor",
@@ -66,6 +66,39 @@
       "date": "2026-12-22",
       "focus": "Günü 10:00'daki İngiltere nihai GSYH revizyonu ve 16:15'teki ADP haftalık istihdam belirliyor. GBPUSD'de revizyonun BoE beklentisini oynatıp oynatmadığına, US10Y'de ise PCE öncesi istihdam sinyalinin faiz fiyatlamasını nasıl kaydırdığına bakılacak.",
       "events": [
+        {
+          "id": "2026-12-22-JPY-boj-core-cpi-y-y",
+          "time": "08:00",
+          "date": "2026-12-22",
+          "utc": "2026-12-22T05:00:00.000Z",
+          "title": "BoJ çekirdek TÜFE (yıllık)",
+          "region": "Japonya",
+          "currency": "JPY",
+          "category": "enflasyon",
+          "impact": 2,
+          "volatility": 50,
+          "previous": "2.3%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "USDJPY",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "NIKKEI225",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "asagi",
+              "strength": 2
+            }
+          ]
+        },
         {
           "id": "2026-12-22-GBP-final-gdp-q-q",
           "time": "10:00",
@@ -550,7 +583,7 @@
           "volatility": 90,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "1,6 mlr $ · BTC %40,4 · ETH %33,6"
+            "value": "1,5 mlr $ · BTC %41 · ETH %34"
           },
           "source": {
             "label": "OKX opsiyon verisi",
