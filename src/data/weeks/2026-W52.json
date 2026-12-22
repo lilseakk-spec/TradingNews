@@ -3,12 +3,12 @@
   "label": "20 – 25 Aralık 2026",
   "start": "2026-12-20",
   "end": "2026-12-25",
-  "updatedAt": "2026-12-21T12:34:43.508Z",
+  "updatedAt": "2026-12-22T12:25:01.342Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-21T12:34:43.508Z"
+    "fetchedAt": "2026-12-22T12:24:38.864Z"
   },
   "ai": {
     "headline": "pce ve çeyreklik opsiyon vadesi ince likiditede yönü belirliyor",
@@ -97,7 +97,30 @@
               "direction": "asagi",
               "strength": 2
             }
-          ]
+          ],
+          "results": [
+            {
+              "name": "BoJ Weighted Median Core CPI y/y",
+              "actual": "1.8",
+              "forecast": "1.5",
+              "previous": "1.7",
+              "surprise": 0.3
+            },
+            {
+              "name": "BoJ Trimmed Mean Core CPI y/y",
+              "actual": "2.9",
+              "forecast": "2.8",
+              "previous": "2.6",
+              "surprise": 0.1
+            }
+          ],
+          "actual": "1.8",
+          "resultBrief": {
+            "headline": "BoJ'nin iki çekirdek enflasyon ölçüsü de beklentiyi aştı; ağırlıklı medyan %1,8 ile tahminin 0,3 puan üzerinde geldi.",
+            "detail": "Ağırlıklı medyan %1,8'e (beklenti %1,5, önceki %1,7), budanmış ortalama %2,9'a (beklenti %2,8, önceki %2,6) yükseldi. Asıl sürpriz medyanda; budanmış ortalama ise bir ayda 0,3 puan ivmelendi, ancak medyan hâlâ %2 hedefinin altında ve iki ölçü arasındaki 1,1 puanlık fark fiyat baskısının geniş tabana yayılmadığını gösteriyor.",
+            "meaning": "Her iki ölçüde de yukarı yönlü hareket, BoJ'nin faiz normalleşmesini sürdürmesi için gereken talep kaynaklı enflasyon kanıtını güçlendiriyor ve faiz artışı fiyatlamasını destekliyor. Bu da faiz farkı kanalıyla USD/JPY ve EUR/JPY'de aşağı yönlü, yen lehine bir mantık kuruyor; güçlü yen ise ihracatçı ağırlıklı Nikkei 225 için baskı unsuru.",
+            "next": "Ay sonunda açıklanacak Tokyo TÜFE, bu ivmenin hizmet fiyatlarında kalıcı olup olmadığını erken teyit edecek. BoJ Aralık toplantısının görüş özeti ise kurulun ocak toplantısına dair eğilimini netleştirecek."
+          }
         },
         {
           "id": "2026-12-22-GBP-final-gdp-q-q",
@@ -133,6 +156,50 @@
             "above": "0.7% üstüne yukarı revizyon, ekonominin faiz indirimi için aciliyet taşımadığı algısını güçlendirir; gilt faizleri ve sterlin talebi artar, GBPUSD yükselir. Gelirlerinin büyük kısmı yabancı para cinsinden olan FTSE100 şirketleri için güçlü sterlin çevrim kaybı demek, bu yüzden endekste baskı oluşur.",
             "below": "0.7% altına aşağı revizyon, büyüme ivmesinin sanıldığından zayıf olduğunu gösterir ve BoE indirim beklentisini öne çeker; sterlin satılır, GBPUSD geriler. Zayıf sterlin çok uluslu şirketlerin yabancı para gelirlerini sterline çevirirken büyüttüğü için FTSE100'ü destekler.",
             "watch": "Manşet değişmese bile hane tüketimi ve iş yatırımı kalemlerindeki revizyon, büyümenin kalitesini ve BoE okumasını değiştirebilir."
+          },
+          "results": [
+            {
+              "name": "GDP Growth Rate YoY Final",
+              "actual": "1.8",
+              "forecast": "1.9",
+              "previous": "1.4",
+              "surprise": -0.1
+            },
+            {
+              "name": "GDP Growth Rate QoQ Final",
+              "actual": "0.6",
+              "forecast": "0.7",
+              "previous": "0.5",
+              "surprise": -0.1
+            },
+            {
+              "name": "Business Investment YoY Final",
+              "actual": "5.5",
+              "forecast": "3",
+              "previous": "4.9",
+              "surprise": 2.5
+            },
+            {
+              "name": "Business Investment QoQ Final",
+              "actual": "2.4",
+              "forecast": "0.4",
+              "previous": "1.4",
+              "surprise": 2
+            },
+            {
+              "name": "Current Account",
+              "actual": "-14",
+              "forecast": "-20.1",
+              "previous": "-14",
+              "surprise": 6.1
+            }
+          ],
+          "actual": "1.8",
+          "resultBrief": {
+            "headline": "İngiltere'nin nihai çeyreklik büyümesi %0,6 ile beklentinin 0,1 puan altında kaldı, ancak iş yatırımları çeyreklik %2,4 ile güçlü sürpriz yaptı.",
+            "detail": "Büyüme çeyreklik %0,6 (beklenti %0,7), yıllık %1,8 (beklenti %1,9) geldi; manşetteki sapma sınırlı ve önceki çeyreğe göre yine de hızlanma var. Bileşimde ise ayrışma belirgin: iş yatırımları çeyreklik %2,4 (beklenti %0,4), yıllık %5,5 (beklenti %3) ile beklentinin çok üzerinde; cari açık da 14 milyar sterlinle tahmin edilen 20,1 milyardan dar kaldı.",
+            "meaning": "Manşetteki 0,1 puanlık aşağı sapma tek başına büyük bir hikâye değil. Yatırım kaynaklı güçlü bileşim ve daralan dış finansman ihtiyacı, BoE'nin hızlı faiz indirimi gerekçesini zayıflatıyor ve GBP/USD için ılımlı biçimde sterlin lehine okunuyor; FTSE 100 açısından ise net bir yön sinyali yok.",
+            "next": "Ocak ortasındaki kasım aylık gSYH ve aralık TÜFE verileri, yatırım ivmesinin dördüncü çeyreğe taşınıp taşınmadığını ve BoE'nin şubat toplantısı öncesindeki fiyatlamayı belirleyecek. Yatırım kalemi oynak ve sık revize edilen bir seri olduğundan, bu güçlü okumanın sonraki revizyonlarda korunup korunmayacağına bakılmalı."
           }
         },
         {
@@ -583,7 +650,7 @@
           "volatility": 90,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "1,5 mlr $ · BTC %41 · ETH %34"
+            "value": "1,6 mlr $ · BTC %40,9 · ETH %34,4"
           },
           "source": {
             "label": "OKX opsiyon verisi",
