@@ -3,12 +3,12 @@
   "label": "20 – 25 Aralık 2026",
   "start": "2026-12-20",
   "end": "2026-12-25",
-  "updatedAt": "2026-12-22T12:25:01.342Z",
+  "updatedAt": "2026-12-23T11:58:48.895Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-22T12:24:38.864Z"
+    "fetchedAt": "2026-12-23T11:58:48.895Z"
   },
   "ai": {
     "headline": "pce ve çeyreklik opsiyon vadesi ince likiditede yönü belirliyor",
@@ -114,7 +114,6 @@
               "surprise": 0.1
             }
           ],
-          "actual": "1.8",
           "resultBrief": {
             "headline": "BoJ'nin iki çekirdek enflasyon ölçüsü de beklentiyi aştı; ağırlıklı medyan %1,8 ile tahminin 0,3 puan üzerinde geldi.",
             "detail": "Ağırlıklı medyan %1,8'e (beklenti %1,5, önceki %1,7), budanmış ortalama %2,9'a (beklenti %2,8, önceki %2,6) yükseldi. Asıl sürpriz medyanda; budanmış ortalama ise bir ayda 0,3 puan ivmelendi, ancak medyan hâlâ %2 hedefinin altında ve iki ölçü arasındaki 1,1 puanlık fark fiyat baskısının geniş tabana yayılmadığını gösteriyor.",
@@ -194,7 +193,6 @@
               "surprise": 6.1
             }
           ],
-          "actual": "1.8",
           "resultBrief": {
             "headline": "İngiltere'nin nihai çeyreklik büyümesi %0,6 ile beklentinin 0,1 puan altında kaldı, ancak iş yatırımları çeyreklik %2,4 ile güçlü sürpriz yaptı.",
             "detail": "Büyüme çeyreklik %0,6 (beklenti %0,7), yıllık %1,8 (beklenti %1,9) geldi; manşetteki sapma sınırlı ve önceki çeyreğe göre yine de hızlanma var. Bileşimde ise ayrışma belirgin: iş yatırımları çeyreklik %2,4 (beklenti %0,4), yıllık %5,5 (beklenti %3) ile beklentinin çok üzerinde; cari açık da 14 milyar sterlinle tahmin edilen 20,1 milyardan dar kaldı.",
@@ -457,6 +455,7 @@
           "category": "enerji",
           "impact": 2,
           "volatility": 36,
+          "forecast": "-0.9M",
           "previous": "-2.1M",
           "source": {
             "label": "Forex Factory takvimi"
@@ -650,7 +649,7 @@
           "volatility": 90,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "1,6 mlr $ · BTC %40,9 · ETH %34,4"
+            "value": "1,7 mlr $ · BTC %39,8 · ETH %34,8"
           },
           "source": {
             "label": "OKX opsiyon verisi",
