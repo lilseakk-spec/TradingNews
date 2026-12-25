@@ -3,12 +3,12 @@
   "label": "20 – 25 Aralık 2026",
   "start": "2026-12-20",
   "end": "2026-12-25",
-  "updatedAt": "2026-12-24T12:07:46.823Z",
+  "updatedAt": "2026-12-25T11:54:22.512Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-24T12:07:11.458Z"
+    "fetchedAt": "2026-12-25T11:53:55.484Z"
   },
   "ai": {
     "headline": "pce ve çeyreklik opsiyon vadesi ince likiditede yönü belirliyor",
@@ -375,7 +375,6 @@
               "surprise": 4.3
             }
           ],
-          "actual": "-0.2",
           "resultBrief": {
             "headline": "ABD çekirdek PCE aylık %0,2 ile beklentinin (%0,3) altında, yıllık %3,4 ile beklentinin (%3,2) üstünde geldi.",
             "detail": "Aylık ivme yavaşlarken yıllık oran %3,3'ten %3,4'e çıktı, çeyreklik oran da %2,6 ile beklentiyi 0,1 puan aştı; aylık ve yıllık arasındaki bu ayrışma baz etkisine ya da önceki ayların yukarı revizyonuna işaret ediyor, manşet PCE ve gelir/harcama kalemleri ise elimizde yok. Aynı saatte çekirdek dayanıklı mal siparişleri -%0,2 ile beklentinin (%0,5) belirgin altında kaldı, savunma hariç siparişler ise -%2,1 ile beklenen -%6,4'ten daha az düştü.",
@@ -434,7 +433,6 @@
               "surprise": 0.2
             }
           ],
-          "actual": "1.9",
           "resultBrief": {
             "headline": "Kanada GSYH aylık %0,2 büyüyerek beklenen durgunluğu (%0) aştı ve önceki aydaki -%0,3'lük daralmayı geride bıraktı.",
             "detail": "Yıllık büyüme %1,9 ile hem beklentinin (%1,4) hem önceki okumanın (%1,3) belirgin üstünde geldi. Sektörel kırılım ve İstatistik Kanada'nın bir sonraki ay için öncü tahmini elimizde yok.",
@@ -547,7 +545,6 @@
               "surprise": -2.3
             }
           ],
-          "actual": "2.1",
           "resultBrief": {
             "headline": "ABD GSYH çeyreklik %4,3 ile beklentiye tam uydu; fiyat endeksi %2,1 ile beklentinin (%1,9) üstünde kaldı.",
             "detail": "Manşet büyümede sürpriz yok, ancak nihai satışlar %2,4 ile beklentinin (%2,6) altında geldi; bu, büyümenin bir kısmının nihai talep yerine stoklardan geldiğine işaret ediyor. Çekirdek sermaye malı siparişleri (savunma ve uçak hariç) -%1,5 ile beklenen +%0,8'in ve önceki +%1,2'nin belirgin altında kaldı.",
@@ -622,7 +619,6 @@
               "actual": "1.661"
             }
           ],
-          "actual": "0.827",
           "resultBrief": {
             "headline": "EIA verisine göre ABD ham petrol stokları 0,827 milyon varil arttı; Cushing'deki artış 1,218 milyon varille toplam artışı aştı.",
             "detail": "İthalat 1,276 milyon varil artarak stok artışının önemli bir kısmını açıklıyor; distilat stokları da 1,661 milyon varil yükselirken distilat üretimi yalnızca 0,027 artış gösterdi. Beklenti verisi, benzin stokları, rafineri kapasite kullanımı ve üretim verileri elimizde olmadığından sürprizin büyüklüğü değerlendirilemiyor.",
@@ -734,6 +730,48 @@
             "above": "3.2% üstü, enflasyonun BoJ'u faiz artırımına zorladığı argümanını güçlendirir ve yen alımını tetikler; USDJPY ve EURJPY düşer. Güçlü yen ve yükselen faiz beklentisi NIKKEI225'i baskılar.",
             "below": "3.2% altı, hızlanmanın beklenenden zayıf kaldığını ve normalleşmede acele gerekmediğini gösterir; faiz farkı korunur, yen satılır, USDJPY ve EURJPY yükselir. Zayıf yen NIKKEI225'i destekler.",
             "watch": "Taze gıda ve enerji hariç okuma; talep kaynaklı fiyat baskısını gösterdiği için BoJ açısından manşetten daha anlamlı."
+          },
+          "results": [
+            {
+              "name": "Tokyo Core CPI y/y",
+              "actual": "3.1",
+              "forecast": "3.2",
+              "previous": "2.9",
+              "surprise": -0.1
+            },
+            {
+              "name": "Tokyo CPI y/y",
+              "actual": "3.1",
+              "forecast": "3.5",
+              "previous": "2.8",
+              "surprise": -0.4
+            },
+            {
+              "name": "Tokyo CPI excl. Food and Energy y/y",
+              "actual": "2.6",
+              "forecast": "2.7",
+              "previous": "2.5",
+              "surprise": -0.1
+            },
+            {
+              "name": "Tokyo CPI s.a. m/m",
+              "actual": "0.2",
+              "previous": "0.3"
+            },
+            {
+              "name": "Jobs to Applicants Ratio",
+              "actual": "1.2",
+              "forecast": "1.19",
+              "previous": "1.19",
+              "surprise": 0.01
+            }
+          ],
+          "actual": "3.1",
+          "resultBrief": {
+            "headline": "Tokyo çekirdek TÜFE yıllık %3,1 ile %3,2 beklentinin hafif altında kaldı, manşet TÜFE ise %3,1 ile %3,5 beklentiyi 0,4 puan ıskaladı.",
+            "detail": "Manşet ile taze gıda hariç çekirdek eşit (%3,1) geldi; beklentideki 0,3 puanlık fark sıfırlandığına göre manşetteki büyük sapma esas olarak taze gıdadan geliyor. Gıda ve enerji hariç ölçü %2,6 ile beklentinin yalnızca 0,1 puan altında kaldı, ancak üç ölçü de önceki aya göre hızlandı (2,8→3,1, 2,9→3,1, 2,5→2,6); aylık mevsimsellikten arındırılmış artış %0,3'ten %0,2'ye yavaşladı.",
+            "meaning": "Manşetteki ıska çarpıcı görünse de BoJ'un baktığı çekirdek ölçülerde sapma 0,1 puan; yükselen ve %2 hedefin üzerinde seyreden eğilim değişmiyor, bu yüzden faiz artırımı beklentisine etkisi sınırlı. Mantıksal yön, beklenenden düşük enflasyonun BoJ sıkılaştırma fiyatlamasını hafifçe geri çekmesi, dolayısıyla USD/JPY ve EUR/JPY'de yen aleyhine sınırlı bir baskı. Bu, takip listesindeki 'aşağı' yönüyle çelişiyor ve Nikkei için hafif destekleyici.",
+            "next": "Tokyo okumasının öncü olduğu ulusal TÜFE (Ocak ortası) ve Ocak BoJ toplantısıyla birlikte gelecek görünüm raporu bu okumayı teyit edecek ya da iptal edecek; gıda ve enerji hariç ölçünün 2,5–2,6 bandında kalıp kalmadığı kritik. 25 Aralık'ta Batı piyasaları tatilde olduğundan likidite ince; verinin gerçek fiyatlanması tatil sonrasına kayabilir."
           }
         },
         {
@@ -775,55 +813,48 @@
             "above": "2.5% veya üstü, işgücü piyasasının gevşediğini ve ücret baskısının azaldığını gösterir; BoJ'un temkinli kalacağı beklentisiyle yen satılır, USDJPY ve EURJPY yükselir. Tokyo TÜFE güçlü gelirse bu etki sınırlı kalır.",
             "below": "2.3% veya altı, işgücü piyasasının sıkılaştığını ve ücretlerin yukarı baskı altında olduğunu gösterir; faiz artırımı argümanı güçlenir, yen alınır, USDJPY ve EURJPY düşer, NIKKEI225 baskılanır.",
             "watch": "Aynı anda yayımlanan iş başına başvuru oranı; işsizlik sabit kalsa bile bu oranın yönü işgücü sıkılığını daha net gösterir."
-          }
-        },
-        {
-          "id": "okx-opsiyon-vadesi-2026-12-25",
-          "time": "11:00",
-          "date": "2026-12-25",
-          "utc": "2026-12-25T08:00:00.000Z",
-          "title": "BTC ve ETH çeyreklik opsiyon vadesi",
-          "region": "Kripto",
-          "category": "kripto",
-          "impact": 3,
-          "volatility": 90,
-          "metric": {
-            "label": "vadesi dolan açık pozisyon",
-            "value": "1,8 mlr $ · BTC %40,3 · ETH %35,8"
           },
-          "source": {
-            "label": "OKX opsiyon verisi",
-            "url": "https://www.okx.com"
-          },
-          "affected": [
+          "results": [
             {
-              "symbol": "BTCUSD",
-              "direction": "volatil",
-              "strength": 3
+              "name": "Tokyo CPI y/y",
+              "actual": "3.1",
+              "forecast": "3.5",
+              "previous": "2.8",
+              "surprise": -0.4
             },
             {
-              "symbol": "ETHUSD",
-              "direction": "volatil",
-              "strength": 3
+              "name": "Tokyo CPI excl. Food and Energy y/y",
+              "actual": "2.6",
+              "forecast": "2.7",
+              "previous": "2.5",
+              "surprise": -0.1
             },
             {
-              "symbol": "TOTAL",
-              "direction": "volatil",
-              "strength": 2
+              "name": "Tokyo Core CPI y/y",
+              "actual": "3.1",
+              "forecast": "3.2",
+              "previous": "2.9",
+              "surprise": -0.1
             },
             {
-              "symbol": "BTC.D",
-              "direction": "volatil",
-              "strength": 1,
-              "note": "vade sonrasi rotasyon"
+              "name": "Tokyo CPI s.a. m/m",
+              "actual": "0.2",
+              "previous": "0.3"
+            },
+            {
+              "name": "Jobs to Applicants Ratio",
+              "actual": "1.2",
+              "forecast": "1.19",
+              "previous": "1.19",
+              "surprise": 0.01
             }
           ],
-          "brief": {
-            "what": "BTC ve ETH üzerine yazılmış çeyreklik opsiyon kontratlarının vadesinin dolması ve nakit uzlaşmayla kapanması.",
-            "why": "Vade Noel gününe, kripto dışındaki piyasaların kapalı olduğu en ince likiditeye denk geliyor. Vadeden önce market maker'ların delta hedge'i fiyatı açık pozisyonun yoğunlaştığı kullanım fiyatlarına çeker; vadeden sonra bu çekim ortadan kalkar.",
-            "above": "BTCUSD vadeye yoğun call kullanım fiyatlarının üstünde girerse call satıcısı tarafların yükselişte yaptığı hedge alımları hareketi besler. Vadeden sonra sabitleyici baskı kalkınca momentum serbestleşir; BTCUSD ve ETHUSD'de yukarı yönlü genişleme TOTAL'e yansır, ETH'nin yüksek betası BTC.D'yi aşağı çekebilir.",
-            "below": "BTCUSD vadeye yoğun put kullanım fiyatlarının altında girerse put satıcısı tarafların düşüşte yaptığı hedge satışları düşüşü hızlandırır. Vadeden sonra baskı serbestleşince BTCUSD ve ETHUSD'de aşağı yönlü genişleme TOTAL'i küçültür; ETHUSD daha sert düştüğü için BTC.D yükselir.",
-            "watch": "Vadeden önce açık pozisyonun yığıldığı kullanım fiyatları ve put/call oranı; 11:00'den sonra ise ima edilen oynaklıktaki düşüş ve fonlama oranlarının yönü."
+          "actual": "3.1",
+          "resultBrief": {
+            "headline": "Japonya'da iş başına başvuran oranı 1,20 ile 1,19 beklentinin hafif üstünde geldi; işsizlik oranının kendisi elimizdeki veride yok.",
+            "detail": "Elimizde manşet işsizlik oranı rakamı bulunmuyor, bu yüzden yorum yalnızca iş/başvuran oranına dayanıyor: 1,20, hem beklenti hem önceki değer olan 1,19'un 0,01 üstünde. Listede görünen TÜFE kalemleri aynı saatte açıklanan Tokyo enflasyon verisine ait ve ayrı değerlendirildi.",
+            "meaning": "0,01'lik sapma ihmal edilebilir düzeyde; işgücü piyasasının sıkı kaldığını teyit ediyor ama yeni bir sinyal vermiyor. Ücret-fiyat döngüsü argümanını zayıflatmadığı için BoJ normalleşme beklentisine yönelik etkisi pratikte sıfır ve USD/JPY, EUR/JPY için yön belirleyici değil.",
+            "next": "İşgücü sıkılığının ücretlere yansıyıp yansımadığını Maigetsu Kinro (aylık ücret) verisi ve bahar dönemi shunto ücret pazarlıklarına dair ilk sinyaller gösterecek. Manşet işsizlik oranı elde edildiğinde bu okumanın teyidi ayrıca kontrol edilmeli."
           }
         }
       ]
