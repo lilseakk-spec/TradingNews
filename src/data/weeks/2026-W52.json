@@ -3,12 +3,12 @@
   "label": "20 – 25 Aralık 2026",
   "start": "2026-12-20",
   "end": "2026-12-25",
-  "updatedAt": "2026-12-25T11:54:22.512Z",
+  "updatedAt": "2026-12-26T11:25:47.621Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-25T11:53:55.484Z"
+    "fetchedAt": "2026-12-26T11:25:47.621Z"
   },
   "ai": {
     "headline": "pce ve çeyreklik opsiyon vadesi ince likiditede yönü belirliyor",
@@ -766,7 +766,6 @@
               "surprise": 0.01
             }
           ],
-          "actual": "3.1",
           "resultBrief": {
             "headline": "Tokyo çekirdek TÜFE yıllık %3,1 ile %3,2 beklentinin hafif altında kaldı, manşet TÜFE ise %3,1 ile %3,5 beklentiyi 0,4 puan ıskaladı.",
             "detail": "Manşet ile taze gıda hariç çekirdek eşit (%3,1) geldi; beklentideki 0,3 puanlık fark sıfırlandığına göre manşetteki büyük sapma esas olarak taze gıdadan geliyor. Gıda ve enerji hariç ölçü %2,6 ile beklentinin yalnızca 0,1 puan altında kaldı, ancak üç ölçü de önceki aya göre hızlandı (2,8→3,1, 2,9→3,1, 2,5→2,6); aylık mevsimsellikten arındırılmış artış %0,3'ten %0,2'ye yavaşladı.",
@@ -849,7 +848,6 @@
               "surprise": 0.01
             }
           ],
-          "actual": "3.1",
           "resultBrief": {
             "headline": "Japonya'da iş başına başvuran oranı 1,20 ile 1,19 beklentinin hafif üstünde geldi; işsizlik oranının kendisi elimizdeki veride yok.",
             "detail": "Elimizde manşet işsizlik oranı rakamı bulunmuyor, bu yüzden yorum yalnızca iş/başvuran oranına dayanıyor: 1,20, hem beklenti hem önceki değer olan 1,19'un 0,01 üstünde. Listede görünen TÜFE kalemleri aynı saatte açıklanan Tokyo enflasyon verisine ait ve ayrı değerlendirildi.",
