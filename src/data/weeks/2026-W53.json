@@ -3,12 +3,12 @@
   "label": "27 Aralık 2026 – 1 Ocak 2027",
   "start": "2026-12-27",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-27T12:29:28.910Z",
+  "updatedAt": "2026-12-28T13:54:26.582Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-27T12:27:49.657Z"
+    "fetchedAt": "2026-12-28T13:54:03.214Z"
   },
   "ai": {
     "headline": "fed tutanakları ince yıl sonu likiditesinde dolar ve kriptoyu sınıyor",
@@ -105,6 +105,50 @@
             "above": "Güçlü tüketim BoJ sıkılaştırma beklentisini artırır, Japon faizleri ve yen talebi yükselir; USDJPY ve EURJPY aşağı döner. Güçlenen yen ihracatçı ağırlıklı NIKKEI225'i baskılar, iç talep hisseleri ise destek bulur ve endeks iki yönlü kalır.",
             "below": "Zayıf tüketim BoJ'un sıkılaştırmada acelesi olmadığı okumasını güçlendirir ve faiz farkı yen aleyhine kalır; USDJPY ve EURJPY yukarı döner. Zayıf yen NIKKEI225'te ihracatçı hisseleri destekler.",
             "watch": "Yıllık rakamla birlikte aylık değişim ve önceki ayın revizyonu kontrol edilmeli; 3.6%'lık önceki okuma aşağı revize edilirse manşetteki zayıflık daha az sürpriz sayılır."
+          },
+          "results": [
+            {
+              "name": "Retail Sales y/y",
+              "actual": "2.2",
+              "forecast": "5.7",
+              "previous": "3.6",
+              "surprise": -3.5
+            },
+            {
+              "name": "Retail Sales m/m",
+              "actual": "-0.9",
+              "forecast": "-1.6",
+              "previous": "1.8",
+              "surprise": 0.7
+            },
+            {
+              "name": "Large Retailer's Sales y/y",
+              "actual": "-1",
+              "forecast": "-0.4",
+              "previous": "2.4",
+              "surprise": -0.6
+            },
+            {
+              "name": "Industrial Production y/y",
+              "actual": "4.8",
+              "forecast": "1.9",
+              "previous": "-0.9",
+              "surprise": 2.9
+            },
+            {
+              "name": "Industrial Production m/m",
+              "actual": "0.2",
+              "forecast": "-0.7",
+              "previous": "-1.4",
+              "surprise": 0.9
+            }
+          ],
+          "actual": "2.2",
+          "resultBrief": {
+            "headline": "Japonya'da kasım perakende satışları yıllık %2,2 ile %5,7 beklentinin çok altında kalırken sanayi üretimi yıllık %4,8 ile %1,9 beklentiyi ikiye katladı.",
+            "detail": "Perakende tarafında yıllık rakam 3,5 puan ıskaladı ve büyük perakendeciler satışları -%1 ile eksiye döndü; ancak aylık satışlar -%0,9 ile beklenen -%1,6'dan daha az düştü. Bu ayrışma, yıllık beklentinin aylık beklentiyle tutarsız ya da baz etkisine fazla yüklenmiş olabileceğini gösteriyor. Sanayi üretimi ise aylık %0,2 artışla beklenen -%0,7 düşüşü tersine çevirdi ve iki aylık geriledikten sonra toparlandı.",
+            "meaning": "Veri seti karışık: zayıf tüketim, BOJ'un faiz artırımlarında temkinli kalması için gerekçe sunuyor ve yen aleyhine okunur. Güçlü üretim ise ekonominin normalleşmeyi kaldırabileceği argümanını destekleyerek yen lehine işler; aylık perakendenin beklentiden iyi gelmesi yıllık ıskanın sinyalini zayıflattığı için USD/JPY ve EUR/JPY için net yön sinyali zayıf.",
+            "next": "Bu sanayi üretimi rakamı öncü veri ve ocak ortasındaki kesin veride revize edilebilir. Ayrıca METI'nin önümüzdeki aylar için üretim tahmin anketine bakılmalı, burada elimizde değil. Tüketimdeki zayıflığın kalıcı olup olmadığını aralık hane halkı harcamaları ve ocak Tokyo TÜFE netleştirecek, ocak BOJ toplantısı öncesi asıl belirleyici bunlar olacak."
           }
         }
       ]
@@ -304,7 +348,7 @@
           "volatility": 62,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "481,3 mn $ · BTC %14 · ETH %14,2"
+            "value": "485 mn $ · BTC %13,9 · ETH %14,6"
           },
           "source": {
             "label": "OKX opsiyon verisi",
