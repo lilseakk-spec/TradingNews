@@ -3,12 +3,12 @@
   "label": "3 – 8 Ocak 2027",
   "start": "2027-01-03",
   "end": "2027-01-08",
-  "updatedAt": "2026-12-28T13:54:07.225Z",
+  "updatedAt": "2026-12-29T13:17:30.247Z",
   "preliminary": true,
   "calendarSource": {
     "label": "biquote ekonomik takvim (on izleme)",
     "url": "https://biquote.io/api/calendar",
-    "fetchedAt": "2026-12-28T13:54:07.225Z"
+    "fetchedAt": "2026-12-29T13:17:30.247Z"
   },
   "ai": {
     "headline": "Takvim ön izlemesi",
@@ -21,7 +21,7 @@
     "watchlist": [],
     "risks": [],
     "generatedBy": "bekliyor",
-    "generatedAt": "2026-12-28T13:54:07.225Z"
+    "generatedAt": "2026-12-29T13:17:30.247Z"
   },
   "days": [
     {
@@ -900,7 +900,7 @@
           "volatility": 55,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "213,3 mn $ · BTC %5,9 · ETH %7,5"
+            "value": "219,4 mn $ · BTC %6 · ETH %7,8"
           },
           "source": {
             "label": "OKX opsiyon verisi",

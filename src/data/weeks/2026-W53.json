@@ -3,12 +3,12 @@
   "label": "27 Aralık 2026 – 1 Ocak 2027",
   "start": "2026-12-27",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-28T13:54:26.582Z",
+  "updatedAt": "2026-12-29T13:17:26.427Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-28T13:54:03.214Z"
+    "fetchedAt": "2026-12-29T13:17:26.427Z"
   },
   "ai": {
     "headline": "fed tutanakları ince yıl sonu likiditesinde dolar ve kriptoyu sınıyor",
@@ -143,7 +143,6 @@
               "surprise": 0.9
             }
           ],
-          "actual": "2.2",
           "resultBrief": {
             "headline": "Japonya'da kasım perakende satışları yıllık %2,2 ile %5,7 beklentinin çok altında kalırken sanayi üretimi yıllık %4,8 ile %1,9 beklentiyi ikiye katladı.",
             "detail": "Perakende tarafında yıllık rakam 3,5 puan ıskaladı ve büyük perakendeciler satışları -%1 ile eksiye döndü; ancak aylık satışlar -%0,9 ile beklenen -%1,6'dan daha az düştü. Bu ayrışma, yıllık beklentinin aylık beklentiyle tutarsız ya da baz etkisine fazla yüklenmiş olabileceğini gösteriyor. Sanayi üretimi ise aylık %0,2 artışla beklenen -%0,7 düşüşü tersine çevirdi ve iki aylık geriledikten sonra toparlandı.",
@@ -348,7 +347,7 @@
           "volatility": 62,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "485 mn $ · BTC %13,9 · ETH %14,6"
+            "value": "490,4 mn $ · BTC %14,1 · ETH %14,9"
           },
           "source": {
             "label": "OKX opsiyon verisi",
