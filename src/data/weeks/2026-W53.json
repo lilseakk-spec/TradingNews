@@ -3,12 +3,12 @@
   "label": "27 Aralık 2026 – 1 Ocak 2027",
   "start": "2026-12-27",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-29T13:17:26.427Z",
+  "updatedAt": "2026-12-30T12:32:36.495Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-29T13:17:26.427Z"
+    "fetchedAt": "2026-12-30T12:32:19.483Z"
   },
   "ai": {
     "headline": "fed tutanakları ince yıl sonu likiditesinde dolar ve kriptoyu sınıyor",
@@ -209,6 +209,50 @@
             "above": "Enflasyonun 3.7%'nin üzerinde kalması ECB (Avrupa Merkez Bankası) için gevşeme alanını daraltır ve Euro faizleri yükselir; DE10Y yukarı gider. Faiz farkı euro lehine dönerek EURUSD ile EURJPY'yi yukarı taşır, yükselen faiz DAX40 değerlemelerini baskılar.",
             "below": "3.7%'nin altındaki okuma dezenflasyonun hızlandığını gösterir ve ECB gevşeme beklentisini güçlendirir; DE10Y aşağı gider. Faiz farkı euro aleyhine döner, EURUSD ile EURJPY geriler, düşen faiz DAX40'a değerleme desteği verir.",
             "watch": "Çekirdek enflasyon (enerji ve işlenmemiş gıda hariç) ile manşet arasındaki fark kritik; düşüş yalnızca enerji baz etkisinden geliyorsa DE10Y ve EURUSD tepkisi sınırlı kalır."
+          },
+          "results": [
+            {
+              "name": "Retail Sales y/y",
+              "actual": "-0.9",
+              "forecast": "-1.4",
+              "previous": "-1",
+              "surprise": 0.5
+            },
+            {
+              "name": "PPI YoY",
+              "actual": "7.2",
+              "forecast": "7.6",
+              "previous": "7.2",
+              "surprise": -0.4
+            },
+            {
+              "name": "PPI MoM",
+              "actual": "0.4",
+              "forecast": "0.7",
+              "previous": "1.3",
+              "surprise": -0.3
+            },
+            {
+              "name": "HICP y/y",
+              "actual": "3.4",
+              "forecast": "3.7",
+              "previous": "4.1",
+              "surprise": -0.3
+            },
+            {
+              "name": "HICP m/m",
+              "actual": "-0.3",
+              "forecast": "-0.1",
+              "previous": "-0.8",
+              "surprise": -0.2
+            }
+          ],
+          "actual": "-0.9",
+          "resultBrief": {
+            "headline": "İspanya'da öncü HICP yıllık %3,4'e geriledi; beklenti %3,7, önceki %4,1 idi.",
+            "detail": "HICP aylık -%0,3 ile -%0,1 beklentisinin altında, ÜFE de yıllık %7,2 (bkl. %7,6) ve aylık %0,4 (bkl. %0,7) ile beklentiyi karşılayamadı; buna karşın perakende satışlar yıllık -%0,9 ile -%1,4 beklentisinden daha az daraldı. Olayın adı olan ulusal CPI yıllık rakamı veri setinde yok, bu yüzden değerlendirme HICP üzerinden yapıldı.",
+            "meaning": "Fiyat tarafındaki geniş tabanlı aşağı sapma, Euro Bölgesi öncü enflasyonundaki yukarı riski azaltıyor ve ECB fiyatlamasını güvercin yöne itiyor. Bu yön mantıken EUR/USD ve EUR/JPY ile Bund faizleri için aşağı yönlü, ancak HICP hâlâ %2 hedefinin belirgin üstünde ve ÜFE %7,2'de; bu nedenle tek ülke verisinden şahin senaryonun bittiği sonucu çıkmaz.",
+            "next": "Ocak başında Almanya ve Fransa öncü enflasyonu ile Euro Bölgesi öncü HICP'si, İspanya'daki yavaşlamanın bölgeye yayılıp yayılmadığını gösterecek. Perakendedeki beklenti üstü okumanın talep tarafında bir dengeleyici olup olmadığı ise bölge geneli tüketim verileriyle teyit edilmeli."
           }
         },
         {
@@ -222,6 +266,7 @@
           "category": "enerji",
           "impact": 2,
           "volatility": 36,
+          "forecast": "0.5M",
           "previous": "0.8M",
           "source": {
             "label": "Forex Factory takvimi"
@@ -344,10 +389,10 @@
           "region": "Kripto",
           "category": "kripto",
           "impact": 2,
-          "volatility": 62,
+          "volatility": 63,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "490,4 mn $ · BTC %14,1 · ETH %14,9"
+            "value": "515,7 mn $ · BTC %14,3 · ETH %15,4"
           },
           "source": {
             "label": "OKX opsiyon verisi",
