@@ -3,12 +3,12 @@
   "label": "3 – 8 Ocak 2027",
   "start": "2027-01-03",
   "end": "2027-01-08",
-  "updatedAt": "2026-12-30T12:32:21.191Z",
+  "updatedAt": "2026-12-31T12:52:35.545Z",
   "preliminary": true,
   "calendarSource": {
     "label": "biquote ekonomik takvim (on izleme)",
     "url": "https://biquote.io/api/calendar",
-    "fetchedAt": "2026-12-30T12:32:21.191Z"
+    "fetchedAt": "2026-12-31T12:52:35.545Z"
   },
   "ai": {
     "headline": "Takvim ön izlemesi",
@@ -21,7 +21,7 @@
     "watchlist": [],
     "risks": [],
     "generatedBy": "bekliyor",
-    "generatedAt": "2026-12-30T12:32:21.191Z"
+    "generatedAt": "2026-12-31T12:52:35.545Z"
   },
   "days": [
     {
@@ -641,6 +641,8 @@
           "category": "enerji",
           "impact": 3,
           "volatility": 46,
+          "forecast": "4.044999M",
+          "previous": "4.961M",
           "source": {
             "label": "Forex Factory takvimi"
           },
@@ -762,6 +764,45 @@
           ]
         },
         {
+          "id": "2027-01-07-EUR-unemployment-rate",
+          "time": "12:00",
+          "date": "2027-01-07",
+          "utc": "2027-01-07T09:00:00.000Z",
+          "title": "İşsizlik oranı",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "istihdam",
+          "impact": 2,
+          "volatility": 50,
+          "forecast": "6.5%",
+          "previous": "6.5%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ]
+        },
+        {
           "id": "2027-01-07-EUR-consumer-price-expectations",
           "time": "13:00",
           "date": "2027-01-07",
@@ -801,18 +842,18 @@
           ]
         },
         {
-          "id": "2027-01-07-EUR-unemployment-rate",
+          "id": "2027-01-07-EUR-government-deficit-gdp-ratio",
           "time": "13:00",
           "date": "2027-01-07",
           "utc": "2027-01-07T10:00:00.000Z",
-          "title": "İşsizlik oranı",
+          "title": "Government Deficit – GDP Ratio",
           "region": "Euro Bölgesi",
           "currency": "EUR",
-          "category": "istihdam",
+          "category": "buyume",
           "impact": 2,
-          "volatility": 59,
-          "forecast": "6.6%",
-          "previous": "6.6%",
+          "volatility": 50,
+          "forecast": "2.899999%",
+          "previous": "2%",
           "source": {
             "label": "Forex Factory takvimi"
           },
@@ -897,10 +938,10 @@
           "region": "Kripto",
           "category": "kripto",
           "impact": 2,
-          "volatility": 55,
+          "volatility": 57,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "236 mn $ · BTC %6,2 · ETH %8,6"
+            "value": "338,3 mn $ · BTC %8,8 · ETH %8,3"
           },
           "source": {
             "label": "OKX opsiyon verisi",

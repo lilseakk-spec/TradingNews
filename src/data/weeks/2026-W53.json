@@ -3,12 +3,12 @@
   "label": "27 Aralık 2026 – 1 Ocak 2027",
   "start": "2026-12-27",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-30T12:32:36.495Z",
+  "updatedAt": "2026-12-31T12:52:53.489Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-30T12:32:19.483Z"
+    "fetchedAt": "2026-12-31T12:52:32.350Z"
   },
   "ai": {
     "headline": "fed tutanakları ince yıl sonu likiditesinde dolar ve kriptoyu sınıyor",
@@ -247,7 +247,6 @@
               "surprise": -0.2
             }
           ],
-          "actual": "-0.9",
           "resultBrief": {
             "headline": "İspanya'da öncü HICP yıllık %3,4'e geriledi; beklenti %3,7, önceki %4,1 idi.",
             "detail": "HICP aylık -%0,3 ile -%0,1 beklentisinin altında, ÜFE de yıllık %7,2 (bkl. %7,6) ve aylık %0,4 (bkl. %0,7) ile beklentiyi karşılayamadı; buna karşın perakende satışlar yıllık -%0,9 ile -%1,4 beklentisinden daha az daraldı. Olayın adı olan ulusal CPI yıllık rakamı veri setinde yok, bu yüzden değerlendirme HICP üzerinden yapıldı.",
@@ -299,6 +298,50 @@
             "above": "Stok artışı piyasa tahmininden büyük gelirse arz fazlası okumasıyla WTI ve BRENT aşağı gider. Petrol gelirine duyarlı Kanada doları zayıflar ve USDCAD yükselir; enerji hisseleri üzerinden US500'e sınırlı negatif yansır.",
             "below": "Stok düşüşü ya da tahminden küçük artış, talebin güçlü ve arzın sıkı olduğunu gösterir; WTI ve BRENT yukarı gider. Kanada doları güçlenir ve USDCAD geriler; enerji ağırlığı US500'e sınırlı destek verir.",
             "watch": "Cushing stokları, benzin ve distilat değişimi ile rafineri kullanım oranı izlenmeli; bu kalemler ham petrol başlığıyla ters yönde gelirse ilk tepki hızla söner."
+          },
+          "results": [
+            {
+              "name": "EIA Distillates Stocks Change",
+              "actual": "4.383",
+              "forecast": "0.253",
+              "previous": "1.661",
+              "surprise": 4.13
+            },
+            {
+              "name": "EIA Crude Oil Stocks Change",
+              "actual": "4.961",
+              "forecast": "2.482",
+              "previous": "0.827",
+              "surprise": 2.479
+            },
+            {
+              "name": "EIA Gasoline Stocks Change",
+              "actual": "-0.463",
+              "forecast": "1.092",
+              "previous": "0.877",
+              "surprise": -1.555
+            },
+            {
+              "name": "EIA Heating Oil Stocks Change",
+              "actual": "-0.785",
+              "forecast": "-0.180999",
+              "previous": "0.438",
+              "surprise": -0.604
+            },
+            {
+              "name": "EIA Crude Oil Imports Change",
+              "actual": "-0.335",
+              "forecast": "-0.89",
+              "previous": "1.276",
+              "surprise": 0.555
+            }
+          ],
+          "actual": "4.383",
+          "resultBrief": {
+            "headline": "ABD ham petrol stokları beklenen 2,48 milyon varil yerine 4,96 milyon varil arttı; distilat stoklarında 4,38 milyon varillik sürpriz artış geldi.",
+            "detail": "Ham petrol artışı beklentinin yaklaşık iki katı oldu. Distilatlarda beklenti 0,25 milyon varildi ve fiilî artış bunun çok üzerinde kaldı; buna karşın benzin stokları 1,09 milyon varillik artış beklentisine karşı 0,46 milyon varil azaldı, ısınma yakıtı da -0,18 beklentiye karşı 0,79 milyon varil düştü; distilat artışının ısınma yakıtından değil dizelden geldiği anlaşılıyor.",
+            "meaning": "Ham petrol ve distilat tarafındaki şişkinlik arz fazlası sinyali verdiği için WTI ve Brent için mantıksal yön aşağı; benzindeki düşüş ise bu okumayı kısmen dengeliyor ve tabloyu tek yönlü olmaktan çıkarıyor. Petrol fiyatı zayıflarsa CAD üzerindeki baskı USD/CAD'de yukarı yönü destekler; S&P 500 açısından etki enerji hisseleriyle sınırlı, Fed beklentisine anlamlı bir etkisi yok.",
+            "next": "Yılbaşı haftası olduğu için ihracat ve rafineri zamanlaması kaynaklı dalgalanma riski yüksek; ithalat 0,89 düşüş beklentisine karşı yalnızca 0,34 azaldığından artış ithalatla açıklanmıyor. Elimizde rafineri kullanım oranı, Cushing stokları ve üretim verisi yok; bir sonraki EIA raporunda (tatil nedeniyle kayabilir) ham petrol ve dizel artışının sürüp sürmediği bu okumayı teyit edecek ya da iptal edecek."
           }
         },
         {
@@ -389,10 +432,10 @@
           "region": "Kripto",
           "category": "kripto",
           "impact": 2,
-          "volatility": 63,
+          "volatility": 64,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "515,7 mn $ · BTC %14,3 · ETH %15,4"
+            "value": "594,5 mn $ · BTC %14,7 · ETH %17,4"
           },
           "source": {
             "label": "OKX opsiyon verisi",
