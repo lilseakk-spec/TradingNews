@@ -3,12 +3,12 @@
   "label": "27 Aralık 2026 – 1 Ocak 2027",
   "start": "2026-12-27",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-31T12:52:53.489Z",
+  "updatedAt": "2027-01-01T13:21:54.907Z",
   "preliminary": false,
   "calendarSource": {
     "label": "Forex Factory haftalik takvim",
     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetchedAt": "2026-12-31T12:52:32.350Z"
+    "fetchedAt": "2027-01-01T13:21:54.907Z"
   },
   "ai": {
     "headline": "fed tutanakları ince yıl sonu likiditesinde dolar ve kriptoyu sınıyor",
@@ -336,7 +336,6 @@
               "surprise": 0.555
             }
           ],
-          "actual": "4.383",
           "resultBrief": {
             "headline": "ABD ham petrol stokları beklenen 2,48 milyon varil yerine 4,96 milyon varil arttı; distilat stoklarında 4,38 milyon varillik sürpriz artış geldi.",
             "detail": "Ham petrol artışı beklentinin yaklaşık iki katı oldu. Distilatlarda beklenti 0,25 milyon varildi ve fiilî artış bunun çok üzerinde kaldı; buna karşın benzin stokları 1,09 milyon varillik artış beklentisine karşı 0,46 milyon varil azaldı, ısınma yakıtı da -0,18 beklentiye karşı 0,79 milyon varil düştü; distilat artışının ısınma yakıtından değil dizelden geldiği anlaşılıyor.",
@@ -422,51 +421,7 @@
       "label": "CUMA",
       "date": "2027-01-01",
       "focus": "Yılın ilk günü geleneksel piyasaların çoğu kapalıyken kriptoyu 11:00'daki OKX opsiyon vadesi belirliyor. BTCUSD ve ETHUSD'de vade saatine kadar yoğun kullanım fiyatı etrafında sıkışma, sonrasında hedge çözülmesiyle yön kırılımı aranacak.",
-      "events": [
-        {
-          "id": "okx-opsiyon-vadesi-2027-01-01",
-          "time": "11:00",
-          "date": "2027-01-01",
-          "utc": "2027-01-01T08:00:00.000Z",
-          "title": "BTC ve ETH haftalık opsiyon vadesi",
-          "region": "Kripto",
-          "category": "kripto",
-          "impact": 2,
-          "volatility": 64,
-          "metric": {
-            "label": "vadesi dolan açık pozisyon",
-            "value": "594,5 mn $ · BTC %14,7 · ETH %17,4"
-          },
-          "source": {
-            "label": "OKX opsiyon verisi",
-            "url": "https://www.okx.com"
-          },
-          "affected": [
-            {
-              "symbol": "BTCUSD",
-              "direction": "volatil",
-              "strength": 3
-            },
-            {
-              "symbol": "ETHUSD",
-              "direction": "volatil",
-              "strength": 3
-            },
-            {
-              "symbol": "TOTAL",
-              "direction": "volatil",
-              "strength": 2
-            }
-          ],
-          "brief": {
-            "what": "OKX borsasındaki haftalık BTC ve ETH opsiyon sözleşmelerinin sona erdiği ve kâr-zarar durumuna göre nakit olarak uzlaşıldığı andır.",
-            "why": "1 Ocak'ta geleneksel piyasaların çoğu tatilde olduğundan kripto makro yönlendirme olmadan, sığ emir defteriyle işlem görecek. Çarşamba tutanaklarının yarattığı hareket, vade öncesindeki delta hedge akışlarıyla birleşerek ya kilitlenir ya da büyür.",
-            "above": "Spot, açık pozisyonun yoğunlaştığı call kullanım fiyatlarının üzerine çıkarsa call satmış piyasa yapıcılar delta açığını kapatmak için spot ya da vadeli alır. Bu alım BTCUSD ve ETHUSD'yi vade saatine kadar yukarı iter ve TOTAL'a yayılır; vade sonrasında hedge çözülürken geri çekilme riski doğar.",
-            "below": "Spot, yoğun put kullanım fiyatlarının altına inerse put satmış piyasa yapıcılar hedge için spot ya da vadeli satar. Bu satış BTCUSD ve ETHUSD'deki düşüşü hızlandırır ve altcoinler üzerinden TOTAL'a yayılır; vade geçince satış baskısı kalkar ve tepki alımı alanı açılır.",
-            "watch": "Vade öncesinde en yüksek açık pozisyonun bulunduğu kullanım fiyatı ile max pain seviyesi arasındaki mesafe izlenmeli, vade sonrasında ise sürekli vadeli kontratlarda fonlama oranının yönü yeni hareketin kalıcılığını gösterir."
-          }
-        }
-      ]
+      "events": []
     }
   ]
 }

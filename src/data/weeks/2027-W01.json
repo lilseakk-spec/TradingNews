@@ -3,25 +3,55 @@
   "label": "3 – 8 Ocak 2027",
   "start": "2027-01-03",
   "end": "2027-01-08",
-  "updatedAt": "2026-12-31T12:52:35.545Z",
+  "updatedAt": "2027-01-01T13:26:12.628Z",
   "preliminary": true,
   "calendarSource": {
     "label": "biquote ekonomik takvim (on izleme)",
     "url": "https://biquote.io/api/calendar",
-    "fetchedAt": "2026-12-31T12:52:35.545Z"
+    "fetchedAt": "2027-01-01T13:21:56.346Z"
   },
   "ai": {
-    "headline": "Takvim ön izlemesi",
-    "thesis": "Gelecek haftanın takvimi şimdiden görülebilsin diye erken çekildi. Saatler kayabilir, haber eklenip çıkabilir. Yorum cuma günü üretilir, kesin takvim pazar sabahı yerine oturur.",
+    "headline": "eksi istihdam sonrası nfp haftası: dolar ve kripto cumaya kilitli",
+    "thesis": "Haftanın merkezinde cuma 16:30 NFP var: önceki -6 binin ardından 44 bin beklentisi zayıf bir toparlanmayı fiyatlıyor ve sapma önce US02Y üzerinden Fed gevşeme fiyatlamasına, oradan DXY, USDJPY ve EURUSD'ye geçiyor. İmalat PMI'sında hızlanma (53.8'den 55.6'ya), hizmet PMI'sında yavaşlama (53.8'den 51.1'e) beklenmesi ABD büyümesinin bölündüğünü gösteriyor; bu yüzden NFP'nin ücret ve işsizlik detayı manşet kadar belirleyici. Avrupa'da çarşamba 13:00 TÜFE (3.7%'den 3.5%'e) DE10Y-US10Y farkı üzerinden EURUSD'nin hafta ortası yönünü NFP'den önce kuruyor. US100 ve BTCUSD için düşen US02Y faiz desteği anlamına geliyor, ancak ikinci negatif NFP bu desteği resesyon fiyatlamasına çevirir; BTCUSD'de 11:00 opsiyon vadesiyle hedge baskısı kalktığı için NFP tepkisi daha geniş olur.",
     "regime": {
-      "label": "belirlenmedi",
+      "label": "Zayıf istihdam ile bölünmüş büyüme verisi arasında faiz indirimi beklentisinin iyi haber mi kötü haber mi okunacağının belirsiz olduğu rejim",
       "tone": "karisik"
     },
-    "scenarios": [],
-    "watchlist": [],
-    "risks": [],
-    "generatedBy": "bekliyor",
-    "generatedAt": "2026-12-31T12:52:35.545Z"
+    "scenarios": [
+      {
+        "name": "Ilımlı toparlanma",
+        "trigger": "NFP pozitif ve 44 bin civarında gelir, ortalama saatlik kazanç hızlanmaz, hizmet PMI'sı 50'nin üstünde tutunur.",
+        "reaction": "US02Y sınırlı değişir ve resesyon primi çözülür; US100 ve BTCUSD yukarı, DXY yatay, XAUUSD hafif baskı altında kalır.",
+        "bias": "yukari"
+      },
+      {
+        "name": "İkinci negatif istihdam",
+        "trigger": "Perşembe başvuruları 195 bini aşar, cuma NFP yeniden negatif gelir ve işsizlik oranı yükselir.",
+        "reaction": "US02Y ve DXY sert düşer, EURUSD ve XAUUSD yükselir; US100 ve BTCUSD ilk faiz desteğinin ardından resesyon fiyatlamasıyla aşağı döner.",
+        "bias": "asagi"
+      },
+      {
+        "name": "Euro-dolar dengesi",
+        "trigger": "Euro Bölgesi TÜFE 3.5% beklentisine yakın gelir, NFP manşeti beklenti civarında kalır ama ücret verisi manşetle zıt yön verir.",
+        "reaction": "DE10Y-US10Y farkı değişmediği için EURUSD ve DXY bantta kalır; BTCUSD ve US100 yön yerine vade sonrası iki yönlü oynaklık üretir.",
+        "bias": "notr"
+      }
+    ],
+    "watchlist": [
+      "US02Y",
+      "DXY",
+      "EURUSD",
+      "US100",
+      "BTCUSD",
+      "XAUUSD"
+    ],
+    "risks": [
+      "NFP manşeti zayıf gelirken ortalama saatlik kazanç hızlanırsa US02Y düşmez ve faiz desteği beklentisiyle pozisyonlanan US100 ile BTCUSD ters tarafta kalır.",
+      "Euro Bölgesi çekirdek TÜFE manşetle birlikte düşmezse DE10Y yükselir ve EURUSD, ABD verisinden bağımsız olarak DXY'yi aşağı çeker.",
+      "Perşembe bütçe açığı %3 eşiğini aşarsa DE10Y yükselişi EUR'yu desteklemek yerine risk primi olarak okunur ve EURUSD ile DAX40 birlikte düşer."
+    ],
+    "generatedBy": "claude-opus-5-5",
+    "generatedAt": "2027-01-01T13:26:12.628Z"
   },
   "days": [
     {
@@ -72,7 +102,14 @@
               "direction": "yukari",
               "strength": 2
             }
-          ]
+          ],
+          "brief": {
+            "what": "Perakende mağazalarında yapılan satışların bir yıl önceye göre yüzde değişimi; hanehalkı harcamasının doğrudan ölçüsü.",
+            "why": "Önceki 3.2%'den 2.6%'ya yavaşlama bekleniyor. Haftanın ilk Avrupa verisi olarak salı-çarşamba enflasyon okumaları öncesinde talep tarafının ne kadar soğuduğunu gösterir.",
+            "above": "2.6% üstü, talep kaynaklı fiyat baskısının sürdüğünü düşündürür; ECB indirim fiyatlaması geri çekilir, DE10Y yükselir, EURUSD ve EURJPY faiz farkı kanalından yukarı gider.",
+            "below": "2.6% altı, tüketimde yavaşlamanın derinleştiğini gösterir; ECB gevşeme beklentisi öne çekilir, DE10Y düşer, EURUSD ve EURJPY geriler, DAX40'ta düşen faiz desteği zayıf talep kaygısıyla dengelenir.",
+            "watch": "Önceki 3.2%'nin revizyonu; yukarı revize edilirse manşetteki yavaşlama olduğundan sert görünür ve tepki sönümlenir."
+          }
         },
         {
           "id": "2027-01-04-EUR-unemployment-rate",
@@ -111,7 +148,14 @@
               "direction": "yukari",
               "strength": 2
             }
-          ]
+          ],
+          "brief": {
+            "what": "İş arayan ama iş bulamayan kişilerin toplam iş gücüne oranı.",
+            "why": "7.6%'dan 8.2%'ye 0.6 puanlık sert sıçrama bekleniyor. Salı (6.4%), çarşamba (5.7%) ve perşembe (6.5%) okumalarıyla seviye farkı bunların ayrı seriler olduğunu gösteriyor; haftanın beklenen en büyük istihdam bozulması bu okumada.",
+            "above": "8.2% üstü, iş gücü piyasasında kırılma olarak okunur ve ECB'nin gevşemesi fiyatlanır; DE10Y düşer, EURUSD ve EURJPY aşağı gider, DAX40'ta düşen faiz kaybı sınırlar.",
+            "below": "8.2% altında ve 7.6%'ya yakın bir okuma, beklenen bozulmanın gerçekleşmediğini gösterir; indirim fiyatlaması azalır, DE10Y yükselir, EURUSD ve EURJPY yukarı gider.",
+            "watch": "Sıçramanın işsiz sayısındaki artıştan mı yoksa iş gücüne katılımdaki genişlemeden mi geldiği; ikincisi daha az negatif okunur."
+          }
         },
         {
           "id": "2027-01-04-USD-s-p-global-manufacturing-pmi",
@@ -170,9 +214,17 @@
               "direction": "asagi",
               "strength": 1
             }
-          ]
+          ],
+          "brief": {
+            "what": "S&P Global'in imalat şirketlerinin satın alma yöneticilerine yaptığı anketten türetilen Satın Alma Yöneticileri Endeksi (PMI, Purchasing Managers' Index); 50 üstü genişleme, altı daralma anlamına gelir.",
+            "why": "53.8'den 55.6'ya hızlanma bekleniyor. Önceki NFP -6 binle istihdam daralırken imalattaki ivme ABD büyümesinin bölündüğünü gösteriyor ve bu veri cuma öncesindeki ilk ABD sinyali.",
+            "above": "55.6 üstü, güçlü büyüme okumasıyla US10Y'yi yukarı iter; DXY ve USDJPY yükselir, EURUSD düşer, artan reel faiz XAUUSD ve XAGUSD'yi baskılar, US500 ve BTCUSD büyüme desteği ile faiz baskısı arasında sıkışır.",
+            "below": "55.6 altı, beklenen hızlanmanın gelmediğini gösterir ve US10Y'yi aşağı çeker; DXY zayıflar, EURUSD yükselir, XAUUSD düşen faizle destek bulur, US500 ve BTCUSD'de faiz desteğini büyüme endişesi sınırlar.",
+            "watch": "İstihdam alt endeksi; cuma NFP öncesinde imalattaki işe alım eğilimi hakkında tek öncü ipucu bu."
+          }
         }
-      ]
+      ],
+      "focus": "Günü 17:45 ABD imalat PMI'sı belirliyor: 55.6 beklentisi önceki 53.8'in belirgin üstünde ve haftanın en güçlü büyüme beklentisi. Sabah 11:30'da 7.6%'dan 8.2%'ye beklenen işsizlik sıçraması EURUSD'yi baskılarsa, akşam US10Y tepkisinin bu hareketi uzatıp uzatmadığına bakılmalı."
     },
     {
       "key": "sali",
@@ -219,7 +271,14 @@
           ],
           "also": [
             "Harmonised Inflation Rate MoM Prel"
-          ]
+          ],
+          "brief": {
+            "what": "AB genelinde aynı yöntemle hesaplanan Uyumlaştırılmış Tüketici Fiyat Endeksi'nin (HICP) yıllık değişimine dair öncü tahmin; aylık ön okumayla birlikte açıklanır.",
+            "why": "Çarşamba 13:00 Euro Bölgesi TÜFE'si (beklenti 3.5%) öncesindeki ilk öncü okuma. 3.1%'den 3%'e hafif düşüş bekleniyor ve sonuç piyasanın çarşamba pozisyonunu şekillendirir.",
+            "above": "3% üstü, dezenflasyonun durakladığı sinyalini verir ve ECB indirim fiyatlamasını azaltır; DE10Y yükselir, EURUSD ve EURJPY yukarı gider, DAX40 yükselen iskonto oranıyla baskılanır.",
+            "below": "3% altı, fiyat yavaşlamasını teyit eder ve ECB gevşeme beklentisini güçlendirir; DE10Y düşer, EURUSD ve EURJPY geriler, DAX40 düşen faizden destek alır.",
+            "watch": "Aylık ön okuma; yıllık veri beklentide gelip aylık sürpriz yaparsa fark baz etkisinden kaynaklanır ve tepki aylığa göre oluşur."
+          }
         },
         {
           "id": "2027-01-05-CHF-cpi-m-m",
@@ -249,7 +308,14 @@
           ],
           "also": [
             "TÜFE (yıllık)"
-          ]
+          ],
+          "brief": {
+            "what": "İsviçre'de tüketici fiyatlarının bir önceki aya göre değişimi; yıllık TÜFE ile aynı anda açıklanır.",
+            "why": "Takvimde beklenti yok, bu yüzden tepki doğrudan açıklanan rakama göre oluşur. Veri, İsviçre Ulusal Bankası'nın (SNB) düşük enflasyon ortamında frank güçlülüğüne karşı duruşunun ana girdisi.",
+            "above": "Yüksek okuma SNB'nin gevşeme ya da kur müdahalesi ihtiyacını azaltır; frank güçlenir ve USDCHF aşağı gider, XAUUSD'de frank kanalının etkisi zayıf kalır.",
+            "below": "Düşük okuma SNB'nin gevşek duruşunu pekiştirir ve frankı zayıflatır, USDCHF yukarı gider; güvenli liman talebinin franktan XAUUSD'ye kayması altına sınırlı destek verebilir.",
+            "watch": "USDCHF hareketinin DXY'den bağımsız olup olmadığı; aynı saatlerde Avrupa verisi yoğun olduğu için ayrışma gerçekten franktan mı geliyor, test edilmeli."
+          }
         },
         {
           "id": "2027-01-05-EUR-cpi-m-m",
@@ -293,7 +359,14 @@
             "TÜFE (yıllık)",
             "HICP enflasyonu (aylık)",
             "HICP enflasyonu (yıllık)"
-          ]
+          ],
+          "brief": {
+            "what": "Tüketici fiyatlarının bir önceki aya göre değişimi; yıllık TÜFE ile HICP'nin aylık ve yıllık okumaları aynı anda açıklanır.",
+            "why": "Önceki -0.7%'den 0.5%'e sert dönüş bekleniyor. Okuma, geçen ayki fiyat düşüşünün geçici mi kalıcı mı olduğunu gösterecek.",
+            "above": "0.5% üstü, fiyat baskısının hızla geri döndüğünü gösterir; ECB indirim fiyatlaması geri çekilir, DE10Y yükselir, EURUSD ve EURJPY yukarı gider, DAX40 faiz kanalından baskılanır.",
+            "below": "0.5% altı, geçen ayki fiyat düşüşünün tam telafi edilmediğini gösterir; gevşeme beklentisi güçlenir, DE10Y düşer, EURUSD ve EURJPY geriler.",
+            "watch": "HICP ile ulusal TÜFE arasındaki ayrışma; ECB HICP'yi hedeflediği için iki seri ayrışırsa tepki HICP'ye göre oluşur."
+          }
         },
         {
           "id": "2027-01-05-EUR-unemployment-rate",
@@ -335,7 +408,14 @@
           ],
           "also": [
             "Unemployment Change"
-          ]
+          ],
+          "brief": {
+            "what": "İş gücü içindeki işsizlerin oranı; işsiz sayısındaki aylık değişim ile aynı anda açıklanır.",
+            "why": "6.4%'te sabit kalması bekleniyor. Pazartesi 8.2% okumasındaki beklenen sıçramadan sonra bu serinin stabil kalması, bozulmanın yaygın olmadığını gösterir.",
+            "above": "6.4% üstü, istihdam bozulmasının ikinci bir seriye yayıldığı şeklinde okunur; ECB gevşeme fiyatlaması artar, DE10Y düşer, EURUSD ve EURJPY aşağı gider.",
+            "below": "6.4% altı, iş gücü piyasasının dirençli olduğunu gösterir; indirim beklentisi zayıflar, DE10Y yükselir, EURUSD ve EURJPY yukarı gider, DAX40'ta faiz ve büyüme etkileri dengelenir.",
+            "watch": "İşsiz sayısındaki değişim; oran sabitken sayı artıyorsa bu, iş gücü genişlemesine ya da gizli bozulmaya işaret eder."
+          }
         },
         {
           "id": "2027-01-05-EUR-inflation-rate-yoy-prel",
@@ -377,7 +457,14 @@
           ],
           "also": [
             "Inflation Rate MoM Prel"
-          ]
+          ],
+          "brief": {
+            "what": "Tüketici fiyatlarının yıllık değişimine dair öncü tahmin; aylık ön okumayla birlikte açıklanır.",
+            "why": "Haftanın diğer öncü okumalarından belirgin yüksek olan 4%'te sabit kalması bekleniyor. Çarşamba öncesindeki son öncü veri olarak yüksek enflasyonlu kesimde fiyat yapışkanlığını test ediyor.",
+            "above": "4% üstü, enflasyonun yüksek seviyede yeniden hızlandığını gösterir; ECB'nin gevşeme alanı daralır, DE10Y yükselir, EURUSD ve EURJPY yukarı gider, DAX40 baskılanır.",
+            "below": "4% altı, yüksek seviyeden de düşüşün başladığını gösterir; ECB gevşeme fiyatlaması artar, DE10Y düşer, EURUSD ve EURJPY geriler, DAX40 faizden destek alır.",
+            "watch": "Aylık ön okuma; yıllık veri sabit kalırken aylıkta hızlanma varsa ivme yukarı dönmüş demektir."
+          }
         },
         {
           "id": "2027-01-05-USD-jolts-job-openings",
@@ -436,9 +523,17 @@
               "direction": "asagi",
               "strength": 1
             }
-          ]
+          ],
+          "brief": {
+            "what": "İş Açıkları ve İşgücü Devri Anketi (JOLTS, Job Openings and Labor Turnover Survey) ile ölçülen ve henüz doldurulmamış açık pozisyon sayısı; NFP'den bir ay daha eski bir dönemi kapsar.",
+            "why": "7.739 milyondan 7.796 milyona hafif artış bekleniyor. Önceki NFP -6 bin iken açık iş sayısının artması, işe alım talebinin çökmediğini ama istihdama dönüşmediğini gösteriyor.",
+            "above": "7.796M üstü, iş gücü talebinin güçlü kaldığı ve ücret baskısının süreceği şeklinde okunur; US10Y, DXY ve USDJPY yükselir, EURUSD düşer, XAUUSD ile XAGUSD reel faizle baskılanır, US500 ve BTCUSD faiz kanalından zayıflar.",
+            "below": "7.796M altı, işe alım talebinin de zayıfladığını gösterir ve Fed gevşeme fiyatlamasını artırır; US10Y ve DXY düşer, EURUSD ve XAUUSD yükselir, US500 ve BTCUSD düşen faizden destek alır.",
+            "watch": "İstifa oranı; gönüllü istifalardaki düşüş ücret baskısının azaldığını gösterir ve manşetten daha çok fiyatlanabilir."
+          }
         }
-      ]
+      ],
+      "focus": "Avrupa'nın dört öncü enflasyon okuması (09:00-13:00) çarşamba TÜFE'sinin yönünü önceden fiyatlatıyor, 18:00 JOLTS ise gün sonunda DXY ve US10Y üzerinden akışı devralıyor. USDCHF'te 10:30 İsviçre TÜFE'si beklentisiz geldiği için tepki doğrudan okunan rakama göre oluşur."
     },
     {
       "key": "carsamba",
@@ -482,7 +577,14 @@
               "direction": "yukari",
               "strength": 2
             }
-          ]
+          ],
+          "brief": {
+            "what": "Tüketici fiyatlarının yıllık değişimine dair öncü tahmin.",
+            "why": "13:00 Euro Bölgesi TÜFE'sinden dört buçuk saat önce gelen son öncü veri. 3.4%'ten 3.3%'e beklenen 0.1 puanlık düşüş, ana veriyle aynı yönde.",
+            "above": "3.3% üstü, 13:00 öncesinde yukarı yönlü sürpriz riskini fiyatlatır; DE10Y yükselir, EURUSD ve EURJPY yukarı gider, DAX40 baskılanır.",
+            "below": "3.3% altı, ana TÜFE'nin de beklentinin altında kalacağı beklentisini güçlendirir; DE10Y düşer, EURUSD ve EURJPY geriler, DAX40 destek bulur.",
+            "watch": "Açıklama Avrupa açılışından önce ince likiditede geldiği için EURUSD tepkisinin kalıcılığı 13:00'teki ana veriye bağlı."
+          }
         },
         {
           "id": "2027-01-06-EUR-cpi-y-y",
@@ -530,7 +632,14 @@
             "CPI excl. Energy and Unprocessed Food (yıllık)",
             "TÜFE",
             "Çekirdek TÜFE"
-          ]
+          ],
+          "brief": {
+            "what": "Euro Bölgesi tüketici fiyatlarının yıllık değişimi; enerji, gıda, alkol ve tütün hariç çekirdek TÜFE ile enerji ve işlenmemiş gıda hariç TÜFE aynı anda açıklanır.",
+            "why": "Oynaklık skoru 64 ile haftanın en yüksek etkili Avrupa verisi. 3.7%'den 3.5%'e düşüş bekleniyor ve sonuç ECB'nin gevşeme hızına dair fiyatlamayı NFP'den önce belirler.",
+            "above": "3.5% üstü, dezenflasyonun yavaşladığı şeklinde okunur ve ECB indirim fiyatlamasını geri çeker; DE10Y yükselir, Almanya-ABD faiz farkı daralır, EURUSD ve EURJPY yukarı gider, ağırlığı euro olan DXY düşer, DAX40 yükselen iskonto oranıyla baskılanır.",
+            "below": "3.5% altı, ECB'ye gevşeme alanı açar; DE10Y düşer, faiz farkı ABD lehine açılır, EURUSD ve EURJPY geriler, DXY yükselir, DAX40 düşen faizden destek alır.",
+            "watch": "Çekirdek TÜFE; manşet beklentide gelip çekirdek yapışkan kalırsa DE10Y manşete değil çekirdeğe göre fiyatlanır."
+          }
         },
         {
           "id": "2027-01-06-EUR-unemployment-rate",
@@ -569,7 +678,14 @@
               "direction": "yukari",
               "strength": 2
             }
-          ]
+          ],
+          "brief": {
+            "what": "İş gücü içindeki işsizlerin oranı.",
+            "why": "5.7%'de sabit kalması bekleniyor ve TÜFE'den bir saat sonra açıklanıyor. Haftanın en düşük seviyeli işsizlik serisi olduğu için bozulma sinyali burada daha dikkat çekici olur.",
+            "above": "5.7% üstü, en sıkı iş gücü piyasasında bile gevşeme başladığını gösterir; ECB gevşeme fiyatlaması artar, DE10Y düşer, EURUSD ve EURJPY aşağı gider.",
+            "below": "5.7% altı, iş gücü piyasasının sıkılaştığını gösterir ve ücret kaynaklı enflasyon riskini canlı tutar; DE10Y yükselir, EURUSD ve EURJPY yukarı gider.",
+            "watch": "Sapma büyük değilse TÜFE sonrası oluşan EURUSD hareketini değiştirmez; ancak TÜFE ile aynı yönde gelirse hareketi uzatır."
+          }
         },
         {
           "id": "2027-01-06-USD-s-p-global-services-pmi",
@@ -628,7 +744,14 @@
               "direction": "asagi",
               "strength": 1
             }
-          ]
+          ],
+          "brief": {
+            "what": "S&P Global'in hizmet sektörü şirketlerine yaptığı anketten türetilen Satın Alma Yöneticileri Endeksi; 50 üstü genişleme anlamına gelir.",
+            "why": "53.8'den 51.1'e sert yavaşlama bekleniyor. Hizmetler ABD ekonomisinin ağırlıklı kısmı; imalat hızlanırken hizmetlerin soğuması NFP'deki zayıflığın kaynağını gösterebilir.",
+            "above": "51.1 üstü, hizmetlerdeki yavaşlamanın abartıldığı şeklinde okunur; US10Y, DXY ve USDJPY yükselir, EURUSD düşer, XAUUSD ile XAGUSD baskılanır, US500 ve BTCUSD büyüme desteğiyle faiz baskısı arasında kalır.",
+            "below": "51.1 altı, özellikle 50'ye yaklaşan bir okuma hizmetlerde daralma riskini fiyatlatır; US10Y ve DXY düşer, EURUSD ve XAUUSD yükselir, US500 ve BTCUSD'de faiz desteği büyüme korkusuyla yarışır.",
+            "watch": "İstihdam alt endeksi; hizmet sektöründeki işe alım eğilimi cuma NFP beklentisini doğrudan günceller."
+          }
         },
         {
           "id": "2027-01-06-USD-eia-crude-oil-stocks-change",
@@ -670,9 +793,17 @@
           ],
           "also": [
             "EIA Cushing Crude Oil Stocks Change"
-          ]
+          ],
+          "brief": {
+            "what": "ABD Enerji Bilgi İdaresi'nin (EIA) açıkladığı haftalık ticari ham petrol stok değişimi; WTI'nın teslim noktası olan Oklahoma Cushing stokları da aynı anda açıklanır.",
+            "why": "Önceki 4.961 milyon varillik artışın ardından 4.045 milyon varillik ikinci büyük artış bekleniyor. Üst üste stok birikmesi arz fazlası algısını güçlendirir.",
+            "above": "Beklentiden büyük artış arz fazlası algısını derinleştirir; WTI ve BRENT düşer, petrol ihracatçısı Kanada'nın para birimi zayıflar ve USDCAD yükselir, US500'de enerji hisseleri baskılanır.",
+            "below": "Beklentiden küçük artış ya da stok düşüşü, arz fazlası algısını zayıflatır; WTI ve BRENT yükselir, CAD güçlenir ve USDCAD düşer, US500'e enerji hisselerinden sınırlı destek gelir.",
+            "watch": "Cushing stokları; WTI'nın vadeli teslim noktası olduğu için buradaki değişim BRENT-WTI makasını ayrıca oynatır."
+          }
         }
-      ]
+      ],
+      "focus": "Günü 13:00 Euro Bölgesi TÜFE'si (beklenti 3.5%, önceki 3.7%) belirliyor; DE10Y manşetten çok çekirdek okumaya göre fiyatlanır. Akşam 17:45 hizmet PMI'sı 51.1 beklentisiyle DXY'yi, 18:30 EIA stokları WTI ve USDCAD'ı oynatır."
     },
     {
       "key": "persembe",
@@ -717,7 +848,14 @@
           ],
           "also": [
             "Perakende satışlar (yıllık)"
-          ]
+          ],
+          "brief": {
+            "what": "Perakende satışların bir önceki aya göre değişimi; yıllık okuma ile aynı anda açıklanır.",
+            "why": "Takvimde beklenti yok. Çarşamba TÜFE'sinden sonra talep tarafını teyit eden veri olarak pazartesi açıklanan yıllık okumayla karşılaştırılacak.",
+            "above": "Pozitif ve güçlü bir okuma, talep kaynaklı enflasyon riskini canlı tutar; DE10Y yükselir, EURUSD ve EURJPY yukarı gider.",
+            "below": "Negatif okuma, hanehalkı harcamasının daraldığını gösterir ve ECB gevşeme beklentisini güçlendirir; DE10Y düşer, EURUSD ve EURJPY geriler, DAX40'ta tüketim kaygısını faiz desteği dengeler.",
+            "watch": "Beklenti olmadığı için tepki büyük ölçüde okumanın pozitif mi negatif mi geldiğine bağlı."
+          }
         },
         {
           "id": "2027-01-07-EUR-inflation-rate-yoy-prel",
@@ -761,7 +899,14 @@
             "Harmonised Inflation Rate MoM Prel",
             "Harmonised Inflation Rate YoY Prel",
             "Inflation Rate MoM Prel"
-          ]
+          ],
+          "brief": {
+            "what": "Tüketici fiyatlarının yıllık değişimine dair öncü tahmin; aylık ön okuma ile HICP'nin aylık ve yıllık ön okumaları aynı anda açıklanır.",
+            "why": "3.1%'den 3%'e düşüş bekleniyor ve veri çarşamba ana TÜFE'sinden sonra geliyor. Ana veriyle aynı yönde gelirse EURUSD trendini uzatır, zıt gelirse ilk tepkinin bir kısmını geri aldırır.",
+            "above": "3% üstü, fiyat baskısının sürdüğünü gösterir; ECB indirim fiyatlaması azalır, DE10Y yükselir, EURUSD ve EURJPY yukarı gider, DAX40 baskılanır.",
+            "below": "3% altı, dezenflasyonun yayıldığını teyit eder; ECB gevşeme beklentisi güçlenir, DE10Y düşer, EURUSD ve EURJPY geriler.",
+            "watch": "HICP ile ulusal ölçüm arasındaki fark; ECB HICP'yi hedeflediği için ayrışmada HICP okuması esas alınır."
+          }
         },
         {
           "id": "2027-01-07-EUR-unemployment-rate",
@@ -800,7 +945,14 @@
               "direction": "yukari",
               "strength": 2
             }
-          ]
+          ],
+          "brief": {
+            "what": "İş gücü içindeki işsizlerin oranı.",
+            "why": "6.5%'te sabit kalması bekleniyor. Haftanın dördüncü işsizlik okuması olarak pazartesi beklenen sıçramanın diğer serilere yayılıp yayılmadığını son kez test ediyor.",
+            "above": "6.5% üstü, istihdam bozulmasının yaygınlaştığını gösterir; ECB gevşeme fiyatlaması artar, DE10Y düşer, EURUSD ve EURJPY aşağı gider.",
+            "below": "6.5% altı, istihdamın dirençli olduğunu gösterir ve indirim fiyatlamasını zayıflatır; DE10Y yükselir, EURUSD ve EURJPY yukarı gider.",
+            "watch": "13:00'teki fiyat beklentileri ve bütçe açığı verilerinden bir saat önce geldiği için etkisi bu iki veriyle kolayca gölgelenebilir."
+          }
         },
         {
           "id": "2027-01-07-EUR-consumer-price-expectations",
@@ -839,7 +991,14 @@
               "direction": "yukari",
               "strength": 2
             }
-          ]
+          ],
+          "brief": {
+            "what": "Tüketicilere önümüzdeki dönemde fiyatların artıp artmayacağı sorularak hesaplanan denge endeksi; artış bekleyenlerin oranından düşüş bekleyenlerin oranı çıkarılarak bulunur.",
+            "why": "30'dan 23.3'e sert düşüş bekleniyor. Oynaklık skoru 64 ile haftanın en yüksek iki Avrupa verisinden biri ve ECB'nin enflasyon beklentilerinin çapalanıp çapalanmadığını izlediği bir gösterge.",
+            "above": "23.3 üstü, hanehalkı beklentilerinin çözülmediğini gösterir ve ECB'nin gevşeme iştahını sınırlar; DE10Y yükselir, EURUSD ve EURJPY yukarı gider, DAX40 baskılanır.",
+            "below": "23.3 altı, beklentilerin hızla gerilediğini gösterir ve ECB'ye gevşeme alanı açar; DE10Y düşer, EURUSD ve EURJPY geriler, DAX40 düşen faizden destek alır.",
+            "watch": "Aynı saatte açıklanan bütçe açığı verisi; iki veri DE10Y'yi zıt yönlere iterse net tepki söner."
+          }
         },
         {
           "id": "2027-01-07-EUR-government-deficit-gdp-ratio",
@@ -878,9 +1037,83 @@
               "direction": "yukari",
               "strength": 2
             }
-          ]
+          ],
+          "brief": {
+            "what": "Devletin harcamaları ile gelirleri arasındaki açığın gayrisafi yurt içi hasılaya (GSYH) oranı.",
+            "why": "2%'den 2.9%'a genişleme bekleniyor; bu seviye AB mali kurallarındaki %3 referans eşiğinin hemen altında.",
+            "above": "2.9% üstü, özellikle %3'ü aşan bir okuma, tahvil arzı artışı ve mali disiplin endişesi yaratır; DE10Y risk primiyle yükselir ama bu yükseliş EUR'yu desteklemez, EURUSD ve DAX40 aşağı gider.",
+            "below": "2.9% altı, mali konsolidasyonun sürdüğünü gösterir ve tahvil arzı endişesini azaltır; DE10Y'de risk primi geriler, EURUSD'ye güven kanalından destek gelir, DAX40 olumlu etkilenir.",
+            "watch": "%3 eşiği; piyasa en hızlı tepkiyi eşiğin aşılıp aşılmadığına verir, ondalık sapmalara daha az tepki verir."
+          }
+        },
+        {
+          "id": "2027-01-07-USD-initial-jobless-claims",
+          "time": "16:30",
+          "date": "2027-01-07",
+          "utc": "2027-01-07T13:30:00.000Z",
+          "title": "Haftalık işsizlik başvuruları",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "istihdam",
+          "impact": 3,
+          "volatility": 38,
+          "forecast": "195B",
+          "previous": "188B",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "DXY",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "EURUSD",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "USDJPY",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAUUSD",
+              "direction": "asagi",
+              "strength": 2
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "US10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAGUSD",
+              "direction": "asagi",
+              "strength": 1
+            }
+          ],
+          "brief": {
+            "what": "Bir hafta içinde ilk kez işsizlik sigortasına başvuran kişi sayısı; ABD iş gücü piyasasının en sık ve en güncel ölçüsü.",
+            "why": "NFP'den bir gün önce açıklanıyor ve 188 binden 195 bine artış bekleniyor. Önceki NFP negatifken başvuruların düşük kalması, zayıflığın işten çıkarmadan değil işe alım yavaşlamasından geldiğini düşündürüyor.",
+            "above": "195 bin üstü, işten çıkarmaların da başladığı şeklinde okunur ve Fed gevşeme fiyatlamasını artırır; US10Y ve DXY düşer, EURUSD ve XAUUSD yükselir, US500 ve BTCUSD faiz desteği ile resesyon kaygısı arasında kalır.",
+            "below": "195 bin altı, işten çıkarmaların sınırlı kaldığını gösterir; gevşeme beklentisi zayıflar, US10Y, DXY ve USDJPY yükselir, EURUSD düşer, XAUUSD baskılanır.",
+            "watch": "Devam eden başvurular ve yılbaşı tatili sonrası mevsimsel düzeltme gürültüsü; işe alım yavaşlamasını ilk başvurudan daha iyi gösteren seri devam eden başvurular."
+          }
         }
-      ]
+      ],
+      "focus": "13:00'te tüketici fiyat beklentileri ile bütçe açığı aynı anda açıklanıyor ve DE10Y'yi zıt yönlere çekebilir: beklentilerde düşüş faizi aşağı, açığın %3'e yaklaşması faizi yukarı iter. 16:30 işsizlik başvuruları, NFP öncesinde US02Y ve DXY'de son pozisyonlanma noktası."
     },
     {
       "key": "cuma",
@@ -927,7 +1160,14 @@
           ],
           "also": [
             "Enflasyon oranı (yıllık)"
-          ]
+          ],
+          "brief": {
+            "what": "Tüketici fiyatlarının bir önceki aya göre değişimi; yıllık okuma ile aynı anda açıklanır.",
+            "why": "0.2%'den -0.3%'e, yani aylık fiyat düşüşüne geçiş bekleniyor. NFP günü sabahı Avrupa tarafındaki son enflasyon okuması.",
+            "above": "-0.3% üstü, beklenen fiyat düşüşünün gerçekleşmediğini gösterir; ECB indirim fiyatlaması azalır, DE10Y yükselir, EURUSD ve EURJPY yukarı gider.",
+            "below": "-0.3% altı, fiyat düşüşünün derinleştiğini gösterir ve ECB gevşeme beklentisini güçlendirir; DE10Y düşer, EURUSD ve EURJPY geriler, DAX40 destek bulur.",
+            "watch": "Yıllık okuma; aylık negatif gelip yıllık beklentide kalırsa düşüş mevsimsel sayılır ve tepki sınırlı kalır."
+          }
         },
         {
           "id": "okx-opsiyon-vadesi-2027-01-08",
@@ -938,10 +1178,10 @@
           "region": "Kripto",
           "category": "kripto",
           "impact": 2,
-          "volatility": 57,
+          "volatility": 58,
           "metric": {
             "label": "vadesi dolan açık pozisyon",
-            "value": "338,3 mn $ · BTC %8,8 · ETH %8,3"
+            "value": "354,5 mn $ · BTC %10,5 · ETH %10,2"
           },
           "source": {
             "label": "OKX opsiyon verisi",
@@ -963,7 +1203,14 @@
               "direction": "volatil",
               "strength": 2
             }
-          ]
+          ],
+          "brief": {
+            "what": "OKX borsasında BTC ve ETH haftalık opsiyon sözleşmelerinin vadesinin dolması ve açık pozisyonların uzlaştırılması.",
+            "why": "Vade NFP'den beş buçuk saat önce doluyor. Vade öncesinde piyasa yapıcıların delta hedge işlemleri fiyatı yoğun açık pozisyonlu kullanım fiyatlarına çekebilir; vade sonrasında bu baskı kalkar ve BTCUSD 16:30'a serbest girer.",
+            "above": "BTCUSD vade öncesinde yoğun call kullanım fiyatlarının üstüne çıkarsa, call satan piyasa yapıcıların hedge alımları yükselişi hızlandırır; ETHUSD ve TOTAL aynı yönde gider, vade sonrasında hedge pozisyonları çözülünce geri çekilme riski doğar.",
+            "below": "BTCUSD yoğun put kullanım fiyatlarının altına inerse, put satan piyasa yapıcıların hedge satışları düşüşü hızlandırır; ETHUSD daha yüksek betayla sert düşer, TOTAL geriler, vade sonrasında satış baskısı kalkar.",
+            "watch": "En yüksek açık pozisyonlu kullanım fiyatı ve put/call dağılımı; 11:00 sonrasında gamma etkisinin kalkması NFP tepkisini genişletir."
+          }
         },
         {
           "id": "2027-01-08-EUR-retail-sales-yoy",
@@ -1002,7 +1249,14 @@
               "direction": "yukari",
               "strength": 2
             }
-          ]
+          ],
+          "brief": {
+            "what": "Perakende satışların bir yıl önceye göre yüzde değişimi.",
+            "why": "2%'den 2.5%'e hızlanma bekleniyor; bu, pazartesi okumasındaki yavaşlama beklentisinin tersi ve Avrupa talep görünümünün seriler arasında bölündüğünü gösteriyor.",
+            "above": "2.5% üstü, talebin toparlandığını gösterir ve ECB indirim fiyatlamasını geri çeker; DE10Y yükselir, EURUSD ve EURJPY yukarı gider.",
+            "below": "2.5% altı, beklenen toparlanmanın gelmediğini gösterir; DE10Y düşer, EURUSD ve EURJPY geriler, DAX40'ta faiz desteği tüketim kaygısıyla dengelenir.",
+            "watch": "13:00'teki aylık okuma; aynı serinin aylık değişimi yıllık sürprizi teyit edebilir ya da silebilir."
+          }
         },
         {
           "id": "2027-01-08-GBP-dmp-1y-cpi-expectations",
@@ -1031,7 +1285,14 @@
               "direction": "volatil",
               "strength": 2
             }
-          ]
+          ],
+          "brief": {
+            "what": "İngiltere Merkez Bankası'nın (BoE) şirket yöneticilerine yaptığı Karar Verici Paneli (DMP, Decision Maker Panel) anketinde, firmaların önümüzdeki bir yıl için beklediği tüketici enflasyonu.",
+            "why": "3.7%'den 3.8%'e yükseliş bekleniyor. Firmaların fiyat ve ücret kararlarına yön veren bu beklentinin yukarı kayması BoE'nin gevşeme hızını sınırlar.",
+            "above": "3.8% üstü, BoE'nin şahin kalacağı şeklinde fiyatlanır ve İngiltere faizlerini yükseltir; GBPUSD yukarı gider, güçlü sterlin gelirinin önemli kısmı yurt dışından gelen FTSE100 şirketlerini çevrim etkisiyle baskılar.",
+            "below": "3.8% altı, firma beklentilerinin gevşediğini gösterir ve BoE indirim fiyatlamasını artırır; GBPUSD düşer, zayıf sterlin çevrim etkisiyle FTSE100'ü destekler.",
+            "watch": "Aynı anketteki beklenen ücret ve satış fiyatı artışları; ayrıca NFP'ye dört saat kaldığı için GBPUSD hareketinin kalıcılığı DXY'ye bağlı."
+          }
         },
         {
           "id": "2027-01-08-EUR-retail-sales-m-m",
@@ -1073,7 +1334,14 @@
           ],
           "also": [
             "Perakende satışlar (yıllık)"
-          ]
+          ],
+          "brief": {
+            "what": "Perakende satışların bir önceki aya göre değişimi; yıllık okuma ile aynı anda açıklanır.",
+            "why": "0.4%'ten 0%'a duraklama bekleniyor. NFP'den üç buçuk saat önce EURUSD'yi etkileyen son Avrupa verisi.",
+            "above": "0% üstü, tüketimin ivmesini koruduğunu gösterir; DE10Y yükselir, EURUSD ve EURJPY yukarı gider.",
+            "below": "Negatif okuma, hanehalkı harcamasının gerilediğini gösterir ve ECB gevşeme beklentisini güçlendirir; DE10Y düşer, EURUSD ve EURJPY geriler, DAX40'ta faiz desteği tüketim kaygısıyla dengelenir.",
+            "watch": "Aynı anda açıklanan yıllık okuma ve 11:00'teki serinin yönü; ikisi ayrışırsa EURUSD tepkisi NFP öncesinde söner."
+          }
         },
         {
           "id": "2027-01-08-USD-nonfarm-payrolls",
@@ -1139,9 +1407,17 @@
             "Ortalama saatlik kazanç (yıllık)",
             "Private Nonfarm Payrolls",
             "U6 Unemployment Rate"
-          ]
+          ],
+          "brief": {
+            "what": "ABD'de tarım dışı sektörlerde bir ayda eklenen net istihdam; işsizlik oranı, ortalama saatlik kazanç, özel sektör istihdamı ve yarı zamanlı ile iş aramayı bırakanları da kapsayan geniş tanımlı işsizlik (U6) ile aynı anda açıklanır.",
+            "why": "Önceki -6 binle istihdam daralmıştı; 44 bin beklentisi zayıf bir toparlanmayı fiyatlıyor ve ikinci negatif okuma Fed'in gevşeme takvimini öne çeker. Oynaklık skoru 92 ile haftanın açık ara en yüksek olayı; Fed beklentisini en doğrudan taşıyan gösterge US02Y.",
+            "above": "44 bin üstü, özellikle ücret artışıyla birlikte, Fed gevşeme fiyatlamasını geri çeker; US02Y yükselir, DXY ve USDJPY yukarı, EURUSD aşağı gider, XAUUSD reel faizle düşer, US100 ve BTCUSD iskonto oranı ve dolar likiditesi kanalından baskılanır, resesyon korkusunun dağılması ise US500'deki kaybı sınırlayabilir.",
+            "below": "44 bin altı, özellikle ikinci negatif okuma, US02Y'yi sert düşürür; DXY ve USDJPY geriler, EURUSD ve XAUUSD yükselir, US100 ve BTCUSD ilk tepkide düşen faizle yükselir, ancak işsizlik oranı da artarsa resesyon fiyatlaması riskli varlıkları aşağı çevirir.",
+            "watch": "Önceki -6 binin revizyonu ve ortalama saatlik kazanç; revizyon toplamı manşet sapmasından büyükse tepki revizyona göre şekillenir."
+          }
         }
-      ]
+      ],
+      "focus": "11:00 BTC/ETH opsiyon vadesi sabah BTCUSD'yi yoğun kullanım fiyatlarına çekebilir; vade sonrasında hedge baskısı kalkınca 16:30 NFP'ye serbest girilir. NFP'de US02Y ilk tepkiyi verir; US100 ve BTCUSD'nin bu tepkiye aynı yönde mi yoksa resesyon okumasıyla ters yönde mi gittiği izlenmeli."
     }
   ]
 }
