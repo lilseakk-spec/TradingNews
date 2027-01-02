@@ -1,0 +1,996 @@
+{
+  "id": "2027-W02",
+  "label": "10 – 15 Ocak 2027",
+  "start": "2027-01-10",
+  "end": "2027-01-15",
+  "updatedAt": "2027-01-02T11:57:06.116Z",
+  "preliminary": true,
+  "calendarSource": {
+    "label": "biquote ekonomik takvim (on izleme)",
+    "url": "https://biquote.io/api/calendar",
+    "fetchedAt": "2027-01-02T11:57:06.116Z"
+  },
+  "ai": {
+    "headline": "Takvim ön izlemesi",
+    "thesis": "Gelecek haftanın takvimi şimdiden görülebilsin diye erken çekildi. Saatler kayabilir, haber eklenip çıkabilir. Yorum cuma günü üretilir, kesin takvim pazar sabahı yerine oturur.",
+    "regime": {
+      "label": "belirlenmedi",
+      "tone": "karisik"
+    },
+    "scenarios": [],
+    "watchlist": [],
+    "risks": [],
+    "generatedBy": "bekliyor",
+    "generatedAt": "2027-01-02T11:57:06.116Z"
+  },
+  "days": [
+    {
+      "key": "pazar",
+      "label": "PAZAR",
+      "date": "2027-01-10",
+      "events": []
+    },
+    {
+      "key": "pazartesi",
+      "label": "PAZARTESİ",
+      "date": "2027-01-11",
+      "events": [
+        {
+          "id": "2027-01-11-EUR-inflation-rate-mom",
+          "time": "10:00",
+          "date": "2027-01-11",
+          "utc": "2027-01-11T07:00:00.000Z",
+          "title": "Enflasyon oranı (aylık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "enflasyon",
+          "impact": 2,
+          "volatility": 50,
+          "previous": "0.3%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Enflasyon oranı (yıllık)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sali",
+      "label": "SALI",
+      "date": "2027-01-12",
+      "events": [
+        {
+          "id": "2027-01-12-GBP-brc-retail-sales-monitor-yoy",
+          "time": "03:01",
+          "date": "2027-01-12",
+          "utc": "2027-01-12T00:01:00.000Z",
+          "title": "BRC Retail Sales Monitor (yıllık)",
+          "region": "İngiltere",
+          "currency": "GBP",
+          "category": "buyume",
+          "impact": 2,
+          "volatility": 52,
+          "previous": "0.2%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "GBPUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "FTSE100",
+              "direction": "volatil",
+              "strength": 2
+            }
+          ]
+        },
+        {
+          "id": "2027-01-12-EUR-inflation-rate-mom",
+          "time": "14:00",
+          "date": "2027-01-12",
+          "utc": "2027-01-12T11:00:00.000Z",
+          "title": "Enflasyon oranı (aylık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "enflasyon",
+          "impact": 2,
+          "volatility": 50,
+          "forecast": "0.1%",
+          "previous": "0.2%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Enflasyon oranı (yıllık)"
+          ]
+        },
+        {
+          "id": "2027-01-12-USD-existing-home-sales",
+          "time": "18:00",
+          "date": "2027-01-12",
+          "utc": "2027-01-12T15:00:00.000Z",
+          "title": "İkinci el konut satışları",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "buyume",
+          "impact": 3,
+          "volatility": 70,
+          "forecast": "3.57M",
+          "previous": "3.49M",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "DXY",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "EURUSD",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "USDJPY",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAUUSD",
+              "direction": "asagi",
+              "strength": 2
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "US10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAGUSD",
+              "direction": "asagi",
+              "strength": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "carsamba",
+      "label": "ÇARŞAMBA",
+      "date": "2027-01-13",
+      "events": [
+        {
+          "id": "2027-01-13-JPY-boj-l-money-stock-y-y",
+          "time": "02:50",
+          "date": "2027-01-13",
+          "utc": "2027-01-12T23:50:00.000Z",
+          "title": "BoJ L Money Stock (yıllık)",
+          "region": "Japonya",
+          "currency": "JPY",
+          "category": "buyume",
+          "impact": 3,
+          "volatility": 70,
+          "forecast": "4.2%",
+          "previous": "3.9%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "USDJPY",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "NIKKEI225",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "asagi",
+              "strength": 2
+            }
+          ]
+        },
+        {
+          "id": "2027-01-13-EUR-inflation-rate-mom",
+          "time": "13:00",
+          "date": "2027-01-13",
+          "utc": "2027-01-13T10:00:00.000Z",
+          "title": "Enflasyon oranı (aylık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "enflasyon",
+          "impact": 2,
+          "volatility": 50,
+          "forecast": "-0.1%",
+          "previous": "-0.2%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Enflasyon oranı (yıllık)",
+            "Harmonised Inflation Rate (yıllık)"
+          ]
+        },
+        {
+          "id": "2027-01-13-EUR-inflation-rate-yoy-final",
+          "time": "14:00",
+          "date": "2027-01-13",
+          "utc": "2027-01-13T11:00:00.000Z",
+          "title": "Inflation Rate YoY Final",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "enflasyon",
+          "impact": 2,
+          "volatility": 50,
+          "forecast": "3%",
+          "previous": "3.4%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Inflation Rate MoM Final"
+          ]
+        },
+        {
+          "id": "2027-01-13-EUR-retail-sales-mom",
+          "time": "14:00",
+          "date": "2027-01-13",
+          "utc": "2027-01-13T11:00:00.000Z",
+          "title": "Perakende satışlar (aylık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "buyume",
+          "impact": 2,
+          "volatility": 44,
+          "previous": "-0.1%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Perakende satışlar (yıllık)"
+          ]
+        },
+        {
+          "id": "2027-01-13-USD-core-cpi-m-m",
+          "time": "16:30",
+          "date": "2027-01-13",
+          "utc": "2027-01-13T13:30:00.000Z",
+          "title": "Çekirdek TÜFE (aylık)",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "enflasyon",
+          "impact": 3,
+          "volatility": 90,
+          "forecast": "0.2%",
+          "previous": "0.2%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "DXY",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "EURUSD",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "US100",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "US02Y",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "USDJPY",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAUUSD",
+              "direction": "asagi",
+              "strength": 2
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "TÜFE (aylık)",
+            "TÜFE (yıllık)",
+            "Çekirdek TÜFE (yıllık)",
+            "CPI n.s.a.",
+            "Çekirdek TÜFE",
+            "CPI n.s.a. (aylık)",
+            "Core CPI n.s.a. (aylık)",
+            "TÜFE",
+            "Core CPI n.s.a."
+          ]
+        },
+        {
+          "id": "2027-01-13-USD-eia-crude-oil-stocks-change",
+          "time": "18:30",
+          "date": "2027-01-13",
+          "utc": "2027-01-13T15:30:00.000Z",
+          "title": "Ham petrol stokları",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "enerji",
+          "impact": 3,
+          "volatility": 46,
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "WTI",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "BRENT",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "USDCAD",
+              "direction": "volatil",
+              "strength": 1
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 1
+            }
+          ],
+          "also": [
+            "EIA Cushing Crude Oil Stocks Change"
+          ]
+        },
+        {
+          "id": "2027-01-13-USD-cleveland-fed-median-cpi-m-m",
+          "time": "19:00",
+          "date": "2027-01-13",
+          "utc": "2027-01-13T16:00:00.000Z",
+          "title": "Cleveland Fed Median CPI (aylık)",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "enflasyon",
+          "impact": 3,
+          "volatility": 70,
+          "forecast": "0.2%",
+          "previous": "0.3%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "DXY",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "EURUSD",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "US100",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "US02Y",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "USDJPY",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAUUSD",
+              "direction": "asagi",
+              "strength": 2
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "persembe",
+      "label": "PERŞEMBE",
+      "date": "2027-01-14",
+      "events": [
+        {
+          "id": "2027-01-14-EUR-inflation-rate-mom",
+          "time": "08:30",
+          "date": "2027-01-14",
+          "utc": "2027-01-14T05:30:00.000Z",
+          "title": "Enflasyon oranı (aylık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "enflasyon",
+          "impact": 2,
+          "volatility": 50,
+          "previous": "-1.2%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Inflation Rate YoY Final",
+            "Enflasyon oranı (yıllık)",
+            "Harmonised Inflation Rate YoY Final",
+            "Harmonised Inflation Rate MoM Final"
+          ]
+        },
+        {
+          "id": "2027-01-14-USD-ppi-m-m",
+          "time": "16:30",
+          "date": "2027-01-14",
+          "utc": "2027-01-14T13:30:00.000Z",
+          "title": "ÜFE (aylık)",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "enflasyon",
+          "impact": 3,
+          "volatility": 52,
+          "forecast": "0.4%",
+          "previous": "-0.1%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "DXY",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "EURUSD",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "USDJPY",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAUUSD",
+              "direction": "asagi",
+              "strength": 2
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "US10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAGUSD",
+              "direction": "asagi",
+              "strength": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cuma",
+      "label": "CUMA",
+      "date": "2027-01-15",
+      "events": [
+        {
+          "id": "2027-01-15-EUR-unemployment-rate",
+          "time": "08:30",
+          "date": "2027-01-15",
+          "utc": "2027-01-15T05:30:00.000Z",
+          "title": "İşsizlik oranı",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "istihdam",
+          "impact": 2,
+          "volatility": 59,
+          "previous": "4.2%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ]
+        },
+        {
+          "id": "2027-01-15-GBP-gdp-mom",
+          "time": "10:00",
+          "date": "2027-01-15",
+          "utc": "2027-01-15T07:00:00.000Z",
+          "title": "GSYH büyümesi (aylık)",
+          "region": "İngiltere",
+          "currency": "GBP",
+          "category": "buyume",
+          "impact": 3,
+          "volatility": 64,
+          "previous": "0%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "GBPUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "FTSE100",
+              "direction": "volatil",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "GDP 3-Month Avg",
+            "GSYH büyümesi (yıllık)"
+          ]
+        },
+        {
+          "id": "2027-01-15-EUR-cpi-m-m",
+          "time": "10:00",
+          "date": "2027-01-15",
+          "utc": "2027-01-15T07:00:00.000Z",
+          "title": "TÜFE (aylık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "enflasyon",
+          "impact": 2,
+          "volatility": 59,
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "TÜFE (yıllık)",
+            "HICP enflasyonu (aylık)",
+            "HICP enflasyonu (yıllık)"
+          ]
+        },
+        {
+          "id": "okx-opsiyon-vadesi-2027-01-15",
+          "time": "11:00",
+          "date": "2027-01-15",
+          "utc": "2027-01-15T08:00:00.000Z",
+          "title": "BTC ve ETH haftalık opsiyon vadesi",
+          "region": "Kripto",
+          "category": "kripto",
+          "impact": 2,
+          "volatility": 54,
+          "metric": {
+            "label": "vadesi dolan açık pozisyon",
+            "value": "176,3 mn $ · BTC %5 · ETH %6,5"
+          },
+          "source": {
+            "label": "OKX opsiyon verisi",
+            "url": "https://www.okx.com"
+          },
+          "affected": [
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "ETHUSD",
+              "direction": "volatil",
+              "strength": 3
+            },
+            {
+              "symbol": "TOTAL",
+              "direction": "volatil",
+              "strength": 2
+            }
+          ]
+        },
+        {
+          "id": "2027-01-15-EUR-core-inflation-rate-mom",
+          "time": "11:00",
+          "date": "2027-01-15",
+          "utc": "2027-01-15T08:00:00.000Z",
+          "title": "Çekirdek enflasyon oranı (aylık)",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "enflasyon",
+          "impact": 2,
+          "volatility": 50,
+          "previous": "-0.3%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Enflasyon oranı (yıllık)",
+            "Enflasyon oranı (aylık)",
+            "Çekirdek enflasyon oranı (yıllık)"
+          ]
+        },
+        {
+          "id": "2027-01-15-EUR-inflation-rate-yoy-final",
+          "time": "13:00",
+          "date": "2027-01-15",
+          "utc": "2027-01-15T10:00:00.000Z",
+          "title": "Inflation Rate YoY Final",
+          "region": "Euro Bölgesi",
+          "currency": "EUR",
+          "category": "enflasyon",
+          "impact": 2,
+          "volatility": 50,
+          "previous": "4%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "EURUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "DAX40",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "DE10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "EURJPY",
+              "direction": "yukari",
+              "strength": 2
+            }
+          ],
+          "also": [
+            "Inflation Rate MoM Final"
+          ]
+        },
+        {
+          "id": "2027-01-15-GBP-niesr-monthly-gdp-tracker",
+          "time": "15:00",
+          "date": "2027-01-15",
+          "utc": "2027-01-15T12:00:00.000Z",
+          "title": "NIESR Monthly GDP Tracker",
+          "region": "İngiltere",
+          "currency": "GBP",
+          "category": "buyume",
+          "impact": 2,
+          "volatility": 50,
+          "forecast": "0.3%",
+          "previous": "0.4%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "GBPUSD",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "FTSE100",
+              "direction": "volatil",
+              "strength": 2
+            }
+          ]
+        },
+        {
+          "id": "2027-01-15-USD-core-retail-sales-m-m",
+          "time": "16:30",
+          "date": "2027-01-15",
+          "utc": "2027-01-15T13:30:00.000Z",
+          "title": "Çekirdek perakende satışlar (aylık)",
+          "region": "ABD",
+          "currency": "USD",
+          "category": "buyume",
+          "impact": 3,
+          "volatility": 56,
+          "forecast": "0.3%",
+          "previous": "0%",
+          "source": {
+            "label": "Forex Factory takvimi"
+          },
+          "affected": [
+            {
+              "symbol": "DXY",
+              "direction": "yukari",
+              "strength": 3
+            },
+            {
+              "symbol": "EURUSD",
+              "direction": "asagi",
+              "strength": 3
+            },
+            {
+              "symbol": "USDJPY",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAUUSD",
+              "direction": "asagi",
+              "strength": 2
+            },
+            {
+              "symbol": "US500",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "BTCUSD",
+              "direction": "volatil",
+              "strength": 2
+            },
+            {
+              "symbol": "US10Y",
+              "direction": "yukari",
+              "strength": 2
+            },
+            {
+              "symbol": "XAGUSD",
+              "direction": "asagi",
+              "strength": 1
+            }
+          ],
+          "also": [
+            "Perakende satışlar (aylık)",
+            "Retail Sales excl. Autos and Gas (aylık)",
+            "Perakende satışlar (yıllık)"
+          ]
+        }
+      ]
+    }
+  ]
+}
